@@ -120,13 +120,13 @@ goals:
 
 grade_breakdown:
 - category: "Programming Assignments"
-  weight: "36%"
+  weight: "35%"
 - category: "Labs"
-  weight: "31.5%"
+  weight: "30%"
 - category: "Exercises"
-  weight: "9%"
+  weight: "10%"
 - category: "Final Project"
-  weight: "13.5%"
+  weight: "15%"
 - category: "On-Time Submissions"
   weight: "10%"
 
