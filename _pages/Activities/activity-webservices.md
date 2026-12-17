@@ -105,7 +105,7 @@ Before diving into REST specifically, it helps to see where a web service sits a
 
 ### Interface 1: The Python DB-API (drivers)
 
-Python database drivers — `sqlite3`, `PyMySQL`, `psycopg2` — all follow the same standard, [PEP 249, the Python Database API](https://peps.python.org/pep-0249/).  That is why the code looks so similar no matter which engine you use: `connect()` gives you a connection, `cursor()` gives you a cursor, `execute()` runs SQL (with `?` or `%s` placeholders for parameters), and `fetchall()`/`fetchone()` retrieve results.
+Python database drivers - `sqlite3`, `PyMySQL`, `psycopg2` - all follow the same standard, [PEP 249, the Python Database API](https://peps.python.org/pep-0249/).  That is why the code looks so similar no matter which engine you use: `connect()` gives you a connection, `cursor()` gives you a cursor, `execute()` runs SQL (with `?` or `%s` placeholders for parameters), and `fetchall()`/`fetchone()` retrieve results.
 
 ```python
 import sqlite3
@@ -117,7 +117,7 @@ row = cur.fetchone()   # e.g., ("Alex", 38)
 conn.close()
 ```
 
-You write raw SQL, so you have full control — and full responsibility for parameterizing inputs (never concatenate!), managing transactions, and translating rows (plain tuples) into whatever objects your program needs.
+You write raw SQL, so you have full control - and full responsibility for parameterizing inputs (never concatenate!), managing transactions, and translating rows (plain tuples) into whatever objects your program needs.
 
 ### Interface 2: The ORM Layer
 
@@ -128,11 +128,11 @@ person = session.get(Person, 1)   # ORM issues the SELECT for us
 print(person.name, person.age)    # a real Python object, not a tuple
 ```
 
-The ORM handles parameterization, type conversion, and relationships between tables (a `person.emails` attribute instead of a manual join).  The trade-off is a layer of machinery between you and the SQL — for unusual or performance-critical queries, developers often drop back down to interface 1.  We explore this layer in depth in the [SQLAlchemy activity](./SQLAlchemy).
+The ORM handles parameterization, type conversion, and relationships between tables (a `person.emails` attribute instead of a manual join).  The trade-off is a layer of machinery between you and the SQL - for unusual or performance-critical queries, developers often drop back down to interface 1.  We explore this layer in depth in the [SQLAlchemy activity](./SQLAlchemy).
 
 ### Interface 3: REST over the Database
 
-The first two interfaces require the client to be *your own program*, running with database credentials and a network route to the database.  A **RESTful web service** wraps the database behind HTTP so that *any* client — a browser, a phone app, `curl`, a program in another language — can use it without credentials to the database itself:
+The first two interfaces require the client to be *your own program*, running with database credentials and a network route to the database.  A **RESTful web service** wraps the database behind HTTP so that *any* client - a browser, a phone app, `curl`, a program in another language - can use it without credentials to the database itself:
 
 | CRUD operation | SQL (interface 1) | HTTP (interface 3) |
 |----------------|-------------------|---------------------|
@@ -141,9 +141,9 @@ The first two interfaces require the client to be *your own program*, running wi
 | Update | `UPDATE person SET ... WHERE id = 1` | `PUT /api/v1/person/1` |
 | Delete | `DELETE FROM person WHERE id = 1` | `DELETE /api/v1/person/1` |
 
-This is why we never expose the database port directly to the Internet: the web service layer enforces *authentication* (who are you?), *authorization* (which rows may you touch?), *validation* (is this input sane?), and *shape* (clients see friendly JSON, not your schema), while the database credentials stay safely on the server — ideally in a `.env` configuration file rather than in the code, as discussed in the [SQL activity](./SQL#keeping-credentials-out-of-your-code-with-dotenv).
+This is why we never expose the database port directly to the Internet: the web service layer enforces *authentication* (who are you?), *authorization* (which rows may you touch?), *validation* (is this input sane?), and *shape* (clients see friendly JSON, not your schema), while the database credentials stay safely on the server - ideally in a `.env` configuration file rather than in the code, as discussed in the [SQL activity](./SQL#keeping-credentials-out-of-your-code-with-dotenv).
 
-**Choosing a layer:** inside one program, use the DB-API or an ORM; between programs, machines, or organizations, put a REST interface in front.  Most production systems use all three at once — exactly the stack you will build in the [RESTful Web Services assignment](../Assignments/RESTful).
+**Choosing a layer:** inside one program, use the DB-API or an ORM; between programs, machines, or organizations, put a REST interface in front.  Most production systems use all three at once - exactly the stack you will build in the [RESTful Web Services assignment](../Assignments/RESTful).
 
 ## RESTful Web Services
 Representational State Transfer (REST)ful Web Services are a popular architecture for building scalable and interoperable distributed systems. They provide an efficient way to expose data and functionality through HTTP endpoints. 

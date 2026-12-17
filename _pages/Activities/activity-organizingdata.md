@@ -148,7 +148,7 @@ In Python, data can be organized using data structures such as dictionaries, lis
 
 ## Storing Sparse Data: Compressed Sparse Row (CSR)
 
-So far our records have been *dense*: every field of every record holds a value.  But much real data is **sparse** — almost entirely empty.  Think of a table of *which customers bought which products* (most customers buy almost none of the products), a word-document frequency matrix in a search engine, or the friendship graph of a social network (most pairs of people are not friends).  Storing every empty cell explicitly wastes almost all of the space.
+So far our records have been *dense*: every field of every record holds a value.  But much real data is **sparse** - almost entirely empty.  Think of a table of *which customers bought which products* (most customers buy almost none of the products), a word-document frequency matrix in a search engine, or the friendship graph of a social network (most pairs of people are not friends).  Storing every empty cell explicitly wastes almost all of the space.
 
 **Compressed Sparse Row (CSR)** storage solves this by keeping only the nonzero values, together with just enough bookkeeping to know where each one belongs.  It is how scientific libraries (like `scipy.sparse`), search engines, and graph databases physically lay out sparse tables and adjacency matrices.
 
@@ -162,7 +162,7 @@ CSR replaces a matrix with three flat arrays:
 | `indices` | nonzero value | the **column** where the matching `data` entry lives |
 | `indptr` | row, plus one extra | `indptr[i]` says where row `i` **starts** inside `data`/`indices` |
 
-The name says it all: the rows are *compressed* — instead of storing each row's empty cells, we store one pointer per row into the packed value list.
+The name says it all: the rows are *compressed* - instead of storing each row's empty cells, we store one pointer per row into the packed value list.
 
 ### Encoding, Step by Step
 
@@ -179,18 +179,18 @@ Take this 3×3 matrix (the same one as in the model above and in the embedded ex
    - Row 1 contributes `3` (column 1) and `4` (column 2).
    - Row 2 contributes `5` (column 0), `6` (column 1), and `7` (column 2).
    - Result: `data = [1, 2, 3, 4, 5, 6, 7]`, `indices = [0, 2, 1, 2, 0, 1, 2]`.
-2. **Record where each row began.**  Row 0 started at position 0; row 1 started at position 2 (row 0 used two slots); row 2 started at position 4; and everything ends at position 7.  So `indptr = [0, 2, 4, 7]` — always one entry longer than the number of rows, so every row has both a start and an end.
+2. **Record where each row began.**  Row 0 started at position 0; row 1 started at position 2 (row 0 used two slots); row 2 started at position 4; and everything ends at position 7.  So `indptr = [0, 2, 4, 7]` - always one entry longer than the number of rows, so every row has both a start and an end.
 
 ### Decoding, Step by Step
 
-To read **row `i`**, slice between consecutive row pointers — this is the entire trick:
+To read **row `i`**, slice between consecutive row pointers - this is the entire trick:
 
 1. `start = indptr[i]` and `end = indptr[i+1]`.
 2. Row `i`'s values are `data[start:end]`.
 3. Their columns are `indices[start:end]`.
 4. Every other column in row `i` is zero.
 
-Worked for row 1: `start = indptr[1] = 2`, `end = indptr[2] = 4`; the values `data[2:4] = [3, 4]` belong in columns `indices[2:4] = [1, 2]`.  Filling the remaining column (0) with zero reconstructs row 1 exactly: `[0, 3, 4]`.  As a bonus, `end - start` (here `4 - 2 = 2`) is the number of nonzeros in the row — no scanning required.
+Worked for row 1: `start = indptr[1] = 2`, `end = indptr[2] = 4`; the values `data[2:4] = [3, 4]` belong in columns `indices[2:4] = [1, 2]`.  Filling the remaining column (0) with zero reconstructs row 1 exactly: `[0, 3, 4]`.  As a bonus, `end - start` (here `4 - 2 = 2`) is the number of nonzeros in the row - no scanning required.
 
 A single element lookup, say cell `(1, 2)`, is the same slice plus a search: among `indices[2:4] = [1, 2]`, column 2 appears at offset 1 of the slice, so the value is `data[2 + 1] = 4`.
 
@@ -217,6 +217,6 @@ Expected output:
 
 ### Why Databases Care
 
-- **Space:** a matrix with a million rows and columns but ~10 nonzeros per row needs about 10<sup>7</sup> stored numbers in CSR instead of 10<sup>12</sup> cells dense — a 100,000× saving.  (Our tiny 3×3 example is *worse* in CSR — compression only pays when most cells are empty.)
-- **Row access is fast:** fetching a row is one slice — exactly the access pattern of "give me this customer's purchases" or "give me this node's neighbors."  The embedded example above exploits this to run depth-first search over a graph stored in CSR form.
-- **Trade-off:** *column* access and single-cell updates are awkward (inserting a nonzero shifts everything after it, like inserting into the middle of an array).  A sibling format, CSC (Compressed Sparse **Column**), makes the opposite trade — another instance of the recurring database theme that the right physical organization depends on your query pattern.
+- **Space:** a matrix with a million rows and columns but ~10 nonzeros per row needs about 10<sup>7</sup> stored numbers in CSR instead of 10<sup>12</sup> cells dense - a 100,000× saving.  (Our tiny 3×3 example is *worse* in CSR - compression only pays when most cells are empty.)
+- **Row access is fast:** fetching a row is one slice - exactly the access pattern of "give me this customer's purchases" or "give me this node's neighbors."  The embedded example above exploits this to run depth-first search over a graph stored in CSR form.
+- **Trade-off:** *column* access and single-cell updates are awkward (inserting a nonzero shifts everything after it, like inserting into the middle of an array).  A sibling format, CSC (Compressed Sparse **Column**), makes the opposite trade - another instance of the recurring database theme that the right physical organization depends on your query pattern.
