@@ -230,6 +230,11 @@ schedule:
         dlink: "Labs/FileIO"
         points: 100
         rubricpath: "_pages/Labs/lab-fileio.md"
+      - dtitle: "Programming Assignment: Vector Databases First Draft Due"
+        dlink: "Assignments/VectorDB"
+        points: 9
+        rubricpath: "_pages/Assignments/asmt-vectordb.md"
+        rubricsection: first_draft
     readings:
       - rtitle: "DD Ch. 3"
         rlink: false
@@ -385,6 +390,11 @@ schedule:
         dlink: "Labs/DatabaseDesign"
         points: 100
         rubricpath: "_pages/Labs/lab-dbdesign.md"
+      - dtitle: "Programming Assignment: Database Programming First Draft Due"
+        dlink: "Assignments/DatabaseProgramming"
+        points: 9
+        rubricpath: "_pages/Assignments/asmt-dbprogramming.md"
+        rubricsection: first_draft
     readings:
       - rtitle: "DD Ch. 10"
         rlink: false
@@ -436,6 +446,11 @@ schedule:
         dlink: "Assignments/SQLProgramming"
         points: 100
         rubricpath: "_pages/Assignments/asmt-sqlprogramming.md"
+      - dtitle: "Programming Assignment: SQL Programming First Draft Due"
+        dlink: "Assignments/SQLProgramming"
+        points: 9
+        rubricpath: "_pages/Assignments/asmt-sqlprogramming.md"
+        rubricsection: first_draft
     readings:
       - rtitle: "M Ch. 4, 8 (1, 5)"
         rlink: false
@@ -472,6 +487,11 @@ schedule:
         dlink: "Assignments/Join"
         points: 100
         submission_types: "written"
+      - dtitle: "Project: Final Project First Draft Due"
+        dlink: "Projects/Final"
+        points: 9
+        rubricpath: "_pages/Projects/proj-final.md"
+        rubricsection: first_draft
   - week: "11"
     date: "1"
     title: "RESTful Web Services with Databases"
@@ -497,6 +517,11 @@ schedule:
         dlink: "Assignments/JoinProgramming"
         points: 100
         rubricpath: "_pages/Assignments/asmt-joinprogramming.md"      
+      - dtitle: "Programming Assignment: Join Programming First Draft Due"
+        dlink: "Assignments/JoinProgramming"
+        points: 9
+        rubricpath: "_pages/Assignments/asmt-joinprogramming.md"
+        rubricsection: first_draft
     readings:
       - rtitle: "M. Ch. 10 (7)"
         rlink: false
