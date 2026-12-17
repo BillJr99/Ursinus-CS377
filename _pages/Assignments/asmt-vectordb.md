@@ -37,9 +37,9 @@ info:
         two: "Most files are present and in order, with one missing item or a few stray items."
         three: "Every file the draft needs is present, in a clear folder layout, with nothing extraneous."
       - description: "Naming"
-        one: "Names are default, vague, or misleading."
+        one: "Names are default, vague, or misleading, or the names the assignment specifies are not used."
         two: "Some names are descriptive; several are vague or inconsistent."
-        three: "File, function, table, and variable names are descriptive and follow the style guide."
+        three: "Uses the names the assignment specifies; other names follow a reasonable convention of your choosing, applied consistently."
   rubric:
     - weight: 10
       description: "Part 1: restaurants example ported to a flat file"
@@ -134,9 +134,9 @@ info:
     - weight: 2
       description: "Naming"
       preemerging: "Names are default, misleading, or random, so no file, table, or item can be identified from its name alone."
-      beginning: "Some names are descriptive, but several are vague, inconsistent, or do not follow what the page or the style guide asks."
-      progressing: "Names follow the course style guide and the page (a clearly named Collection and clear feature names that match the CSV headers) with one or two exceptions."
-      proficient: "Every name follows the course style guide and the page (a clearly named Collection and clear feature names that match the CSV headers) and says what the thing is or does."
+      beginning: "Some names are descriptive, but several are vague or inconsistent, or the names the assignment specifies are not used."
+      progressing: "Uses the names the assignment specifies (for this page: a clearly named Collection and clear feature names that match the CSV headers); other names follow a reasonable convention of your choosing, with one or two inconsistencies."
+      proficient: "Uses the names the assignment specifies (for this page: a clearly named Collection and clear feature names that match the CSV headers); every other name follows a reasonable convention of your choosing, applied consistently, and says what the thing is or does."
   readings:
     - rtitle: "Vector Databases"
       rlink: "../Activities/VectorDB"

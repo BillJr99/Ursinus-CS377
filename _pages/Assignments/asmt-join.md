@@ -77,9 +77,9 @@ info:
     - weight: 2
       description: "Naming"
       preemerging: "Names are default, misleading, or random, so no file, table, or item can be identified from its name alone."
-      beginning: "Some names are descriptive, but several are vague, inconsistent, or do not follow what the page or the style guide asks."
-      progressing: "Names follow the page's wording (answers labeled with the exercise number and join type, for example ex1-left-join) with one or two exceptions."
-      proficient: "Every name follows the page's wording (answers labeled with the exercise number and join type, for example ex1-left-join) and says what the thing is or does."
+      beginning: "Some names are descriptive, but several are vague or inconsistent, or the names the assignment specifies are not used."
+      progressing: "Uses the names the assignment specifies (for this page: answers labeled with the exercise number and join type, for example ex1-left-join); other names follow a reasonable convention of your choosing, with one or two inconsistencies."
+      proficient: "Uses the names the assignment specifies (for this page: answers labeled with the exercise number and join type, for example ex1-left-join); every other name follows a reasonable convention of your choosing, applied consistently, and says what the thing is or does."
   goals:
     - To read and interpret relational models for database systems according to specifications
   readings:

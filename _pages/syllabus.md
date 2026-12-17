@@ -167,6 +167,7 @@ schedule:
       - dtitle: "Programming Assignment: Warmup Handed Out"
         dlink: "Assignments/Warmup"
         points: 15
+        rubricpath: "_pages/Assignments/asmt-warmup.md"
     readings:
       - rtitle: "Introduction to Databases"
         rlink: "https://www.geeksforgeeks.org/dbms/what-is-database/"
@@ -187,6 +188,7 @@ schedule:
       - dtitle: "Programming Assignment: Warmup Due"
         dlink: "Assignments/Warmup"
         points: 15
+        rubricpath: "_pages/Assignments/asmt-warmup.md"
       - dtitle: "Lab: File I/O Handed Out"
         dlink: "Labs/FileIO"
         points: 100
@@ -303,6 +305,7 @@ schedule:
       - dtitle: "Programming Assignment: ER Modeling Handed Out"
         dlink: "Assignments/ERModeling"
         points: 100
+        rubricpath: "_pages/Assignments/asmt-ermodeling.md"
         submission_types: "written"
       - dtitle: "Exercise: SQL Warmup"
         dlink: "Modules/SQL/Warmup/Exercise"
@@ -371,6 +374,7 @@ schedule:
       - dtitle: "Programming Assignment: ER Modeling Due"
         dlink: "Assignments/ERModeling"
         points: 100
+        rubricpath: "_pages/Assignments/asmt-ermodeling.md"
         submission_types: "written"
       - dtitle: "Programming Assignment: Database Programming Handed Out"
         dlink: "Assignments/DatabaseProgramming"
@@ -486,6 +490,7 @@ schedule:
       - dtitle: "Programming Assignment: SQL Joins Handed Out"
         dlink: "Assignments/Join"
         points: 100
+        rubricpath: "_pages/Assignments/asmt-join.md"
         submission_types: "written"
       - dtitle: "Project: Final Project First Draft Due"
         dlink: "Projects/Final"
@@ -512,6 +517,7 @@ schedule:
       - dtitle: "Programming Assignment: SQL Joins Due"
         dlink: "Assignments/Join"
         points: 100
+        rubricpath: "_pages/Assignments/asmt-join.md"
         submission_types: "written"
       - dtitle: "Programming Assignment: Join Programming Handed Out"
         dlink: "Assignments/JoinProgramming"

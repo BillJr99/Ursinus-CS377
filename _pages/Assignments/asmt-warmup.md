@@ -89,9 +89,9 @@ info:
     - weight: 3
       description: "Naming"
       preemerging: "Names are default, misleading, or random, so no file, table, or item can be identified from its name alone."
-      beginning: "Some names are descriptive, but several are vague, inconsistent, or do not follow what the page or the style guide asks."
-      progressing: "Names follow the page's wording (your name or the pseudonym you asked for used the same way everywhere, and a headshot file with a clear name such as lastname_headshot.jpg) with one or two exceptions."
-      proficient: "Every name follows the page's wording (your name or the pseudonym you asked for used the same way everywhere, and a headshot file with a clear name such as lastname_headshot.jpg) and says what the thing is or does."
+      beginning: "Some names are descriptive, but several are vague or inconsistent, or the names the assignment specifies are not used."
+      progressing: "Uses the names the assignment specifies (for this page: your name or the pseudonym you asked for used the same way everywhere, and a headshot file with a clear name such as lastname_headshot.jpg); other names follow a reasonable convention of your choosing, with one or two inconsistencies."
+      proficient: "Uses the names the assignment specifies (for this page: your name or the pseudonym you asked for used the same way everywhere, and a headshot file with a clear name such as lastname_headshot.jpg); every other name follows a reasonable convention of your choosing, applied consistently, and says what the thing is or does."
   
 tags:
   - introduction
