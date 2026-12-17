@@ -5,6 +5,7 @@ title: "CS377: Database Design - SQL Programming"
 
 
 info:
+  purpose: "To write a Python program that issues SQL queries and works with the results."
   coursenum: CS377
   points: 100
   goals:
@@ -78,7 +79,7 @@ info:
       progressing: "Verification: all of these are in place and work, with one minor error or omission: a query that prints the DEPENDENTCOVERAGE rows and the printed rows match the dependents."
       proficient: "Verification: all of these are in place, correct, and working as the instructions describe: a query that prints the DEPENDENTCOVERAGE rows and the printed rows match the dependents."
     - weight: 10
-      description: "Use of first-draft feedback"
+      description: "Revision from the first draft"
       preemerging: "No sign that the first-draft feedback was read, and the revision does not mention it."
       beginning: "The feedback is mentioned, but the revision changes little."
       progressing: "The revision changes things in response to the feedback, and a short note says what changed and why."

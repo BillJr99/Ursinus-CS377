@@ -5,6 +5,10 @@ title: "CS377: Database Design - Warmup"
 
 
 info:
+  purpose: "To get set up for the course and to know each other better."
+  goals:
+    - To set up the software and tools this course uses.
+    - To get to know the instructor and each other.
   coursenum: CS377
   officehourspoll: "https://www.when2meet.com/?20580789-URcEQ"
   class_notebook: "https://ursinuscollege365-my.sharepoint.com/personal/wmongan_ursinus_edu/Documents/Class%20Notebooks/CS377%20Fall%202023"

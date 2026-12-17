@@ -5,6 +5,7 @@ title: "CS377: Database Design - The SQL Join"
 
 
 info:
+  purpose: "To write SQL queries that join tables and combine their records."
   coursenum: CS377
   points: 100
   rubric:
