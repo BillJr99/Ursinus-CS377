@@ -74,38 +74,38 @@ info:
       proficient: "Submitted on or before the due date and time, with no late penalty."
     - weight: 3
       description: "Submission logistics"
-      preemerging: "The submission cannot be found or opened, or it is not the file type asked for (one ZIP file exported from the project, submitted in Canvas)."
-      beginning: "Submitted, but in the wrong format or place, split into several submissions, or with links that do not work, so the grader had to search or ask you."
-      progressing: "Submitted as one ZIP file exported from the project, submitted in Canvas with one minor problem, such as a link that needs permission or a name that does not match the instructions."
-      proficient: "Submitted as one ZIP file exported from the project, submitted in Canvas, in one submission, with every link and attachment opening."
+      preemerging: "The grader cannot find or open your submission, or it is not the file type asked for (one ZIP file exported from the project, submitted in Canvas)."
+      beginning: "You submitted, but in the wrong format or place, split across several submissions, or with links that do not work, so the grader had to search or ask you."
+      progressing: "You submitted one ZIP file exported from the project in Canvas, with one minor problem, such as a link that needs permission or a name that does not match the instructions."
+      proficient: "You submitted one ZIP file exported from the project in Canvas, in one submission, and every link and attachment opens."
     - weight: 5
       description: "Documentation"
-      preemerging: "No README, or it is a template with nothing filled in."
-      beginning: "The README is present but thin: it leaves out several things the instructions ask for, or a grader could not tell how to run or read the work."
-      progressing: "A README describes how the program reads GEDCOM and builds the graph, says how to run it and convert the DOT file, answers every bolded question on the page, and states which relationship types it handles, with one small gap such as a missing run step or one unanswered question."
-      proficient: "A README describes how the program reads GEDCOM and builds the graph, says how to run it and convert the DOT file, answers every bolded question on the page, and states which relationship types it handles, and a grader can follow it to run or read the work without asking anything."
+      preemerging: "You have no README, or it is a template with nothing filled in."
+      beginning: "Your README leaves out several things the instructions ask for, or a grader could not tell how to run or read your work."
+      progressing: "Your README describes how the program reads GEDCOM and builds the graph, says how to run it and convert the DOT file, answers every bolded question on the page, and states which relationship types it handles, with one small gap such as a missing run step or one unanswered question."
+      proficient: "Your README describes how the program reads GEDCOM and builds the graph, says how to run it and convert the DOT file, answers every bolded question on the page, and states which relationship types it handles, and a grader can follow it to run or read the work without asking anything."
     - weight: 4
       description: "All required files included"
-      preemerging: "Most required items are missing, or the submission is empty or will not open."
-      beginning: "Several required items are missing, empty, or do not open."
+      preemerging: "Most required items are missing, or your submission is empty or will not open."
+      beginning: "Several required items are missing, empty, or will not open."
       progressing: "Every required item is present except one minor item, or one item does not open."
       proficient: "Every item the page asks for is present and opens: the README, the source code, each GEDCOM test file, each generated DOT file, and each converted graph image, exported together in one ZIP."
     - weight: 3
       description: "Nothing extraneous"
-      preemerging: "Large unrelated material is included (compiled files, virtual environments, IDE files, or the full GEDCOM sample library you did not use), or a secret such as a password or key is in the submission."
-      beginning: "Several stray items are included, such as build output, IDE or operating system files, or duplicate or old copies."
-      progressing: "One stray item is included, such as a single temporary file or one old copy."
-      proficient: "Only what was asked for is included: no compiled files, virtual environments, IDE files, or the full GEDCOM sample library you did not use, no duplicate or old copies, and no secrets."
+      preemerging: "You included large unrelated material (compiled files, virtual environments, IDE files, or the full GEDCOM sample library you did not use), or a secret such as a password or key."
+      beginning: "You included several stray items, such as build output, IDE or operating system files, or duplicate or old copies."
+      progressing: "You included one stray item, such as a single temporary file or one old copy."
+      proficient: "You included only what was asked for: no compiled files, virtual environments, IDE files, or the full GEDCOM sample library you did not use, no duplicate or old copies, and no secrets."
     - weight: 3
       description: "Organization"
-      preemerging: "Items are in no clear order or place, so the grader has to hunt for each part."
-      beginning: "Some structure exists, but a file sits in an odd place or the formatting is inconsistent in several places."
-      progressing: "The layout is clear, with one place where a file sits in an odd place or the formatting is inconsistent."
-      proficient: "The layout is clear: source, data, and the README are in a clear folder layout, with code in a logical order and consistent formatting."
+      preemerging: "Your items are in no clear order or place, so the grader has to hunt for each part."
+      beginning: "Your submission has some structure, but a file sits in an odd place or the formatting is inconsistent in several places."
+      progressing: "Your layout is clear, except one file sits in an odd place or the formatting is inconsistent in one spot."
+      proficient: "Your layout is clear: source, data, and the README sit in a clear folder layout, with code in a logical order and consistent formatting."
     - weight: 2
       description: "Naming"
-      preemerging: "Names are default, misleading, or random, so no file, table, or item can be identified from its name alone."
-      beginning: "Some names are descriptive, but several are vague or inconsistent, or the names the assignment specifies are not used."
+      preemerging: "Your names are default, misleading, or random, so no file, table, or item can be identified from its name alone."
+      beginning: "Some of your names are descriptive, but several are vague or inconsistent, or you did not use the names the assignment specifies."
       progressing: "You use the names the assignment specifies (here: a person class or struct, a relationship class or struct, and relationship constants with names such as SPOUSE and CHILD); every other name follows a reasonable convention that you chose, with one or two inconsistencies."
       proficient: "You use the names the assignment specifies (here: a person class or struct, a relationship class or struct, and relationship constants with names such as SPOUSE and CHILD); every other name follows a reasonable convention that you chose and apply consistently, and each name says what the thing is or does."
   readings:
@@ -224,6 +224,12 @@ The `-o` parameter specifies the output file (here, `example.jpg` or `example.ps
 
 Create at least two family tree structures with meaningful relationships, and, using your program, generate a DOT graph for each.  Convert your DOT graph to a graphical output, and verify that it correctly depicts the relationships you've modeled in the tests.
 
-## Exporting your Project for Submission
+## What to Turn In
 
 When you're done, write a README for your project, and save all your files, before exporting your project to ZIP.  In your README, answer any bolded questions presented on this page.  
+
+1. Submit one ZIP file exported from your project, in a single Canvas submission.
+2. Name your ZIP and the files in it clearly, and use the same naming convention throughout; this page does not require specific names.
+3. Include a README that answers every bolded question on this page, your source code, each GEDCOM test file you used (at least two family trees), each `.dot` file you generated, and each converted graph image.
+4. Include only the GEDCOM files you used, not the full sample library.
+5. Leave out compiled files, virtual environments, IDE and operating system files, database files created by running your program, duplicate or old copies, and anything secret. If you keep the project in a repository, add a `.gitignore` for these.

@@ -30,8 +30,8 @@ info:
         three: "Submitted on or before the first draft due date and time."
       - description: "Documentation"
         one: "No README or comments in what you submitted."
-        two: "A README or comments exist, but leave out how to run it or what is done and not done."
-        three: "A README or comments say what is done, what is not, and how to run it."
+        two: "Your README or comments exist, but leave out how to run it or what is done and not done."
+        three: "Your README or comments say what is done, what is not, and how to run it."
       - description: "Files and organization"
         one: "Files are missing or scattered, or build output, IDE files, or old copies are mixed in."
         two: "Most files are present and in order, with one missing item or a few stray items."
@@ -103,38 +103,38 @@ info:
       proficient: "Submitted on or before the due date and time, with no late penalty."
     - weight: 3
       description: "Submission logistics"
-      preemerging: "The submission cannot be found or opened, or it is not the file type asked for (one ZIP file exported from the project, submitted in Canvas)."
-      beginning: "Submitted, but in the wrong format or place, split into several submissions, or with links that do not work, so the grader had to search or ask you."
-      progressing: "Submitted as one ZIP file exported from the project, submitted in Canvas with one minor problem, such as a link that needs permission or a name that does not match the instructions."
-      proficient: "Submitted as one ZIP file exported from the project, submitted in Canvas, in one submission, with every link and attachment opening."
+      preemerging: "The grader cannot find or open your submission, or it is not the file type asked for (one ZIP file exported from the project, submitted in Canvas)."
+      beginning: "You submitted, but in the wrong format or place, split across several submissions, or with links that do not work, so the grader had to search or ask you."
+      progressing: "You submitted one ZIP file exported from the project in Canvas, with one minor problem, such as a link that needs permission or a name that does not match the instructions."
+      proficient: "You submitted one ZIP file exported from the project in Canvas, in one submission, and every link and attachment opens."
     - weight: 5
       description: "Documentation"
-      preemerging: "No README, or it is a template with nothing filled in."
-      beginning: "The README is present but thin: it leaves out several things the instructions ask for, or a grader could not tell how to run or read the work."
-      progressing: "A README describes your domain and its features, documents the CSV headers, answers every bolded question on the page, and says how to run the program, with comments at the non-obvious points in the Collection class, with one small gap such as a missing run step or one unanswered question."
-      proficient: "A README describes your domain and its features, documents the CSV headers, answers every bolded question on the page, and says how to run the program, with comments at the non-obvious points in the Collection class, and a grader can follow it to run or read the work without asking anything."
+      preemerging: "You have no README, or it is a template with nothing filled in."
+      beginning: "Your README leaves out several things the instructions ask for, or a grader could not tell how to run or read your work."
+      progressing: "Your README describes your domain and its features, documents the CSV headers, answers every bolded question on the page, and says how to run the program, with comments at the non-obvious points in the Collection class, with one small gap such as a missing run step or one unanswered question."
+      proficient: "Your README describes your domain and its features, documents the CSV headers, answers every bolded question on the page, and says how to run the program, with comments at the non-obvious points in the Collection class, and a grader can follow it to run or read the work without asking anything."
     - weight: 4
       description: "All required files included"
-      preemerging: "Most required items are missing, or the submission is empty or will not open."
-      beginning: "Several required items are missing, empty, or do not open."
+      preemerging: "Most required items are missing, or your submission is empty or will not open."
+      beginning: "Several required items are missing, empty, or will not open."
       progressing: "Every required item is present except one minor item, or one item does not open."
       proficient: "Every item the page asks for is present and opens: the README, the source code, the CSV of sample data, and the saved .json and .ann files if you saved them, exported together in one ZIP."
     - weight: 3
       description: "Nothing extraneous"
-      preemerging: "Large unrelated material is included (compiled files, virtual environments, caches, large data you did not need, or IDE files), or a secret such as a password or key is in the submission."
-      beginning: "Several stray items are included, such as build output, IDE or operating system files, or duplicate or old copies."
-      progressing: "One stray item is included, such as a single temporary file or one old copy."
-      proficient: "Only what was asked for is included: no compiled files, virtual environments, caches, large data you did not need, or IDE files, no duplicate or old copies, and no secrets."
+      preemerging: "You included large unrelated material (compiled files, virtual environments, caches, large data you did not need, or IDE files), or a secret such as a password or key."
+      beginning: "You included several stray items, such as build output, IDE or operating system files, or duplicate or old copies."
+      progressing: "You included one stray item, such as a single temporary file or one old copy."
+      proficient: "You included only what was asked for: no compiled files, virtual environments, caches, large data you did not need, or IDE files, no duplicate or old copies, and no secrets."
     - weight: 3
       description: "Organization"
-      preemerging: "Items are in no clear order or place, so the grader has to hunt for each part."
-      beginning: "Some structure exists, but a file sits in an odd place or the formatting is inconsistent in several places."
-      progressing: "The layout is clear, with one place where a file sits in an odd place or the formatting is inconsistent."
-      proficient: "The layout is clear: source, data, and the README are in a clear folder layout, with code in a logical order and consistent formatting."
+      preemerging: "Your items are in no clear order or place, so the grader has to hunt for each part."
+      beginning: "Your submission has some structure, but a file sits in an odd place or the formatting is inconsistent in several places."
+      progressing: "Your layout is clear, except one file sits in an odd place or the formatting is inconsistent in one spot."
+      proficient: "Your layout is clear: source, data, and the README sit in a clear folder layout, with code in a logical order and consistent formatting."
     - weight: 2
       description: "Naming"
-      preemerging: "Names are default, misleading, or random, so no file, table, or item can be identified from its name alone."
-      beginning: "Some names are descriptive, but several are vague or inconsistent, or the names the assignment specifies are not used."
+      preemerging: "Your names are default, misleading, or random, so no file, table, or item can be identified from its name alone."
+      beginning: "Some of your names are descriptive, but several are vague or inconsistent, or you did not use the names the assignment specifies."
       progressing: "You use the names the assignment specifies (here: a clearly named Collection and clear feature names that match the CSV headers); every other name follows a reasonable convention that you chose, with one or two inconsistencies."
       proficient: "You use the names the assignment specifies (here: a clearly named Collection and clear feature names that match the CSV headers); every other name follows a reasonable convention that you chose and apply consistently, and each name says what the thing is or does."
   readings:
@@ -243,3 +243,10 @@ When you call `annoy_index.get_nns_by_vector`, the `annoy` library assumes that 
 
 ### Calculating a Score for each Nearest Neighbor
 `get_nns_by_vector` does not return the scores, but you can obtain distances which you can insert into your result object for each score by calling `annoy_index.get_distance(i, j)` to get the distance between each item (`i`) in the return set of `get_nns_by_vector` and the `query_vectors[0]` input (`j`).  Since the score is inversely proportional to the distance (that is, higher distances imply a lower score), you can set the score to `1/distance` for each distance.
+
+## What to Turn In
+
+1. Submit one ZIP file exported from your project, in a single Canvas submission.
+2. Name your ZIP and the files in it clearly, and use the same naming convention throughout; this page does not require specific names.
+3. Include a README that answers every bolded question on this page, your source code, the CSV of sample data (describe its headers in the README), and the saved `.json` and `.ann` files if you saved them.
+4. Leave out compiled files, virtual environments, IDE and operating system files, database files created by running your program, duplicate or old copies, and anything secret. If you keep the project in a repository, add a `.gitignore` for these.

@@ -12,7 +12,7 @@ info:
   chatname: "Microsoft Teams"
   submission: "Submit this assignment in Canvas: your survey answers, your answers to the syllabus questions, and the Syllabus Quiz. There is no need to write up any documentation. You may also message me on Microsoft Teams if you have a question or want to say hello, but that is optional."
   vpn: false
-  points: 10
+  points: 15
   rubric:
     - weight: 20
       description: "Personal Survey answers"
@@ -58,10 +58,10 @@ info:
       proficient: "Submitted on or before the due date and time, with no late penalty."
     - weight: 6
       description: "Submission logistics"
-      preemerging: "The submission cannot be found or opened, or it is not the file type asked for (a single Canvas submission with your survey answers, syllabus answers, and headshot, plus the Syllabus Quiz taken in Canvas)."
-      beginning: "Submitted, but in the wrong format or place, split into several submissions, or with links that do not work, so the grader had to search or ask you."
-      progressing: "Submitted as a single Canvas submission with your survey answers, syllabus answers, and headshot, plus the Syllabus Quiz taken in Canvas with one minor problem, such as a link that needs permission or a name that does not match the instructions."
-      proficient: "Submitted as a single Canvas submission with your survey answers, syllabus answers, and headshot, plus the Syllabus Quiz taken in Canvas, in one submission, with every link and attachment opening."
+      preemerging: "The grader cannot find or open your submission, or it is not the file type asked for (a single Canvas submission with your survey answers, syllabus answers, and headshot, plus the Syllabus Quiz taken in Canvas)."
+      beginning: "You submitted, but in the wrong format or place, split across several submissions, or with links that do not work, so the grader had to search or ask you."
+      progressing: "You submitted a single Canvas submission with your survey answers, syllabus answers, and headshot, plus the Syllabus Quiz taken in Canvas, with one minor problem, such as a link that needs permission or a name that does not match the instructions."
+      proficient: "You submitted a single Canvas submission with your survey answers, syllabus answers, and headshot, plus the Syllabus Quiz taken in Canvas, in one submission, and every link and attachment opens."
     - weight: 5
       description: "Documentation"
       preemerging: "No answer write-up, or it is a template with nothing filled in."
@@ -70,26 +70,26 @@ info:
       proficient: "The answers are numbered to match the questions on the page and written in clear sentences, with no README needed (the page says none is required), and a grader can follow it to run or read the work without asking anything."
     - weight: 5
       description: "All required files included"
-      preemerging: "Most required items are missing, or the submission is empty or will not open."
-      beginning: "Several required items are missing, empty, or do not open."
+      preemerging: "Most required items are missing, or your submission is empty or will not open."
+      beginning: "Several required items are missing, empty, or will not open."
       progressing: "Every required item is present except one minor item, or one item does not open."
       proficient: "Every item the page asks for is present and opens: the survey answers, the headshot, the introduction post and reply on the Canvas forum, the syllabus answers, and the Syllabus Quiz."
     - weight: 3
       description: "Nothing extraneous"
-      preemerging: "Large unrelated material is included (unrelated attachments, extra personal data, or files of the wrong type), or a secret such as a password or key is in the submission."
-      beginning: "Several stray items are included, such as build output, IDE or operating system files, or duplicate or old copies."
-      progressing: "One stray item is included, such as a single temporary file or one old copy."
-      proficient: "Only what was asked for is included: no unrelated attachments, extra personal data, or files of the wrong type, no duplicate or old copies, and no secrets."
+      preemerging: "You included large unrelated material (unrelated attachments, extra personal data, or files of the wrong type), or a secret such as a password or key."
+      beginning: "You included several stray items, such as build output, IDE or operating system files, or duplicate or old copies."
+      progressing: "You included one stray item, such as a single temporary file or one old copy."
+      proficient: "You included only what was asked for: no unrelated attachments, extra personal data, or files of the wrong type, no duplicate or old copies, and no secrets."
     - weight: 4
       description: "Organization"
-      preemerging: "Items are in no clear order or place, so the grader has to hunt for each part."
+      preemerging: "Your items are in no clear order or place, so the grader has to hunt for each part."
       beginning: "Some structure exists, but an answer is out of order or hard to match to its question in several places."
       progressing: "The layout is clear, with one place where an answer is out of order or hard to match to its question."
-      proficient: "The layout is clear: answers follow the order of the page's numbered questions, with survey and syllabus answers in clearly separate sections."
+      proficient: "Your layout is clear: answers follow the order of the page's numbered questions, with survey and syllabus answers in clearly separate sections."
     - weight: 3
       description: "Naming"
-      preemerging: "Names are default, misleading, or random, so no file, table, or item can be identified from its name alone."
-      beginning: "Some names are descriptive, but several are vague or inconsistent, or the names the assignment specifies are not used."
+      preemerging: "Your names are default, misleading, or random, so no file, table, or item can be identified from its name alone."
+      beginning: "Some of your names are descriptive, but several are vague or inconsistent, or you did not use the names the assignment specifies."
       progressing: "You use the names the assignment specifies (here: your name or the pseudonym you asked for used the same way everywhere, and a headshot file with a clear name such as lastname_headshot.jpg); every other name follows a reasonable convention that you chose, with one or two inconsistencies."
       proficient: "You use the names the assignment specifies (here: your name or the pseudonym you asked for used the same way everywhere, and a headshot file with a clear name such as lastname_headshot.jpg); every other name follows a reasonable convention that you chose and apply consistently, and each name says what the thing is or does."
   
@@ -182,3 +182,12 @@ Take the Syllabus Quiz in Canvas.  It is built from this course's syllabus, so r
     - b) No. Nothing is accepted then, even with a late penalty or an accommodation
     - c) Yes, if I email the instructor first
     - d) Only during final exams week, not after it
+
+## What to Turn In
+
+1. Submit everything in one Canvas submission for this assignment, and take the Syllabus Quiz in Canvas. You do not need a README or other documentation.
+2. Type your personal survey answers (items 1 to 9 and 13) into the submission, numbered to match the questions.
+3. Attach your headshot as an image file with a clear name.
+4. Type your answers to the ten syllabus questions, numbered to match, and add the extra credit selfie if you send one.
+5. Post your introduction and your reply to a classmate on the Canvas Introductions forum (items 11 and 12). You post these on the forum; you do not attach them.
+6. Attach nothing else, such as unrelated files or extra personal data.
