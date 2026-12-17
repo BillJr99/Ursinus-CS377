@@ -19,37 +19,37 @@ info:
       preemerging: "Survey answers: at most one of items 1 to 9 each answered in your own words, your name, nickname, and pronouns, and an honest answer to what worries and excites you is present, or the work does not run or open."
       beginning: "Survey answers: only some of items 1 to 9 each answered in your own words, your name, nickname, and pronouns, and an honest answer to what worries and excites you are present or correct, or the work runs only on the simplest case."
       progressing: "Survey answers: items 1 to 9 each answered in your own words, your name, nickname, and pronouns, and an honest answer to what worries and excites you are all present and work, with one minor error or omission."
-      proficient: "Survey answers: items 1 to 9 each answered in your own words, your name, nickname, and pronouns, and an honest answer to what worries and excites you are all present, correct, and work as the instructions describe."
+      proficient: "Survey answers: items 1 to 9 each answered in your own words, your name, nickname, and pronouns, and an honest answer to what worries and excites you are all present and correct, and they work as the instructions describe."
     - weight: 5
       description: "Headshot attached"
       preemerging: "Headshot: at most one of a clear photo of you attached to the Canvas submission, your face visible, and a common image format that opens is present, or the work does not run or open."
       beginning: "Headshot: only some of a clear photo of you attached to the Canvas submission, your face visible, and a common image format that opens are present or correct, or the work runs only on the simplest case."
       progressing: "Headshot: a clear photo of you attached to the Canvas submission, your face visible, and a common image format that opens are all present and work, with one minor error or omission."
-      proficient: "Headshot: a clear photo of you attached to the Canvas submission, your face visible, and a common image format that opens are all present, correct, and work as the instructions describe."
+      proficient: "Headshot: a clear photo of you attached to the Canvas submission, your face visible, and a common image format that opens are all present and correct, and they work as the instructions describe."
     - weight: 12
       description: "Introduction and reply on the Canvas forum"
       preemerging: "Forum posts: at most one of a short introduction and hello posted on the Introductions discussion and a reply to at least one person's introduction, preferring one with no reply yet is present, or the work does not run or open."
       beginning: "Forum posts: only some of a short introduction and hello posted on the Introductions discussion and a reply to at least one person's introduction, preferring one with no reply yet are present or correct, or the work runs only on the simplest case."
       progressing: "Forum posts: a short introduction and hello posted on the Introductions discussion and a reply to at least one person's introduction, preferring one with no reply yet are all present and work, with one minor error or omission."
-      proficient: "Forum posts: a short introduction and hello posted on the Introductions discussion and a reply to at least one person's introduction, preferring one with no reply yet are all present, correct, and work as the instructions describe."
+      proficient: "Forum posts: a short introduction and hello posted on the Introductions discussion and a reply to at least one person's introduction, preferring one with no reply yet are all present and correct, and they work as the instructions describe."
     - weight: 3
       description: "Pseudonym request (item 13)"
       preemerging: "Item 13: at most one of a clear yes or no on using a pseudonym and the pseudonym named if yes is present, or the work does not run or open."
       beginning: "Item 13: only some of a clear yes or no on using a pseudonym and the pseudonym named if yes are present or correct, or the work runs only on the simplest case."
       progressing: "Item 13: a clear yes or no on using a pseudonym and the pseudonym named if yes are all present and work, with one minor error or omission."
-      proficient: "Item 13: a clear yes or no on using a pseudonym and the pseudonym named if yes are all present, correct, and work as the instructions describe."
+      proficient: "Item 13: a clear yes or no on using a pseudonym and the pseudonym named if yes are all present and correct, and they work as the instructions describe."
     - weight: 20
       description: "Syllabus questions 1 to 10"
       preemerging: "Syllabus answers: at most one of True/False items 1 to 5 correct, items 6 to 8 (help room, office hours, tutoring link) correct, and items 9 and 10 (late reduction per day, slack days) correct is present, or the work does not run or open."
       beginning: "Syllabus answers: only some of True/False items 1 to 5 correct, items 6 to 8 (help room, office hours, tutoring link) correct, and items 9 and 10 (late reduction per day, slack days) correct are present or correct, or the work runs only on the simplest case."
       progressing: "Syllabus answers: True/False items 1 to 5 correct, items 6 to 8 (help room, office hours, tutoring link) correct, and items 9 and 10 (late reduction per day, slack days) correct are all present and work, with one minor error or omission."
-      proficient: "Syllabus answers: True/False items 1 to 5 correct, items 6 to 8 (help room, office hours, tutoring link) correct, and items 9 and 10 (late reduction per day, slack days) correct are all present, correct, and work as the instructions describe."
+      proficient: "Syllabus answers: True/False items 1 to 5 correct, items 6 to 8 (help room, office hours, tutoring link) correct, and items 9 and 10 (late reduction per day, slack days) correct are all present and correct, and they work as the instructions describe."
     - weight: 6
       description: "Syllabus Quiz"
       preemerging: "Quiz: at most one of all four policy questions answered in Canvas and answers that match the syllabus (10% per day, closes after 10 days, On-Time Submissions category, nothing accepted in finals week) is present, or the work does not run or open."
       beginning: "Quiz: only some of all four policy questions answered in Canvas and answers that match the syllabus (10% per day, closes after 10 days, On-Time Submissions category, nothing accepted in finals week) are present or correct, or the work runs only on the simplest case."
       progressing: "Quiz: all four policy questions answered in Canvas and answers that match the syllabus (10% per day, closes after 10 days, On-Time Submissions category, nothing accepted in finals week) are all present and work, with one minor error or omission."
-      proficient: "Quiz: all four policy questions answered in Canvas and answers that match the syllabus (10% per day, closes after 10 days, On-Time Submissions category, nothing accepted in finals week) are all present, correct, and work as the instructions describe."
+      proficient: "Quiz: all four policy questions answered in Canvas and answers that match the syllabus (10% per day, closes after 10 days, On-Time Submissions category, nothing accepted in finals week) are all present and correct, and they work as the instructions describe."
     - weight: 8
       description: "Submitted on time"
       preemerging: "Submitted 6 to 10 days late, so the 10% per day late penalty applies and the deliverable is about to close (it closes 10 days after the due date, and nothing is accepted in finals week)."
@@ -59,7 +59,7 @@ info:
     - weight: 6
       description: "Submission logistics"
       preemerging: "The submission cannot be found or opened, or it is not the file type asked for (a single Canvas submission with your survey answers, syllabus answers, and headshot, plus the Syllabus Quiz taken in Canvas)."
-      beginning: "Submitted, but in the wrong format or place, split into several submissions, or with links that do not work, so the grader had to search or ask."
+      beginning: "Submitted, but in the wrong format or place, split into several submissions, or with links that do not work, so the grader had to search or ask you."
       progressing: "Submitted as a single Canvas submission with your survey answers, syllabus answers, and headshot, plus the Syllabus Quiz taken in Canvas with one minor problem, such as a link that needs permission or a name that does not match the instructions."
       proficient: "Submitted as a single Canvas submission with your survey answers, syllabus answers, and headshot, plus the Syllabus Quiz taken in Canvas, in one submission, with every link and attachment opening."
     - weight: 5
@@ -85,13 +85,13 @@ info:
       preemerging: "Items are in no clear order or place, so the grader has to hunt for each part."
       beginning: "Some structure exists, but an answer is out of order or hard to match to its question in several places."
       progressing: "The layout is clear, with one place where an answer is out of order or hard to match to its question."
-      proficient: "The layout is clear and consistent: answers follow the order of the page's numbered questions, with survey and syllabus answers in clearly separate sections."
+      proficient: "The layout is clear: answers follow the order of the page's numbered questions, with survey and syllabus answers in clearly separate sections."
     - weight: 3
       description: "Naming"
       preemerging: "Names are default, misleading, or random, so no file, table, or item can be identified from its name alone."
       beginning: "Some names are descriptive, but several are vague or inconsistent, or the names the assignment specifies are not used."
-      progressing: "Uses the names the assignment specifies (for this page: your name or the pseudonym you asked for used the same way everywhere, and a headshot file with a clear name such as lastname_headshot.jpg); other names follow a reasonable convention of your choosing, with one or two inconsistencies."
-      proficient: "Uses the names the assignment specifies (for this page: your name or the pseudonym you asked for used the same way everywhere, and a headshot file with a clear name such as lastname_headshot.jpg); every other name follows a reasonable convention of your choosing, applied consistently, and says what the thing is or does."
+      progressing: "You use the names the assignment specifies (here: your name or the pseudonym you asked for used the same way everywhere, and a headshot file with a clear name such as lastname_headshot.jpg); every other name follows a reasonable convention that you chose, with one or two inconsistencies."
+      proficient: "You use the names the assignment specifies (here: your name or the pseudonym you asked for used the same way everywhere, and a headshot file with a clear name such as lastname_headshot.jpg); every other name follows a reasonable convention that you chose and apply consistently, and each name says what the thing is or does."
   
 tags:
   - introduction

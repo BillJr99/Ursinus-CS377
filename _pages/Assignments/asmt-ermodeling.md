@@ -13,19 +13,19 @@ info:
       preemerging: "Exercise 2: at most one of every part of the exercise is answered, the answer matches what the exercise specifies (entities, relationships, keys, or cardinalities as asked), and diagrams or tables are legible and labeled is present, or the work does not run or open."
       beginning: "Exercise 2: only some of every part of the exercise is answered, the answer matches what the exercise specifies (entities, relationships, keys, or cardinalities as asked), and diagrams or tables are legible and labeled are present or correct, or the work runs only on the simplest case."
       progressing: "Exercise 2: every part of the exercise is answered, the answer matches what the exercise specifies (entities, relationships, keys, or cardinalities as asked), and diagrams or tables are legible and labeled are all present and work, with one minor error or omission."
-      proficient: "Exercise 2: every part of the exercise is answered, the answer matches what the exercise specifies (entities, relationships, keys, or cardinalities as asked), and diagrams or tables are legible and labeled are all present, correct, and work as the instructions describe."
+      proficient: "Exercise 2: every part of the exercise is answered, the answer matches what the exercise specifies (entities, relationships, keys, or cardinalities as asked), and diagrams or tables are legible and labeled are all present and correct, and they work as the instructions describe."
     - weight: 25
       description: "Chapter 8 Exercise 4"
       preemerging: "Exercise 4: at most one of every part of the exercise is answered, the answer matches what the exercise specifies (entities, relationships, keys, or cardinalities as asked), and diagrams or tables are legible and labeled is present, or the work does not run or open."
       beginning: "Exercise 4: only some of every part of the exercise is answered, the answer matches what the exercise specifies (entities, relationships, keys, or cardinalities as asked), and diagrams or tables are legible and labeled are present or correct, or the work runs only on the simplest case."
       progressing: "Exercise 4: every part of the exercise is answered, the answer matches what the exercise specifies (entities, relationships, keys, or cardinalities as asked), and diagrams or tables are legible and labeled are all present and work, with one minor error or omission."
-      proficient: "Exercise 4: every part of the exercise is answered, the answer matches what the exercise specifies (entities, relationships, keys, or cardinalities as asked), and diagrams or tables are legible and labeled are all present, correct, and work as the instructions describe."
+      proficient: "Exercise 4: every part of the exercise is answered, the answer matches what the exercise specifies (entities, relationships, keys, or cardinalities as asked), and diagrams or tables are legible and labeled are all present and correct, and they work as the instructions describe."
     - weight: 25
       description: "Chapter 8 Exercise 5"
       preemerging: "Exercise 5: at most one of every part of the exercise is answered, the answer matches what the exercise specifies (entities, relationships, keys, or cardinalities as asked), and diagrams or tables are legible and labeled is present, or the work does not run or open."
       beginning: "Exercise 5: only some of every part of the exercise is answered, the answer matches what the exercise specifies (entities, relationships, keys, or cardinalities as asked), and diagrams or tables are legible and labeled are present or correct, or the work runs only on the simplest case."
       progressing: "Exercise 5: every part of the exercise is answered, the answer matches what the exercise specifies (entities, relationships, keys, or cardinalities as asked), and diagrams or tables are legible and labeled are all present and work, with one minor error or omission."
-      proficient: "Exercise 5: every part of the exercise is answered, the answer matches what the exercise specifies (entities, relationships, keys, or cardinalities as asked), and diagrams or tables are legible and labeled are all present, correct, and work as the instructions describe."
+      proficient: "Exercise 5: every part of the exercise is answered, the answer matches what the exercise specifies (entities, relationships, keys, or cardinalities as asked), and diagrams or tables are legible and labeled are all present and correct, and they work as the instructions describe."
     - weight: 5
       description: "Submitted on time"
       preemerging: "Submitted 6 to 10 days late, so the 10% per day late penalty applies and the deliverable is about to close (it closes 10 days after the due date, and nothing is accepted in finals week)."
@@ -35,7 +35,7 @@ info:
     - weight: 3
       description: "Submission logistics"
       preemerging: "The submission cannot be found or opened, or it is not the file type asked for (one ZIP file exported from the project, submitted in Canvas)."
-      beginning: "Submitted, but in the wrong format or place, split into several submissions, or with links that do not work, so the grader had to search or ask."
+      beginning: "Submitted, but in the wrong format or place, split into several submissions, or with links that do not work, so the grader had to search or ask you."
       progressing: "Submitted as one ZIP file exported from the project, submitted in Canvas with one minor problem, such as a link that needs permission or a name that does not match the instructions."
       proficient: "Submitted as one ZIP file exported from the project, submitted in Canvas, in one submission, with every link and attachment opening."
     - weight: 5
@@ -61,13 +61,13 @@ info:
       preemerging: "Items are in no clear order or place, so the grader has to hunt for each part."
       beginning: "Some structure exists, but an answer is out of order or unlabeled in several places."
       progressing: "The layout is clear, with one place where an answer is out of order or unlabeled."
-      proficient: "The layout is clear and consistent: answers are grouped by exercise in the order the textbook lists them, each labeled with its exercise number."
+      proficient: "The layout is clear: answers are grouped by exercise in the order the textbook lists them, each labeled with its exercise number."
     - weight: 2
       description: "Naming"
       preemerging: "Names are default, misleading, or random, so no file, table, or item can be identified from its name alone."
       beginning: "Some names are descriptive, but several are vague or inconsistent, or the names the assignment specifies are not used."
-      progressing: "Uses the names the assignment specifies (for this page: files and sections labeled with the chapter and exercise number, for example ch8-ex2); other names follow a reasonable convention of your choosing, with one or two inconsistencies."
-      proficient: "Uses the names the assignment specifies (for this page: files and sections labeled with the chapter and exercise number, for example ch8-ex2); every other name follows a reasonable convention of your choosing, applied consistently, and says what the thing is or does."
+      progressing: "You use the names the assignment specifies (here: files and sections labeled with the chapter and exercise number, for example ch8-ex2); every other name follows a reasonable convention that you chose, with one or two inconsistencies."
+      proficient: "You use the names the assignment specifies (here: files and sections labeled with the chapter and exercise number, for example ch8-ex2); every other name follows a reasonable convention that you chose and apply consistently, and each name says what the thing is or does."
   goals:
     - To read and interpret relational models for database systems according to specifications
   readings:

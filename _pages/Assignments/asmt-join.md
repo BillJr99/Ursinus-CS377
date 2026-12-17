@@ -13,31 +13,31 @@ info:
       preemerging: "Join statements: at most one of each join written with explicit JOIN ... ON ... (no comma-separated tables), the join type named (INNER, LEFT, RIGHT, FULL OUTER) matches the question, and the ON condition uses the shared column is present, or the work does not run or open."
       beginning: "Join statements: only some of each join written with explicit JOIN ... ON ... (no comma-separated tables), the join type named (INNER, LEFT, RIGHT, FULL OUTER) matches the question, and the ON condition uses the shared column are present or correct, or the work runs only on the simplest case."
       progressing: "Join statements: each join written with explicit JOIN ... ON ... (no comma-separated tables), the join type named (INNER, LEFT, RIGHT, FULL OUTER) matches the question, and the ON condition uses the shared column are all present and work, with one minor error or omission."
-      proficient: "Join statements: each join written with explicit JOIN ... ON ... (no comma-separated tables), the join type named (INNER, LEFT, RIGHT, FULL OUTER) matches the question, and the ON condition uses the shared column are all present, correct, and work as the instructions describe."
+      proficient: "Join statements: each join written with explicit JOIN ... ON ... (no comma-separated tables), the join type named (INNER, LEFT, RIGHT, FULL OUTER) matches the question, and the ON condition uses the shared column are all present and correct, and they work as the instructions describe."
     - weight: 5
       description: "Read the tables first: join columns and unmatched rows"
       preemerging: "Hand tracing: at most one of the shared join column or columns identified and the rows that will not find a match listed is present, or the work does not run or open."
       beginning: "Hand tracing: only some of the shared join column or columns identified and the rows that will not find a match listed are present or correct, or the work runs only on the simplest case."
       progressing: "Hand tracing: the shared join column or columns identified and the rows that will not find a match listed are all present and work, with one minor error or omission."
-      proficient: "Hand tracing: the shared join column or columns identified and the rows that will not find a match listed are all present, correct, and work as the instructions describe."
+      proficient: "Hand tracing: the shared join column or columns identified and the rows that will not find a match listed are all present and correct, and they work as the instructions describe."
     - weight: 20
       description: "Result tables"
       preemerging: "Result tables: at most one of every row the join produces is shown, no missing matches and no invented rows, and a table for each exercise and join type asked is present, or the work does not run or open."
       beginning: "Result tables: only some of every row the join produces is shown, no missing matches and no invented rows, and a table for each exercise and join type asked are present or correct, or the work runs only on the simplest case."
       progressing: "Result tables: every row the join produces is shown, no missing matches and no invented rows, and a table for each exercise and join type asked are all present and work, with one minor error or omission."
-      proficient: "Result tables: every row the join produces is shown, no missing matches and no invented rows, and a table for each exercise and join type asked are all present, correct, and work as the instructions describe."
+      proficient: "Result tables: every row the join produces is shown, no missing matches and no invented rows, and a table for each exercise and join type asked are all present and correct, and they work as the instructions describe."
     - weight: 15
       description: "NULLs for unmatched rows in outer joins"
       preemerging: "Outer join results: at most one of preserved unmatched rows are shown, NULL appears in the columns from the other table, and rows with NULL in the join column are treated as matching nothing is present, or the work does not run or open."
       beginning: "Outer join results: only some of preserved unmatched rows are shown, NULL appears in the columns from the other table, and rows with NULL in the join column are treated as matching nothing are present or correct, or the work runs only on the simplest case."
       progressing: "Outer join results: preserved unmatched rows are shown, NULL appears in the columns from the other table, and rows with NULL in the join column are treated as matching nothing are all present and work, with one minor error or omission."
-      proficient: "Outer join results: preserved unmatched rows are shown, NULL appears in the columns from the other table, and rows with NULL in the join column are treated as matching nothing are all present, correct, and work as the instructions describe."
+      proficient: "Outer join results: preserved unmatched rows are shown, NULL appears in the columns from the other table, and rows with NULL in the join column are treated as matching nothing are all present and correct, and they work as the instructions describe."
     - weight: 15
       description: "Explanation of kept and dropped rows"
       preemerging: "Explanations: at most one of one or two sentences for each unmatched row, each names which side of the join the row came from, and each says why the row was kept or dropped for that join type is present, or the work does not run or open."
       beginning: "Explanations: only some of one or two sentences for each unmatched row, each names which side of the join the row came from, and each says why the row was kept or dropped for that join type are present or correct, or the work runs only on the simplest case."
       progressing: "Explanations: one or two sentences for each unmatched row, each names which side of the join the row came from, and each says why the row was kept or dropped for that join type are all present and work, with one minor error or omission."
-      proficient: "Explanations: one or two sentences for each unmatched row, each names which side of the join the row came from, and each says why the row was kept or dropped for that join type are all present, correct, and work as the instructions describe."
+      proficient: "Explanations: one or two sentences for each unmatched row, each names which side of the join the row came from, and each says why the row was kept or dropped for that join type are all present and correct, and they work as the instructions describe."
     - weight: 5
       description: "Submitted on time"
       preemerging: "Submitted 6 to 10 days late, so the 10% per day late penalty applies and the deliverable is about to close (it closes 10 days after the due date, and nothing is accepted in finals week)."
@@ -47,7 +47,7 @@ info:
     - weight: 3
       description: "Submission logistics"
       preemerging: "The submission cannot be found or opened, or it is not the file type asked for (one ZIP file exported from the project, submitted in Canvas)."
-      beginning: "Submitted, but in the wrong format or place, split into several submissions, or with links that do not work, so the grader had to search or ask."
+      beginning: "Submitted, but in the wrong format or place, split into several submissions, or with links that do not work, so the grader had to search or ask you."
       progressing: "Submitted as one ZIP file exported from the project, submitted in Canvas with one minor problem, such as a link that needs permission or a name that does not match the instructions."
       proficient: "Submitted as one ZIP file exported from the project, submitted in Canvas, in one submission, with every link and attachment opening."
     - weight: 5
@@ -73,13 +73,13 @@ info:
       preemerging: "Items are in no clear order or place, so the grader has to hunt for each part."
       beginning: "Some structure exists, but an answer is out of order or unlabeled in several places."
       progressing: "The layout is clear, with one place where an answer is out of order or unlabeled."
-      proficient: "The layout is clear and consistent: answers are grouped by exercise in the order the textbook lists them, each labeled with its exercise number."
+      proficient: "The layout is clear: answers are grouped by exercise in the order the textbook lists them, each labeled with its exercise number."
     - weight: 2
       description: "Naming"
       preemerging: "Names are default, misleading, or random, so no file, table, or item can be identified from its name alone."
       beginning: "Some names are descriptive, but several are vague or inconsistent, or the names the assignment specifies are not used."
-      progressing: "Uses the names the assignment specifies (for this page: answers labeled with the exercise number and join type, for example ex1-left-join); other names follow a reasonable convention of your choosing, with one or two inconsistencies."
-      proficient: "Uses the names the assignment specifies (for this page: answers labeled with the exercise number and join type, for example ex1-left-join); every other name follows a reasonable convention of your choosing, applied consistently, and says what the thing is or does."
+      progressing: "You use the names the assignment specifies (here: answers labeled with the exercise number and join type, for example ex1-left-join); every other name follows a reasonable convention that you chose, with one or two inconsistencies."
+      proficient: "You use the names the assignment specifies (here: answers labeled with the exercise number and join type, for example ex1-left-join); every other name follows a reasonable convention that you chose and apply consistently, and each name says what the thing is or does."
   goals:
     - To read and interpret relational models for database systems according to specifications
   readings:

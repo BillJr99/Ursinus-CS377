@@ -39,44 +39,44 @@ info:
       - description: "Naming"
         one: "Names are default, vague, or misleading, or the names the assignment specifies are not used."
         two: "Some names are descriptive; several are vague or inconsistent."
-        three: "Uses the names the assignment specifies; other names follow a reasonable convention of your choosing, applied consistently."
+        three: "You use the names the assignment specifies; every other name follows a reasonable convention that you chose and apply consistently."
   rubric:
     - weight: 15
       description: "Insurance schema created with sqlite3"
       preemerging: "Schema: at most one of the sqlite3 library used, every table of the insurance schema created, including DEPENDENTCOVERAGE, and the primary and foreign keys from the reference schema is present, or the work does not run or open."
       beginning: "Schema: only some of the sqlite3 library used, every table of the insurance schema created, including DEPENDENTCOVERAGE, and the primary and foreign keys from the reference schema are present or correct, or the work runs only on the simplest case."
       progressing: "Schema: the sqlite3 library used, every table of the insurance schema created, including DEPENDENTCOVERAGE, and the primary and foreign keys from the reference schema are all present and work, with one minor error or omission."
-      proficient: "Schema: the sqlite3 library used, every table of the insurance schema created, including DEPENDENTCOVERAGE, and the primary and foreign keys from the reference schema are all present, correct, and work as the instructions describe."
+      proficient: "Schema: the sqlite3 library used, every table of the insurance schema created, including DEPENDENTCOVERAGE, and the primary and foreign keys from the reference schema are all present and correct, and they work as the instructions describe."
     - weight: 10
       description: "Records inserted"
       preemerging: "Inserts: at most one of sample employees inserted, sample dependents inserted, and inserts run without errors is present, or the work does not run or open."
       beginning: "Inserts: only some of sample employees inserted, sample dependents inserted, and inserts run without errors are present or correct, or the work runs only on the simplest case."
       progressing: "Inserts: sample employees inserted, sample dependents inserted, and inserts run without errors are all present and work, with one minor error or omission."
-      proficient: "Inserts: sample employees inserted, sample dependents inserted, and inserts run without errors are all present, correct, and work as the instructions describe."
+      proficient: "Inserts: sample employees inserted, sample dependents inserted, and inserts run without errors are all present and correct, and they work as the instructions describe."
     - weight: 12
       description: "Function to add an employee's dependents"
       preemerging: "Function: at most one of one function that takes the employee, it adds that employee's dependents to the database, and it is called from the program is present, or the work does not run or open."
       beginning: "Function: only some of one function that takes the employee, it adds that employee's dependents to the database, and it is called from the program are present or correct, or the work runs only on the simplest case."
       progressing: "Function: one function that takes the employee, it adds that employee's dependents to the database, and it is called from the program are all present and work, with one minor error or omission."
-      proficient: "Function: one function that takes the employee, it adds that employee's dependents to the database, and it is called from the program are all present, correct, and work as the instructions describe."
+      proficient: "Function: one function that takes the employee, it adds that employee's dependents to the database, and it is called from the program are all present and correct, and they work as the instructions describe."
     - weight: 10
       description: "Look up the employee's dependents"
       preemerging: "Lookup: at most one of a query that finds the employee's dependents, it uses the employee's key, and it handles an employee with no dependents is present, or the work does not run or open."
       beginning: "Lookup: only some of a query that finds the employee's dependents, it uses the employee's key, and it handles an employee with no dependents are present or correct, or the work runs only on the simplest case."
       progressing: "Lookup: a query that finds the employee's dependents, it uses the employee's key, and it handles an employee with no dependents are all present and work, with one minor error or omission."
-      proficient: "Lookup: a query that finds the employee's dependents, it uses the employee's key, and it handles an employee with no dependents are all present, correct, and work as the instructions describe."
+      proficient: "Lookup: a query that finds the employee's dependents, it uses the employee's key, and it handles an employee with no dependents are all present and correct, and they work as the instructions describe."
     - weight: 12
       description: "Loop adds a DEPENDENTCOVERAGE row per dependent"
       preemerging: "Loop: at most one of a loop over the dependents found, one DEPENDENTCOVERAGE row inserted for each, and no dependent skipped or duplicated is present, or the work does not run or open."
       beginning: "Loop: only some of a loop over the dependents found, one DEPENDENTCOVERAGE row inserted for each, and no dependent skipped or duplicated are present or correct, or the work runs only on the simplest case."
       progressing: "Loop: a loop over the dependents found, one DEPENDENTCOVERAGE row inserted for each, and no dependent skipped or duplicated are all present and work, with one minor error or omission."
-      proficient: "Loop: a loop over the dependents found, one DEPENDENTCOVERAGE row inserted for each, and no dependent skipped or duplicated are all present, correct, and work as the instructions describe."
+      proficient: "Loop: a loop over the dependents found, one DEPENDENTCOVERAGE row inserted for each, and no dependent skipped or duplicated are all present and correct, and they work as the instructions describe."
     - weight: 6
       description: "Result shown"
       preemerging: "Verification: at most one of a query that prints the DEPENDENTCOVERAGE rows and the printed rows match the dependents is present, or the work does not run or open."
       beginning: "Verification: only some of a query that prints the DEPENDENTCOVERAGE rows and the printed rows match the dependents are present or correct, or the work runs only on the simplest case."
       progressing: "Verification: a query that prints the DEPENDENTCOVERAGE rows and the printed rows match the dependents are all present and work, with one minor error or omission."
-      proficient: "Verification: a query that prints the DEPENDENTCOVERAGE rows and the printed rows match the dependents are all present, correct, and work as the instructions describe."
+      proficient: "Verification: a query that prints the DEPENDENTCOVERAGE rows and the printed rows match the dependents are all present and correct, and they work as the instructions describe."
     - weight: 10
       description: "Use of first-draft feedback"
       preemerging: "No sign that the first-draft feedback was read, and the revision does not mention it."
@@ -92,7 +92,7 @@ info:
     - weight: 3
       description: "Submission logistics"
       preemerging: "The submission cannot be found or opened, or it is not the file type asked for (one ZIP file exported from the project, submitted in Canvas)."
-      beginning: "Submitted, but in the wrong format or place, split into several submissions, or with links that do not work, so the grader had to search or ask."
+      beginning: "Submitted, but in the wrong format or place, split into several submissions, or with links that do not work, so the grader had to search or ask you."
       progressing: "Submitted as one ZIP file exported from the project, submitted in Canvas with one minor problem, such as a link that needs permission or a name that does not match the instructions."
       proficient: "Submitted as one ZIP file exported from the project, submitted in Canvas, in one submission, with every link and attachment opening."
     - weight: 5
@@ -118,13 +118,13 @@ info:
       preemerging: "Items are in no clear order or place, so the grader has to hunt for each part."
       beginning: "Some structure exists, but a file sits in an odd place or the formatting is inconsistent in several places."
       progressing: "The layout is clear, with one place where a file sits in an odd place or the formatting is inconsistent."
-      proficient: "The layout is clear and consistent: source, data, and the README are in a clear folder layout, with code in a logical order and consistent formatting."
+      proficient: "The layout is clear: source, data, and the README are in a clear folder layout, with code in a logical order and consistent formatting."
     - weight: 2
       description: "Naming"
       preemerging: "Names are default, misleading, or random, so no file, table, or item can be identified from its name alone."
       beginning: "Some names are descriptive, but several are vague or inconsistent, or the names the assignment specifies are not used."
-      progressing: "Uses the names the assignment specifies (for this page: table and column names that match the reference schema, and a function name that says it adds dependents); other names follow a reasonable convention of your choosing, with one or two inconsistencies."
-      proficient: "Uses the names the assignment specifies (for this page: table and column names that match the reference schema, and a function name that says it adds dependents); every other name follows a reasonable convention of your choosing, applied consistently, and says what the thing is or does."
+      progressing: "You use the names the assignment specifies (here: table and column names that match the reference schema, and a function name that says it adds dependents); every other name follows a reasonable convention that you chose, with one or two inconsistencies."
+      proficient: "You use the names the assignment specifies (here: table and column names that match the reference schema, and a function name that says it adds dependents); every other name follows a reasonable convention that you chose and apply consistently, and each name says what the thing is or does."
   readings:
     - rtitle: "The Entity Relational (ER) Model Activity"
       rlink: "../Activities/ERModel"

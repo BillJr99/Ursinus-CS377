@@ -40,62 +40,62 @@ info:
       - description: "Naming"
         one: "Names are default, vague, or misleading, or the names the assignment specifies are not used."
         two: "Some names are descriptive; several are vague or inconsistent."
-        three: "Uses the names the assignment specifies; other names follow a reasonable convention of your choosing, applied consistently."
+        three: "You use the names the assignment specifies; every other name follows a reasonable convention that you chose and apply consistently."
   rubric:
     - weight: 8
       description: "Proposal document"
       preemerging: "Proposal: at most one of the names of all students, a summary of the project, each student's responsibilities, and the same document sent by each student to the instructor for approval is present, or the work does not run or open."
       beginning: "Proposal: only some of the names of all students, a summary of the project, each student's responsibilities, and the same document sent by each student to the instructor for approval are present or correct, or the work runs only on the simplest case."
       progressing: "Proposal: the names of all students, a summary of the project, each student's responsibilities, and the same document sent by each student to the instructor for approval are all present and work, with one minor error or omission."
-      proficient: "Proposal: the names of all students, a summary of the project, each student's responsibilities, and the same document sent by each student to the instructor for approval are all present, correct, and work as the instructions describe."
+      proficient: "Proposal: the names of all students, a summary of the project, each student's responsibilities, and the same document sent by each student to the instructor for approval are all present and correct, and they work as the instructions describe."
     - weight: 3
       description: "Group of two or three"
       preemerging: "Group: at most one of at least 2 and up to 3 members and the group approved by the instructor by email is present, or the work does not run or open."
       beginning: "Group: only some of at least 2 and up to 3 members and the group approved by the instructor by email are present or correct, or the work runs only on the simplest case."
       progressing: "Group: at least 2 and up to 3 members and the group approved by the instructor by email are all present and work, with one minor error or omission."
-      proficient: "Group: at least 2 and up to 3 members and the group approved by the instructor by email are all present, correct, and work as the instructions describe."
+      proficient: "Group: at least 2 and up to 3 members and the group approved by the instructor by email are all present and correct, and they work as the instructions describe."
     - weight: 10
       description: "Database design"
       preemerging: "Design: at most one of table or collection design, relationships between them, and a design that fits the application domain is present, or the work does not run or open."
       beginning: "Design: only some of table or collection design, relationships between them, and a design that fits the application domain are present or correct, or the work runs only on the simplest case."
       progressing: "Design: table or collection design, relationships between them, and a design that fits the application domain are all present and work, with one minor error or omission."
-      proficient: "Design: table or collection design, relationships between them, and a design that fits the application domain are all present, correct, and work as the instructions describe."
+      proficient: "Design: table or collection design, relationships between them, and a design that fits the application domain are all present and correct, and they work as the instructions describe."
     - weight: 6
       description: "Architecture models and application domain"
       preemerging: "Architecture: at most one of an architecture model or diagram and the application domain described is present, or the work does not run or open."
       beginning: "Architecture: only some of an architecture model or diagram and the application domain described are present or correct, or the work runs only on the simplest case."
       progressing: "Architecture: an architecture model or diagram and the application domain described are all present and work, with one minor error or omission."
-      proficient: "Architecture: an architecture model or diagram and the application domain described are all present, correct, and work as the instructions describe."
+      proficient: "Architecture: an architecture model or diagram and the application domain described are all present and correct, and they work as the instructions describe."
     - weight: 10
       description: "Data collection program"
       preemerging: "Program: at most one of inserts values, queries values, and updates values as the system needs is present, or the work does not run or open."
       beginning: "Program: only some of inserts values, queries values, and updates values as the system needs are present or correct, or the work runs only on the simplest case."
       progressing: "Program: inserts values, queries values, and updates values as the system needs are all present and work, with one minor error or omission."
-      proficient: "Program: inserts values, queries values, and updates values as the system needs are all present, correct, and work as the instructions describe."
+      proficient: "Program: inserts values, queries values, and updates values as the system needs are all present and correct, and they work as the instructions describe."
     - weight: 10
       description: "RESTful web service interface"
       preemerging: "Web service: at most one of exposes the database functionality to an end user, CRUD mapped to HTTP methods, and status codes for missing or invalid input is present, or the work does not run or open."
       beginning: "Web service: only some of exposes the database functionality to an end user, CRUD mapped to HTTP methods, and status codes for missing or invalid input are present or correct, or the work runs only on the simplest case."
       progressing: "Web service: exposes the database functionality to an end user, CRUD mapped to HTTP methods, and status codes for missing or invalid input are all present and work, with one minor error or omission."
-      proficient: "Web service: exposes the database functionality to an end user, CRUD mapped to HTTP methods, and status codes for missing or invalid input are all present, correct, and work as the instructions describe."
+      proficient: "Web service: exposes the database functionality to an end user, CRUD mapped to HTTP methods, and status codes for missing or invalid input are all present and correct, and they work as the instructions describe."
     - weight: 5
       description: "Testing with curl or a client"
       preemerging: "Tests: at most one of a request for each main operation, the commands or client code included, and results recorded is present, or the work does not run or open."
       beginning: "Tests: only some of a request for each main operation, the commands or client code included, and results recorded are present or correct, or the work runs only on the simplest case."
       progressing: "Tests: a request for each main operation, the commands or client code included, and results recorded are all present and work, with one minor error or omission."
-      proficient: "Tests: a request for each main operation, the commands or client code included, and results recorded are all present, correct, and work as the instructions describe."
+      proficient: "Tests: a request for each main operation, the commands or client code included, and results recorded are all present and correct, and they work as the instructions describe."
     - weight: 6
       description: "Version control and contributions"
       preemerging: "Contributions: at most one of each student has meaningful check-ins on version control (or code commented with initials) and a readable history is present, or the work does not run or open."
       beginning: "Contributions: only some of each student has meaningful check-ins on version control (or code commented with initials) and a readable history are present or correct, or the work runs only on the simplest case."
       progressing: "Contributions: each student has meaningful check-ins on version control (or code commented with initials) and a readable history are all present and work, with one minor error or omission."
-      proficient: "Contributions: each student has meaningful check-ins on version control (or code commented with initials) and a readable history are all present, correct, and work as the instructions describe."
+      proficient: "Contributions: each student has meaningful check-ins on version control (or code commented with initials) and a readable history are all present and correct, and they work as the instructions describe."
     - weight: 7
       description: "Final presentation"
       preemerging: "Presentation: at most one of given live to the class, every student has a speaking role, and covers the design, the program, and a demo is present, or the work does not run or open."
       beginning: "Presentation: only some of given live to the class, every student has a speaking role, and covers the design, the program, and a demo are present or correct, or the work runs only on the simplest case."
       progressing: "Presentation: given live to the class, every student has a speaking role, and covers the design, the program, and a demo are all present and work, with one minor error or omission."
-      proficient: "Presentation: given live to the class, every student has a speaking role, and covers the design, the program, and a demo are all present, correct, and work as the instructions describe."
+      proficient: "Presentation: given live to the class, every student has a speaking role, and covers the design, the program, and a demo are all present and correct, and they work as the instructions describe."
     - weight: 10
       description: "Use of first-draft feedback"
       preemerging: "No sign that the first-draft feedback was read, and the revision does not mention it."
@@ -111,7 +111,7 @@ info:
     - weight: 3
       description: "Submission logistics"
       preemerging: "The submission cannot be found or opened, or it is not the file type asked for (one submission per team in Canvas (a ZIP or a repository link), as the instructions describe)."
-      beginning: "Submitted, but in the wrong format or place, split into several submissions, or with links that do not work, so the grader had to search or ask."
+      beginning: "Submitted, but in the wrong format or place, split into several submissions, or with links that do not work, so the grader had to search or ask you."
       progressing: "Submitted as one submission per team in Canvas (a ZIP or a repository link), as the instructions describe with one minor problem, such as a link that needs permission or a name that does not match the instructions."
       proficient: "Submitted as one submission per team in Canvas (a ZIP or a repository link), as the instructions describe, in one submission, with every link and attachment opening, and every team member is listed."
     - weight: 5
@@ -137,13 +137,13 @@ info:
       preemerging: "Items are in no clear order or place, so the grader has to hunt for each part."
       beginning: "Some structure exists, but a file sits in an odd place or the formatting is inconsistent in several places."
       progressing: "The layout is clear, with one place where a file sits in an odd place or the formatting is inconsistent."
-      proficient: "The layout is clear and consistent: source, data, and the README are in a clear folder layout, with code in a logical order and consistent formatting."
+      proficient: "The layout is clear: source, data, and the README are in a clear folder layout, with code in a logical order and consistent formatting."
     - weight: 2
       description: "Naming"
       preemerging: "Names are default, misleading, or random, so no file, table, or item can be identified from its name alone."
       beginning: "Some names are descriptive, but several are vague or inconsistent, or the names the assignment specifies are not used."
-      progressing: "Uses the names the assignment specifies (for this page: descriptive route, table, class, and function names, and meaningful commit messages); other names follow a reasonable convention of your choosing, with one or two inconsistencies."
-      proficient: "Uses the names the assignment specifies (for this page: descriptive route, table, class, and function names, and meaningful commit messages); every other name follows a reasonable convention of your choosing, applied consistently, and says what the thing is or does."
+      progressing: "You use the names the assignment specifies (here: descriptive route, table, class, and function names, and meaningful commit messages); every other name follows a reasonable convention that you chose, with one or two inconsistencies."
+      proficient: "You use the names the assignment specifies (here: descriptive route, table, class, and function names, and meaningful commit messages); every other name follows a reasonable convention that you chose and apply consistently, and each name says what the thing is or does."
 tags:
   - project
   
