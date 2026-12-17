@@ -72,13 +72,13 @@ tags:
 
 ## Why Redis?
 
-A relational database keeps your data safe, consistent, and richly queryable — but every query pays for that power: parsing SQL, planning, reading pages from disk, checking transactions.  Many real workloads ask the *same simple question thousands of times per second* ("what's user 1001's profile?", "how many likes does this post have?").  [Redis](https://redis.io/) (REmote DIctionary Server) attacks exactly that case: it is a **key-value store that keeps everything in memory**, answering simple lookups in well under a millisecond.  Think of it as a giant, shared, network-accessible Python dictionary — with superpowers.
+A relational database keeps your data safe, consistent, and richly queryable - but every query pays for that power: parsing SQL, planning, reading pages from disk, checking transactions.  Many real workloads ask the *same simple question thousands of times per second* ("what's user 1001's profile?", "how many likes does this post have?").  [Redis](https://redis.io/) (REmote DIctionary Server) attacks exactly that case: it is a **key-value store that keeps everything in memory**, answering simple lookups in well under a millisecond.  Think of it as a giant, shared, network-accessible Python dictionary - with superpowers.
 
 Redis is one of the NoSQL data models from our [NoSQL Data Models activity](./NoSQL/DataModels) (the key-value model, with graph extensions used in the [Redis lab](../Labs/Redis)).  This activity focuses on its two most common day-job roles: a *data-structure server* and a *cache in front of a relational database*.
 
 ## Redis as a Data-Structure Server
 
-Unlike a plain key-value store, a Redis value is not just a blob — it can be a string, hash, list, set, or sorted set, each with atomic server-side operations.  A quick tour in Python using [redis-py](https://redis-py.readthedocs.io/en/stable/) (`pip install redis`):
+Unlike a plain key-value store, a Redis value is not just a blob - it can be a string, hash, list, set, or sorted set, each with atomic server-side operations.  A quick tour in Python using [redis-py](https://redis-py.readthedocs.io/en/stable/) (`pip install redis`):
 
 ```python
 import redis
@@ -115,7 +115,7 @@ The expected output of the annotated lines, run in order:
 | `r.scard("post:42:likers")` | `2` |
 | `r.zrevrange("leaderboard", 0, 9, withscores=True)` | `[("ada", 100.0)]` |
 
-Notice what's *missing*: no schema declaration, no types, no relationships.  Structure lives in your key-naming conventions (`user:1001`, `post:42:likers`) and in your program's discipline — the flexibility and the danger of the key-value model in one stroke.
+Notice what's *missing*: no schema declaration, no types, no relationships.  Structure lives in your key-naming conventions (`user:1001`, `post:42:likers`) and in your program's discipline - the flexibility and the danger of the key-value model in one stroke.
 
 ## Redis as a Cache: The Cache-Aside Pattern
 
@@ -141,7 +141,7 @@ r.ttl("weather:collegeville")   # -> 600 (seconds remaining)
 r.get("weather:collegeville")   # -> None: Redis deleted it for us
 ```
 
-The TTL is your freshness dial: shorter TTLs mean fresher data but more database traffic; longer TTLs mean faster responses but staler reads.  When your own application performs the update, it can do better than waiting: **invalidate** (`r.delete("user:1001")`) or overwrite the cached entry as part of the write path.  As the saying goes, cache invalidation is one of the two hard problems in computer science — always ask "who deletes this key when the truth changes?"
+The TTL is your freshness dial: shorter TTLs mean fresher data but more database traffic; longer TTLs mean faster responses but staler reads.  When your own application performs the update, it can do better than waiting: **invalidate** (`r.delete("user:1001")`) or overwrite the cached entry as part of the write path.  As the saying goes, cache invalidation is one of the two hard problems in computer science - always ask "who deletes this key when the truth changes?"
 
 ## When Redis, and When a Relational Database?
 
@@ -153,7 +153,7 @@ The TTL is your freshness dial: shorter TTLs mean fresher data but more database
 | Data size vs. memory? | Hot subset fits in RAM | Full dataset, disk-sized |
 | Latency budget? | Sub-millisecond | Milliseconds acceptable |
 
-The punchline: **it is rarely either/or.**  The standard architecture keeps the relational database as the durable system of record and uses Redis for the hot, simple, high-frequency reads — the best of both worlds, at the price of managing staleness.
+The punchline: **it is rarely either/or.**  The standard architecture keeps the relational database as the durable system of record and uses Redis for the hot, simple, high-frequency reads - the best of both worlds, at the price of managing staleness.
 
 ### Common Pitfalls
 

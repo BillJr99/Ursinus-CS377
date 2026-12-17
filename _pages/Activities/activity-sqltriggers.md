@@ -58,13 +58,13 @@ tags:
 
 ## Why Triggers?
 
-So far, when we wanted two pieces of data to stay consistent — a running total, a log of changes, a rule like "quantity must be positive" — we relied on every *program* that touches the database to remember to enforce it.  That works right up until someone writes a new program (or opens an interactive SQL shell) and forgets.  A **trigger** moves the rule into the database itself: it is a saved piece of SQL that the database runs *automatically* whenever a particular event happens on a particular table.  No application can forget to run it, because no application runs it — the database does.
+So far, when we wanted two pieces of data to stay consistent - a running total, a log of changes, a rule like "quantity must be positive" - we relied on every *program* that touches the database to remember to enforce it.  That works right up until someone writes a new program (or opens an interactive SQL shell) and forgets.  A **trigger** moves the rule into the database itself: it is a saved piece of SQL that the database runs *automatically* whenever a particular event happens on a particular table.  No application can forget to run it, because no application runs it - the database does.
 
-Triggers are the enforcement half of the data integrity story: constraints (`NOT NULL`, `UNIQUE`, `FOREIGN KEY`, `CHECK`) declare simple rules, and triggers handle everything richer — cross-table bookkeeping, audit trails, and validations that need a little logic.
+Triggers are the enforcement half of the data integrity story: constraints (`NOT NULL`, `UNIQUE`, `FOREIGN KEY`, `CHECK`) declare simple rules, and triggers handle everything richer - cross-table bookkeeping, audit trails, and validations that need a little logic.
 
 ## The Shape of a CREATE TRIGGER Statement
 
-Every trigger answers three questions — *when*, *on what event*, and *do what*:
+Every trigger answers three questions - *when*, *on what event*, and *do what*:
 
 ```sql
 CREATE TRIGGER trigger_name        -- 1. a name, so you can DROP it later
@@ -93,7 +93,7 @@ Let's keep a running year-to-date sales total on the pubs bookstore database.  S
 | BU1032 | The Busy Executive's Database Guide | 4095 |
 | BU1111 | Cooking with Computers | 3876 |
 
-**Step 1 — install the trigger** (this runs once, like `CREATE TABLE`; nothing fires yet):
+**Step 1 - install the trigger** (this runs once, like `CREATE TABLE`; nothing fires yet):
 
 ```sql
 CREATE TRIGGER update_ytd_sales
@@ -106,23 +106,23 @@ BEGIN
 END;
 ```
 
-(`COALESCE(ytd_sales, 0)` guards against a `NULL` total: `NULL + 20` would be `NULL`, a classic pitfall.  And why the quotes?  The SQLite conversion of pubs keeps the SQL Server schema prefix in each table's name — the table is literally named `dbo.sales` — so we quote it to keep the dot from being read as a `schema.table` separator.)
+(`COALESCE(ytd_sales, 0)` guards against a `NULL` total: `NULL + 20` would be `NULL`, a classic pitfall.  And why the quotes?  The SQLite conversion of pubs keeps the SQL Server schema prefix in each table's name - the table is literally named `dbo.sales` - so we quote it to keep the dot from being read as a `schema.table` separator.)
 
-**Step 2 — a store records a sale:**
+**Step 2 - a store records a sale:**
 
 ```sql
 INSERT INTO "dbo.sales" (stor_id, ord_num, ord_date, qty, payterms, title_id)
 VALUES ('7066', 'QA7442.3', '2023-09-13', 20, 'Net 30', 'BU1032');
 ```
 
-**Step 3 — trace what the database does, in order:**
+**Step 3 - trace what the database does, in order:**
 
 1. The row is inserted into `"dbo.sales"` (it's an `AFTER` trigger, so the insert happens first).
 2. The insert event fires `update_ytd_sales`, with `NEW.qty = 20` and `NEW.title_id = 'BU1032'`.
 3. The trigger body runs its `UPDATE`, matching only the row `WHERE title_id = 'BU1032'`.
 4. That row's `ytd_sales` becomes `4095 + 20 = 4115`.
 
-**Step 4 — verify the result:**
+**Step 4 - verify the result:**
 
 ```sql
 SELECT title_id, ytd_sales FROM "dbo.titles" WHERE title_id = 'BU1032';
@@ -132,9 +132,9 @@ SELECT title_id, ytd_sales FROM "dbo.titles" WHERE title_id = 'BU1032';
 |----------|-----------|
 | BU1032 | 4115 |
 
-`BU1111` is untouched — the `WHERE` clause in the trigger body scoped the update to the one book that was sold.  Notice that the application only issued a single `INSERT`; the consistency bookkeeping came for free.
+`BU1111` is untouched - the `WHERE` clause in the trigger body scoped the update to the one book that was sold.  Notice that the application only issued a single `INSERT`; the consistency bookkeeping came for free.
 
-> **Try it yourself:** download [pubs.db](../files/mspubs/pubs.db) and run this in the `sqlite3` shell or from Python's `sqlite3` module — the snippets above run as-written against it.  If you build your own database instead, drop the `dbo.` prefixes and use plain `sales`/`titles` names; only the pubs conversion carries them.
+> **Try it yourself:** download [pubs.db](../files/mspubs/pubs.db) and run this in the `sqlite3` shell or from Python's `sqlite3` module - the snippets above run as-written against it.  If you build your own database instead, drop the `dbo.` prefixes and use plain `sales`/`titles` names; only the pubs conversion carries them.
 
 ## Vetoing Bad Data with a BEFORE Trigger
 
@@ -156,7 +156,7 @@ Now `INSERT INTO "dbo.sales" (...) VALUES (..., -5, ...)` fails with `sales quan
 
 - **Forgetting the trigger exists.**  Triggers run silently; when a table seems to "change by itself," check `SELECT name, sql FROM sqlite_master WHERE type = 'trigger';`.
 - **Trigger cascades.**  A trigger's body can change tables that have their own triggers.  Keep bodies small, and be wary of a trigger updating the table it fires on (recursion!).
-- **Doing application logic in triggers.**  Triggers are for *integrity* (totals, logs, validations) — not for sending emails or calling web services.  If a rule belongs to one application rather than to the data itself, keep it in the application.
+- **Doing application logic in triggers.**  Triggers are for *integrity* (totals, logs, validations) - not for sending emails or calling web services.  If a rule belongs to one application rather than to the data itself, keep it in the application.
 - **Dialect differences.**  The event/`NEW`/`OLD` model is standard, but the veto syntax varies: SQLite uses `RAISE(ABORT, ...)`, MySQL uses `SIGNAL SQLSTATE '45000'`, and PostgreSQL attaches a trigger *function*.  Check your engine's documentation before porting a trigger.
 
 ## Cleaning Up
