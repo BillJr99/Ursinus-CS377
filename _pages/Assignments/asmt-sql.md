@@ -5,6 +5,7 @@ title: "CS377: Database Design - SQL"
 
 
 info:
+  purpose: "To write SQL queries that answer questions about a relational database."
   coursenum: CS377
   points: 100
   rubric:

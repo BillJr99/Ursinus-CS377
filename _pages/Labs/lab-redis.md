@@ -5,6 +5,7 @@ title: "CS377: Database Design - Graph Databases with Redis"
 
 
 info:
+  purpose: "To store and query a graph in Redis with RedisGraph."
   coursenum: CS377
   points: 100
   goals:
