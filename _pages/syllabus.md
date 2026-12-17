@@ -161,7 +161,7 @@ letter_grades:
 schedule:
   - week: "0"
     date: "0"
-    title: "Course Overview: What is a Database, and Why Use Them?"
+    title: "Course Overview and Databases"
     link: "https://www.billmongan.com/Ursinus-CS377-Overview"
     deliverables:
       - dtitle: "Programming Assignment: Warmup Handed Out"
@@ -249,7 +249,7 @@ schedule:
     title: "Processing and Aggregating Data Records"
   - week: "3"
     date: "1"
-    title: "The Structured Query Language (SQL) and Database Programming Primer"
+    title: "SQL and Database Programming"
     link: "Activities/SQL"
     deliverables:
       - dtitle: "Lab: Database Tables Lab Handed Out"
@@ -267,7 +267,7 @@ schedule:
         rlink: "./files/cosc_304/topics/6_sql/304_6_SQL.pdf"
   - week: "4"
     date: "0"
-    title: "The Structured Query Language (SQL) and Database Programming Primer"
+    title: "SQL and Database Programming"
     deliverables:
       - dtitle: "Programming Assignment: Vector Databases Due"
         dlink: "Assignments/VectorDB"
@@ -313,7 +313,7 @@ schedule:
         submission_types: "onpaper"        
   - week: "5"
     date: "1"
-    title: "The Relational Database Model and Advanced Database Programming"
+    title: "Relational Model and Programming"
     link: "Activities/RelationalModel"
     deliverables:
       - dtitle: "Lab: Schemas Due"
@@ -337,7 +337,7 @@ schedule:
         rlink: "https://github.com/comptoolsres/Jupyter_content/blob/main/py4e_ch15_databases.ipynb"
   - week: "6"
     date: "0"
-    title: "The Relational Database Model and Advanced Database Programming"
+    title: "Relational Model and Programming"
     link: "Activities/SQLAlchemy"
     deliverables:
       - dtitle: "Exercise: SQL Aggregation"
@@ -387,7 +387,7 @@ schedule:
         rlink: "./files/cosc_304/topics/15_triggers/304_15_Triggers.pdf"
   - week: "8"
     date: "0"
-    title: "Facilitating Integrity with Modeling and the SQL Join"
+    title: "Integrity and the SQL Join"
     link: "Activities/Modeling/Join"
     deliverables:
       - dtitle: "Lab: Database Design Lab Due"
@@ -435,7 +435,7 @@ schedule:
         rlink: "./files/cosc_304/topics/18_transactions/304_18_Transactions.pdf"
   - week: "10"
     date: "0"
-    title: "A Non-Relational Database Model: NoSQL"
+    title: "NoSQL Database Models"
     link: "Activities/NoSQL"
     deliverables:
       - dtitle: "Project: Final Project Handed Out"
@@ -511,7 +511,7 @@ schedule:
         rlink: "https://dev.to/ramko9999/host-and-use-redis-for-free-51if"
   - week: "13"
     date: "0"
-    title: "NoSQL Data Models: Key-Value, Document, Columnar, and Graph"
+    title: "NoSQL Data Models"
     link: "Activities/NoSQL/DataModels"
     deliverables:
       - dtitle: "Programming Assignment: SQL Joins Due"
