@@ -5,6 +5,7 @@ title: "CS377: Database Design - Database Programming"
 
 
 info:
+  purpose: "To write a Python program that reads and writes a database through SQL and a database driver."
   coursenum: CS377
   points: 100
   goals:
@@ -85,7 +86,7 @@ info:
       progressing: "Output: a loop iterates over each result set and results print in a meaningful, labeled way are all present and work, with one minor error or omission."
       proficient: "Output: a loop iterates over each result set and results print in a meaningful, labeled way are all present and correct, and they work as the instructions describe."
     - weight: 10
-      description: "Use of first-draft feedback"
+      description: "Revision from the first draft"
       preemerging: "No sign that the first-draft feedback was read, and the revision does not mention it."
       beginning: "The feedback is mentioned, but the revision changes little."
       progressing: "The revision changes things in response to the feedback, and a short note says what changed and why."

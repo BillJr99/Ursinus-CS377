@@ -5,6 +5,7 @@ title: "CS377: Database Design - File I/O"
 
 
 info:
+  purpose: "To design a flat file format for a family tree, write a program that writes it, and read a partner's format from their documentation alone."
   coursenum: CS377
   points: 100
   goals:

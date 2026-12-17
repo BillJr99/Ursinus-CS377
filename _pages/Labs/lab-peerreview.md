@@ -5,6 +5,7 @@ title: "CS377: Database Design - Peer Review"
 
 
 info:
+  purpose: "To read a partner's work and write a review that helps them improve it."
   coursenum: CS377
   points: 100
   goals:

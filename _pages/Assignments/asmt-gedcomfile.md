@@ -5,6 +5,7 @@ title: "CS377: Database Design - The GEDCOM File Format"
 
 
 info:
+  purpose: "To write a program that reads and writes a GEDCOM family-tree file, and to see what a fixed record format can and cannot express."
   coursenum: CS377
   points: 100
   goals:

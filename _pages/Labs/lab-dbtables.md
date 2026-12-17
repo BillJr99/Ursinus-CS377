@@ -5,6 +5,7 @@ title: "CS377: Database Design - Database Tables"
 
 
 info:
+  purpose: "To turn an entity-relationship model into database tables with keys."
   coursenum: CS377
   points: 100
   goals:

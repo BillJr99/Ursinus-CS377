@@ -5,6 +5,7 @@ title: "CS377: Database Design - Vector Databases"
 
 
 info:
+  purpose: "To build a vector database for a domain you choose, and to use it to recommend items by finding the nearest neighbours to a query of features."
   coursenum: CS377
   points: 100
   goals:
@@ -90,7 +91,7 @@ info:
       progressing: "Query details: the single query vector (query_vectors[0]) passed, distances from get_distance, and score set to 1/distance are all present and work, with one minor error or omission."
       proficient: "Query details: the single query vector (query_vectors[0]) passed, distances from get_distance, and score set to 1/distance are all present and correct, and they work as the instructions describe."
     - weight: 10
-      description: "Use of first-draft feedback"
+      description: "Revision from the first draft"
       preemerging: "No sign that the first-draft feedback was read, and the revision does not mention it."
       beginning: "The feedback is mentioned, but the revision changes little."
       progressing: "The revision changes things in response to the feedback, and a short note says what changed and why."

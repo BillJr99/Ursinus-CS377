@@ -5,6 +5,7 @@ title: "CS377: Database Design - SQL Join Programming with the Lahman Baseball D
 
 
 info:
+  purpose: "To write a Python program that joins tables in the Lahman baseball database and reports what it finds."
   coursenum: CS377
   points: 100
   goals:
@@ -97,7 +98,7 @@ info:
       progressing: "Output: a loop over each result set and labeled output for each question number are all present and work, with one minor error or omission."
       proficient: "Output: a loop over each result set and labeled output for each question number are all present and correct, and they work as the instructions describe."
     - weight: 10
-      description: "Use of first-draft feedback"
+      description: "Revision from the first draft"
       preemerging: "No sign that the first-draft feedback was read, and the revision does not mention it."
       beginning: "The feedback is mentioned, but the revision changes little."
       progressing: "The revision changes things in response to the feedback, and a short note says what changed and why."

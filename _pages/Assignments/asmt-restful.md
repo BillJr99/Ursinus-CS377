@@ -5,6 +5,7 @@ title: "CS377: Database Design - RESTful Web Services with Database Backends"
 
 
 info:
+  purpose: "To build a RESTful web service that reads and writes a database behind HTTP."
   coursenum: CS377
   points: 100
   goals:

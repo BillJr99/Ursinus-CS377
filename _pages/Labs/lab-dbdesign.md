@@ -5,6 +5,7 @@ title: "CS377: Database Design - Database Design"
 
 
 info:
+  purpose: "To design a database for a real set of requirements and document it."
   coursenum: CS377
   points: 100
   goals:
