@@ -15,40 +15,116 @@ info:
       - description: "Plan"
         one: "No plan yet."
         two: "A plan with gaps: some steps, but not how you will test them."
-        three: "A clear plan: the steps, the data you need, and how you will check it works."
+        three: "A clear plan: the tables, the dependents function, and how you will check the coverage rows."
       - description: "Working start"
-        one: "Little or no code runs yet."
-        two: "Part of the program runs, or it runs only on the simplest case."
-        three: "The core of the program runs on a simple case, and you can show it."
+        one: "Little or no work runs or exists yet."
+        two: "Part of the work exists, or it works only on the simplest case (for example create the schema and add one dependent)."
+        three: "The core of the program runs on a simple case: the schema is created and one employee's dependents are added, and you can show it."
       - description: "Questions for feedback"
         one: "No questions or notes."
         two: "A question or a blocker is described, but not what you tried."
         three: "Specific questions about what is hard, with what you already tried."
+      - description: "Submitted on time"
+        one: "Submitted more than 1 day after the first draft due date."
+        two: "Submitted within 1 day after the first draft due date."
+        three: "Submitted on or before the first draft due date and time."
+      - description: "Documentation"
+        one: "No README or comments in what you submitted."
+        two: "A README or comments exist, but leave out how to run it or what is done and not done."
+        three: "A README or comments say what is done, what is not, and how to run it."
+      - description: "Files and organization"
+        one: "Files are missing or scattered, or build output, IDE files, or old copies are mixed in."
+        two: "Most files are present and in order, with one missing item or a few stray items."
+        three: "Every file the draft needs is present, in a clear folder layout, with nothing extraneous."
+      - description: "Naming"
+        one: "Names are default, vague, or misleading."
+        two: "Some names are descriptive; several are vague or inconsistent."
+        three: "File, function, table, and variable names are descriptive and follow the style guide."
   rubric:
-    - weight: 54
-      description: Algorithm Implementation
-      preemerging: The algorithm fails on the test inputs due to major issues, or the program fails to compile and/or run
-      beginning: The algorithm fails on the test inputs due to one or more minor issues
-      progressing: The algorithm is implemented to solve the problem correctly according to given test inputs, but would fail if executed in a general case due to a minor issue or omission in the algorithm design or implementation
-      proficient: A reasonable algorithm is implemented to solve the problem which correctly solves the problem according to the given test inputs, and would be reasonably expected to solve the problem in the general case
-    - weight: 27
-      description: Code Quality and Documentation
-      preemerging: Code commenting and structure are absent, or code structure departs significantly from best practice, and/or the code departs significantly from the style guide
-      beginning: Code commenting and structure is limited in ways that reduce the readability of the program, and/or there are minor departures from the style guide
-      progressing: Code documentation is present that re-states the explicit code definitions, and/or code is written that mostly adheres to the style guide
-      proficient: Code is documented at non-trivial points in a manner that enhances the readability of the program, and code is written according to the style guide
-    - weight: 9
-      description: Writeup and Submission
-      preemerging: An incomplete submission is provided
-      beginning: The program is submitted, but not according to the directions in one or more ways (for example, because it is lacking a readme writeup or missing answers to written questions)
-      progressing: The program is submitted according to the directions with a minor omission or correction needed, including a readme writeup describing the solution and answering nearly all questions posed in the instructions
-      proficient: The program is submitted according to the directions, including a readme writeup describing the solution and answering all questions posed in the instructions
+    - weight: 15
+      description: "Insurance schema created with sqlite3"
+      preemerging: "Schema: at most one of the sqlite3 library used, every table of the insurance schema created, including DEPENDENTCOVERAGE, and the primary and foreign keys from the reference schema is present, or the work does not run or open."
+      beginning: "Schema: only some of the sqlite3 library used, every table of the insurance schema created, including DEPENDENTCOVERAGE, and the primary and foreign keys from the reference schema are present or correct, or the work runs only on the simplest case."
+      progressing: "Schema: the sqlite3 library used, every table of the insurance schema created, including DEPENDENTCOVERAGE, and the primary and foreign keys from the reference schema are all present and work, with one minor error or omission."
+      proficient: "Schema: the sqlite3 library used, every table of the insurance schema created, including DEPENDENTCOVERAGE, and the primary and foreign keys from the reference schema are all present, correct, and work as the instructions describe."
+    - weight: 10
+      description: "Records inserted"
+      preemerging: "Inserts: at most one of sample employees inserted, sample dependents inserted, and inserts run without errors is present, or the work does not run or open."
+      beginning: "Inserts: only some of sample employees inserted, sample dependents inserted, and inserts run without errors are present or correct, or the work runs only on the simplest case."
+      progressing: "Inserts: sample employees inserted, sample dependents inserted, and inserts run without errors are all present and work, with one minor error or omission."
+      proficient: "Inserts: sample employees inserted, sample dependents inserted, and inserts run without errors are all present, correct, and work as the instructions describe."
+    - weight: 12
+      description: "Function to add an employee's dependents"
+      preemerging: "Function: at most one of one function that takes the employee, it adds that employee's dependents to the database, and it is called from the program is present, or the work does not run or open."
+      beginning: "Function: only some of one function that takes the employee, it adds that employee's dependents to the database, and it is called from the program are present or correct, or the work runs only on the simplest case."
+      progressing: "Function: one function that takes the employee, it adds that employee's dependents to the database, and it is called from the program are all present and work, with one minor error or omission."
+      proficient: "Function: one function that takes the employee, it adds that employee's dependents to the database, and it is called from the program are all present, correct, and work as the instructions describe."
+    - weight: 10
+      description: "Look up the employee's dependents"
+      preemerging: "Lookup: at most one of a query that finds the employee's dependents, it uses the employee's key, and it handles an employee with no dependents is present, or the work does not run or open."
+      beginning: "Lookup: only some of a query that finds the employee's dependents, it uses the employee's key, and it handles an employee with no dependents are present or correct, or the work runs only on the simplest case."
+      progressing: "Lookup: a query that finds the employee's dependents, it uses the employee's key, and it handles an employee with no dependents are all present and work, with one minor error or omission."
+      proficient: "Lookup: a query that finds the employee's dependents, it uses the employee's key, and it handles an employee with no dependents are all present, correct, and work as the instructions describe."
+    - weight: 12
+      description: "Loop adds a DEPENDENTCOVERAGE row per dependent"
+      preemerging: "Loop: at most one of a loop over the dependents found, one DEPENDENTCOVERAGE row inserted for each, and no dependent skipped or duplicated is present, or the work does not run or open."
+      beginning: "Loop: only some of a loop over the dependents found, one DEPENDENTCOVERAGE row inserted for each, and no dependent skipped or duplicated are present or correct, or the work runs only on the simplest case."
+      progressing: "Loop: a loop over the dependents found, one DEPENDENTCOVERAGE row inserted for each, and no dependent skipped or duplicated are all present and work, with one minor error or omission."
+      proficient: "Loop: a loop over the dependents found, one DEPENDENTCOVERAGE row inserted for each, and no dependent skipped or duplicated are all present, correct, and work as the instructions describe."
+    - weight: 6
+      description: "Result shown"
+      preemerging: "Verification: at most one of a query that prints the DEPENDENTCOVERAGE rows and the printed rows match the dependents is present, or the work does not run or open."
+      beginning: "Verification: only some of a query that prints the DEPENDENTCOVERAGE rows and the printed rows match the dependents are present or correct, or the work runs only on the simplest case."
+      progressing: "Verification: a query that prints the DEPENDENTCOVERAGE rows and the printed rows match the dependents are all present and work, with one minor error or omission."
+      proficient: "Verification: a query that prints the DEPENDENTCOVERAGE rows and the printed rows match the dependents are all present, correct, and work as the instructions describe."
     - weight: 10
       description: "Use of first-draft feedback"
       preemerging: "No sign that the first-draft feedback was read, and the revision does not mention it."
       beginning: "The feedback is mentioned, but the revision changes little."
       progressing: "The revision changes things in response to the feedback, and a short note says what changed and why."
       proficient: "The revision responds to the feedback throughout, and a short reflection says what changed, what did not, and why."
+    - weight: 5
+      description: "Submitted on time"
+      preemerging: "Submitted 6 to 10 days late, so the 10% per day late penalty applies and the deliverable is about to close (it closes 10 days after the due date, and nothing is accepted in finals week)."
+      beginning: "Submitted 2 to 5 days late, and the 10% per day late penalty applies."
+      progressing: "Submitted within 1 day after the due date, and the 10% late penalty for that day applies."
+      proficient: "Submitted on or before the due date and time, with no late penalty."
+    - weight: 3
+      description: "Submission logistics"
+      preemerging: "The submission cannot be found or opened, or it is not the file type asked for (one ZIP file exported from the project, submitted in Canvas)."
+      beginning: "Submitted, but in the wrong format or place, split into several submissions, or with links that do not work, so the grader had to search or ask."
+      progressing: "Submitted as one ZIP file exported from the project, submitted in Canvas with one minor problem, such as a link that needs permission or a name that does not match the instructions."
+      proficient: "Submitted as one ZIP file exported from the project, submitted in Canvas, in one submission, with every link and attachment opening."
+    - weight: 5
+      description: "Documentation"
+      preemerging: "No README, or it is a template with nothing filled in."
+      beginning: "The README is present but thin: it leaves out several things the instructions ask for, or a grader could not tell how to run or read the work."
+      progressing: "A README describes the program, answers every bolded question on the page, and says how to run it, with comments or docstrings on the dependents function, with one small gap such as a missing run step or one unanswered question."
+      proficient: "A README describes the program, answers every bolded question on the page, and says how to run it, with comments or docstrings on the dependents function, and a grader can follow it to run or read the work without asking anything."
+    - weight: 4
+      description: "All required files included"
+      preemerging: "Most required items are missing, or the submission is empty or will not open."
+      beginning: "Several required items are missing, empty, or do not open."
+      progressing: "Every required item is present except one minor item, or one item does not open."
+      proficient: "Every item the page asks for is present and opens: the README and the Python program, exported together in one ZIP."
+    - weight: 3
+      description: "Nothing extraneous"
+      preemerging: "Large unrelated material is included (the database file generated by a run, compiled files, virtual environments, or IDE files), or a secret such as a password or key is in the submission."
+      beginning: "Several stray items are included, such as build output, IDE or operating system files, or duplicate or old copies."
+      progressing: "One stray item is included, such as a single temporary file or one old copy."
+      proficient: "Only what was asked for is included: no database file generated by a run, compiled files, virtual environments, or IDE files, no duplicate or old copies, and no secrets."
+    - weight: 3
+      description: "Organization"
+      preemerging: "Items are in no clear order or place, so the grader has to hunt for each part."
+      beginning: "Some structure exists, but a file sits in an odd place or the formatting is inconsistent in several places."
+      progressing: "The layout is clear, with one place where a file sits in an odd place or the formatting is inconsistent."
+      proficient: "The layout is clear and consistent: source, data, and the README are in a clear folder layout, with code in a logical order and consistent formatting."
+    - weight: 2
+      description: "Naming"
+      preemerging: "Names are default, misleading, or random, so no file, table, or item can be identified from its name alone."
+      beginning: "Some names are descriptive, but several are vague, inconsistent, or do not follow what the page or the style guide asks."
+      progressing: "Names follow the course style guide and the page (table and column names that match the reference schema, and a function name that says it adds dependents) with one or two exceptions."
+      proficient: "Every name follows the course style guide and the page (table and column names that match the reference schema, and a function name that says it adds dependents) and says what the thing is or does."
   readings:
     - rtitle: "The Entity Relational (ER) Model Activity"
       rlink: "../Activities/ERModel"

@@ -13,55 +13,137 @@ info:
   first_draft:
     description: "A short first draft, scored 1 to 3 in each category. Submit it by its due date and use the feedback in your final draft."
     rubric:
-      - description: "Problem and scope"
-        one: "The problem or the goal is unclear."
-        two: "The problem is stated, but the scope is too big or too vague to finish."
-        three: "A clear problem and a scope you can finish in the time left."
-      - description: "Plan and milestones"
-        one: "No plan for the remaining work."
-        two: "A plan, but the steps or dates are missing."
-        three: "Steps with dates and who does what, ready to check against."
-      - description: "Evidence of progress"
-        one: "No work to show yet."
-        two: "Some work to show, but little of it supports the plan."
-        three: "Work you can show that supports the plan, with what you learned so far."
+      - description: "Plan"
+        one: "No plan yet."
+        two: "A plan with gaps: some steps, but not how you will test them."
+        three: "A clear plan: the topic, the database design, the routes, and each member's tasks, with how you will check it works."
+      - description: "Working start"
+        one: "Little or no work runs or exists yet."
+        two: "Part of the work exists, or it works only on the simplest case (for example a table and one route)."
+        three: "The core of the project runs on a simple case: one table or collection and one working route, and you can show it."
+      - description: "Questions for feedback"
+        one: "No questions or notes."
+        two: "A question or a blocker is described, but not what you tried."
+        three: "Specific questions about what is hard, with what you already tried."
+      - description: "Submitted on time"
+        one: "Submitted more than 1 day after the first draft due date."
+        two: "Submitted within 1 day after the first draft due date."
+        three: "Submitted on or before the first draft due date and time."
+      - description: "Documentation"
+        one: "No README or comments in what you submitted."
+        two: "A README or comments exist, but leave out how to run it or what is done and not done."
+        three: "A README or comments say what is done, what is not, and how to run it."
+      - description: "Files and organization"
+        one: "Files are missing or scattered, or build output, IDE files, or old copies are mixed in."
+        two: "Most files are present and in order, with one missing item or a few stray items."
+        three: "Every file the draft needs is present, in a clear folder layout, with nothing extraneous."
+      - description: "Naming"
+        one: "Names are default, vague, or misleading."
+        two: "Some names are descriptive; several are vague or inconsistent."
+        three: "File, function, table, and variable names are descriptive and follow the style guide."
   rubric:
-    - weight: 27
-      description: Algorithm Implementation
-      preemerging: The algorithm fails on the test inputs due to major issues, or the program fails to compile and/or run
-      beginning: The algorithm fails on the test inputs due to one or more minor issues
-      progressing: The algorithm is implemented to solve the problem correctly according to given test inputs, but includes only a single class, or would fail if executed in a general case due to a minor issue or omission in the algorithm design or implementation
-      proficient: A reasonable algorithm with multiple classes is implemented to solve the problem which correctly solves the problem according to the given test inputs, and would be reasonably expected to solve the problem in the general case
-    - weight: 36
-      description: Database Modeling and Design
-      preemerging: The database design is not conducive to implementing the system proposed or intended
-      beginning: The database design is not appropriate or well justified to the application pursued, but a functional solution is provided
-      progressing: The database design is slightly denormalized, but could be improved easily, or the document structure of a NoSQL approach is slightly disorganized in ways that can be easily improved.
-      proficient: The database design is appropriately chosen and justified, with normalization and/or transactional models utilized to create a well-organized database system.
-    - weight: 9
-      description: Code Quality and Documentation
-      preemerging: Code commenting and structure are absent, or code structure departs significantly from best practice, and/or the code departs significantly from the style guide
-      beginning: Code commenting and structure is limited in ways that reduce the readability of the program, and/or there are minor departures from the style guide
-      progressing: Code documentation is present that re-states the explicit code definitions, and/or code is written that mostly adheres to the style guide
-      proficient: Code is documented at non-trivial points in a manner that enhances the readability of the program, and code is written according to the style guide
-    - weight: 9
-      description: Presentation and Participation
-      preemerging: No presentation was provided, the presentation could not be viewed, or the presentation was not on the subject of the final project; one or more students did not participate in the project and the matter was not addressed by the team to the instructor
-      beginning: A presentation was provided that summarizes the project, but does not provide a demo or discuss broader impacts; each student participated in a meangful way
-      progressing: A presentation was provided that summarizes the project, provides a demo, and discusses broader impacts; all students participated in either the project or the presentation
-      proficient: A presentation was provided that that summarizes the project, provides a demo, discusses broader impacts, and highlights challenges overcome and methodologies for developing the system as a group; all students participated in both the project and the presentation
-    - weight: 9
-      description: Writeup and Submission
-      preemerging: An incomplete submission is provided
-      beginning: The program is submitted, but not according to the directions in one or more ways (for example, because it is lacking a readme writeup)
-      progressing: The program is submitted according to the directions with a minor omission or correction needed
-      proficient: The program is submitted according to the directions, including a readme writeup describing the solution
+    - weight: 8
+      description: "Proposal document"
+      preemerging: "Proposal: at most one of the names of all students, a summary of the project, each student's responsibilities, and the same document sent by each student to the instructor for approval is present, or the work does not run or open."
+      beginning: "Proposal: only some of the names of all students, a summary of the project, each student's responsibilities, and the same document sent by each student to the instructor for approval are present or correct, or the work runs only on the simplest case."
+      progressing: "Proposal: the names of all students, a summary of the project, each student's responsibilities, and the same document sent by each student to the instructor for approval are all present and work, with one minor error or omission."
+      proficient: "Proposal: the names of all students, a summary of the project, each student's responsibilities, and the same document sent by each student to the instructor for approval are all present, correct, and work as the instructions describe."
+    - weight: 3
+      description: "Group of two or three"
+      preemerging: "Group: at most one of at least 2 and up to 3 members and the group approved by the instructor by email is present, or the work does not run or open."
+      beginning: "Group: only some of at least 2 and up to 3 members and the group approved by the instructor by email are present or correct, or the work runs only on the simplest case."
+      progressing: "Group: at least 2 and up to 3 members and the group approved by the instructor by email are all present and work, with one minor error or omission."
+      proficient: "Group: at least 2 and up to 3 members and the group approved by the instructor by email are all present, correct, and work as the instructions describe."
+    - weight: 10
+      description: "Database design"
+      preemerging: "Design: at most one of table or collection design, relationships between them, and a design that fits the application domain is present, or the work does not run or open."
+      beginning: "Design: only some of table or collection design, relationships between them, and a design that fits the application domain are present or correct, or the work runs only on the simplest case."
+      progressing: "Design: table or collection design, relationships between them, and a design that fits the application domain are all present and work, with one minor error or omission."
+      proficient: "Design: table or collection design, relationships between them, and a design that fits the application domain are all present, correct, and work as the instructions describe."
+    - weight: 6
+      description: "Architecture models and application domain"
+      preemerging: "Architecture: at most one of an architecture model or diagram and the application domain described is present, or the work does not run or open."
+      beginning: "Architecture: only some of an architecture model or diagram and the application domain described are present or correct, or the work runs only on the simplest case."
+      progressing: "Architecture: an architecture model or diagram and the application domain described are all present and work, with one minor error or omission."
+      proficient: "Architecture: an architecture model or diagram and the application domain described are all present, correct, and work as the instructions describe."
+    - weight: 10
+      description: "Data collection program"
+      preemerging: "Program: at most one of inserts values, queries values, and updates values as the system needs is present, or the work does not run or open."
+      beginning: "Program: only some of inserts values, queries values, and updates values as the system needs are present or correct, or the work runs only on the simplest case."
+      progressing: "Program: inserts values, queries values, and updates values as the system needs are all present and work, with one minor error or omission."
+      proficient: "Program: inserts values, queries values, and updates values as the system needs are all present, correct, and work as the instructions describe."
+    - weight: 10
+      description: "RESTful web service interface"
+      preemerging: "Web service: at most one of exposes the database functionality to an end user, CRUD mapped to HTTP methods, and status codes for missing or invalid input is present, or the work does not run or open."
+      beginning: "Web service: only some of exposes the database functionality to an end user, CRUD mapped to HTTP methods, and status codes for missing or invalid input are present or correct, or the work runs only on the simplest case."
+      progressing: "Web service: exposes the database functionality to an end user, CRUD mapped to HTTP methods, and status codes for missing or invalid input are all present and work, with one minor error or omission."
+      proficient: "Web service: exposes the database functionality to an end user, CRUD mapped to HTTP methods, and status codes for missing or invalid input are all present, correct, and work as the instructions describe."
+    - weight: 5
+      description: "Testing with curl or a client"
+      preemerging: "Tests: at most one of a request for each main operation, the commands or client code included, and results recorded is present, or the work does not run or open."
+      beginning: "Tests: only some of a request for each main operation, the commands or client code included, and results recorded are present or correct, or the work runs only on the simplest case."
+      progressing: "Tests: a request for each main operation, the commands or client code included, and results recorded are all present and work, with one minor error or omission."
+      proficient: "Tests: a request for each main operation, the commands or client code included, and results recorded are all present, correct, and work as the instructions describe."
+    - weight: 6
+      description: "Version control and contributions"
+      preemerging: "Contributions: at most one of each student has meaningful check-ins on version control (or code commented with initials) and a readable history is present, or the work does not run or open."
+      beginning: "Contributions: only some of each student has meaningful check-ins on version control (or code commented with initials) and a readable history are present or correct, or the work runs only on the simplest case."
+      progressing: "Contributions: each student has meaningful check-ins on version control (or code commented with initials) and a readable history are all present and work, with one minor error or omission."
+      proficient: "Contributions: each student has meaningful check-ins on version control (or code commented with initials) and a readable history are all present, correct, and work as the instructions describe."
+    - weight: 7
+      description: "Final presentation"
+      preemerging: "Presentation: at most one of given live to the class, every student has a speaking role, and covers the design, the program, and a demo is present, or the work does not run or open."
+      beginning: "Presentation: only some of given live to the class, every student has a speaking role, and covers the design, the program, and a demo are present or correct, or the work runs only on the simplest case."
+      progressing: "Presentation: given live to the class, every student has a speaking role, and covers the design, the program, and a demo are all present and work, with one minor error or omission."
+      proficient: "Presentation: given live to the class, every student has a speaking role, and covers the design, the program, and a demo are all present, correct, and work as the instructions describe."
     - weight: 10
       description: "Use of first-draft feedback"
       preemerging: "No sign that the first-draft feedback was read, and the revision does not mention it."
       beginning: "The feedback is mentioned, but the revision changes little."
       progressing: "The revision changes things in response to the feedback, and a short note says what changed and why."
       proficient: "The revision responds to the feedback throughout, and a short reflection says what changed, what did not, and why."
+    - weight: 5
+      description: "Submitted on time"
+      preemerging: "Submitted 6 to 10 days late, so the 10% per day late penalty applies and the deliverable is about to close (it closes 10 days after the due date, and nothing is accepted in finals week)."
+      beginning: "Submitted 2 to 5 days late, and the 10% per day late penalty applies."
+      progressing: "Submitted within 1 day after the due date, and the 10% late penalty for that day applies."
+      proficient: "Submitted on or before the due date and time, with no late penalty."
+    - weight: 3
+      description: "Submission logistics"
+      preemerging: "The submission cannot be found or opened, or it is not the file type asked for (one submission per team in Canvas (a ZIP or a repository link), as the instructions describe)."
+      beginning: "Submitted, but in the wrong format or place, split into several submissions, or with links that do not work, so the grader had to search or ask."
+      progressing: "Submitted as one submission per team in Canvas (a ZIP or a repository link), as the instructions describe with one minor problem, such as a link that needs permission or a name that does not match the instructions."
+      proficient: "Submitted as one submission per team in Canvas (a ZIP or a repository link), as the instructions describe, in one submission, with every link and attachment opening, and every team member is listed."
+    - weight: 5
+      description: "Documentation"
+      preemerging: "No README, or it is a template with nothing filled in."
+      beginning: "The README is present but thin: it leaves out several things the instructions ask for, or a grader could not tell how to run or read the work."
+      progressing: "A README describes the project, the database design, and the architecture, lists who did what, answers every bolded question on the page, and says how to set up and run the system, with comments at the non-obvious points, with one small gap such as a missing run step or one unanswered question."
+      proficient: "A README describes the project, the database design, and the architecture, lists who did what, answers every bolded question on the page, and says how to set up and run the system, with comments at the non-obvious points, and a grader can follow it to run or read the work without asking anything."
+    - weight: 4
+      description: "All required files included"
+      preemerging: "Most required items are missing, or the submission is empty or will not open."
+      beginning: "Several required items are missing, empty, or do not open."
+      progressing: "Every required item is present except one minor item, or one item does not open."
+      proficient: "Every item the page asks for is present and opens: the README, the proposal document, the source code, the architecture model, the test commands or client, and the presentation slides, in one ZIP or repository."
+    - weight: 3
+      description: "Nothing extraneous"
+      preemerging: "Large unrelated material is included (a real .env with credentials, database files, compiled files, virtual environments, or IDE files), or a secret such as a password or key is in the submission."
+      beginning: "Several stray items are included, such as build output, IDE or operating system files, or duplicate or old copies."
+      progressing: "One stray item is included, such as a single temporary file or one old copy."
+      proficient: "Only what was asked for is included: no real .env with credentials, database files, compiled files, virtual environments, or IDE files, no duplicate or old copies, and no secrets."
+    - weight: 3
+      description: "Organization"
+      preemerging: "Items are in no clear order or place, so the grader has to hunt for each part."
+      beginning: "Some structure exists, but a file sits in an odd place or the formatting is inconsistent in several places."
+      progressing: "The layout is clear, with one place where a file sits in an odd place or the formatting is inconsistent."
+      proficient: "The layout is clear and consistent: source, data, and the README are in a clear folder layout, with code in a logical order and consistent formatting."
+    - weight: 2
+      description: "Naming"
+      preemerging: "Names are default, misleading, or random, so no file, table, or item can be identified from its name alone."
+      beginning: "Some names are descriptive, but several are vague, inconsistent, or do not follow what the page or the style guide asks."
+      progressing: "Names follow the course style guide and the page (descriptive route, table, class, and function names, and meaningful commit messages) with one or two exceptions."
+      proficient: "Every name follows the course style guide and the page (descriptive route, table, class, and function names, and meaningful commit messages) and says what the thing is or does."
 tags:
   - project
   

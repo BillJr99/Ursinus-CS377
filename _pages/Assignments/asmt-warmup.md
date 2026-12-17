@@ -13,6 +13,85 @@ info:
   submission: "Submit this assignment in Canvas: your survey answers, your answers to the syllabus questions, and the Syllabus Quiz. There is no need to write up any documentation. You may also message me on Microsoft Teams if you have a question or want to say hello, but that is optional."
   vpn: false
   points: 10
+  rubric:
+    - weight: 20
+      description: "Personal Survey answers"
+      preemerging: "Survey answers: at most one of items 1 to 9 each answered in your own words, your name, nickname, and pronouns, and an honest answer to what worries and excites you is present, or the work does not run or open."
+      beginning: "Survey answers: only some of items 1 to 9 each answered in your own words, your name, nickname, and pronouns, and an honest answer to what worries and excites you are present or correct, or the work runs only on the simplest case."
+      progressing: "Survey answers: items 1 to 9 each answered in your own words, your name, nickname, and pronouns, and an honest answer to what worries and excites you are all present and work, with one minor error or omission."
+      proficient: "Survey answers: items 1 to 9 each answered in your own words, your name, nickname, and pronouns, and an honest answer to what worries and excites you are all present, correct, and work as the instructions describe."
+    - weight: 5
+      description: "Headshot attached"
+      preemerging: "Headshot: at most one of a clear photo of you attached to the Canvas submission, your face visible, and a common image format that opens is present, or the work does not run or open."
+      beginning: "Headshot: only some of a clear photo of you attached to the Canvas submission, your face visible, and a common image format that opens are present or correct, or the work runs only on the simplest case."
+      progressing: "Headshot: a clear photo of you attached to the Canvas submission, your face visible, and a common image format that opens are all present and work, with one minor error or omission."
+      proficient: "Headshot: a clear photo of you attached to the Canvas submission, your face visible, and a common image format that opens are all present, correct, and work as the instructions describe."
+    - weight: 12
+      description: "Introduction and reply on the Canvas forum"
+      preemerging: "Forum posts: at most one of a short introduction and hello posted on the Introductions discussion and a reply to at least one person's introduction, preferring one with no reply yet is present, or the work does not run or open."
+      beginning: "Forum posts: only some of a short introduction and hello posted on the Introductions discussion and a reply to at least one person's introduction, preferring one with no reply yet are present or correct, or the work runs only on the simplest case."
+      progressing: "Forum posts: a short introduction and hello posted on the Introductions discussion and a reply to at least one person's introduction, preferring one with no reply yet are all present and work, with one minor error or omission."
+      proficient: "Forum posts: a short introduction and hello posted on the Introductions discussion and a reply to at least one person's introduction, preferring one with no reply yet are all present, correct, and work as the instructions describe."
+    - weight: 3
+      description: "Pseudonym request (item 13)"
+      preemerging: "Item 13: at most one of a clear yes or no on using a pseudonym and the pseudonym named if yes is present, or the work does not run or open."
+      beginning: "Item 13: only some of a clear yes or no on using a pseudonym and the pseudonym named if yes are present or correct, or the work runs only on the simplest case."
+      progressing: "Item 13: a clear yes or no on using a pseudonym and the pseudonym named if yes are all present and work, with one minor error or omission."
+      proficient: "Item 13: a clear yes or no on using a pseudonym and the pseudonym named if yes are all present, correct, and work as the instructions describe."
+    - weight: 20
+      description: "Syllabus questions 1 to 10"
+      preemerging: "Syllabus answers: at most one of True/False items 1 to 5 correct, items 6 to 8 (help room, office hours, tutoring link) correct, and items 9 and 10 (late reduction per day, slack days) correct is present, or the work does not run or open."
+      beginning: "Syllabus answers: only some of True/False items 1 to 5 correct, items 6 to 8 (help room, office hours, tutoring link) correct, and items 9 and 10 (late reduction per day, slack days) correct are present or correct, or the work runs only on the simplest case."
+      progressing: "Syllabus answers: True/False items 1 to 5 correct, items 6 to 8 (help room, office hours, tutoring link) correct, and items 9 and 10 (late reduction per day, slack days) correct are all present and work, with one minor error or omission."
+      proficient: "Syllabus answers: True/False items 1 to 5 correct, items 6 to 8 (help room, office hours, tutoring link) correct, and items 9 and 10 (late reduction per day, slack days) correct are all present, correct, and work as the instructions describe."
+    - weight: 6
+      description: "Syllabus Quiz"
+      preemerging: "Quiz: at most one of all four policy questions answered in Canvas and answers that match the syllabus (10% per day, closes after 10 days, On-Time Submissions category, nothing accepted in finals week) is present, or the work does not run or open."
+      beginning: "Quiz: only some of all four policy questions answered in Canvas and answers that match the syllabus (10% per day, closes after 10 days, On-Time Submissions category, nothing accepted in finals week) are present or correct, or the work runs only on the simplest case."
+      progressing: "Quiz: all four policy questions answered in Canvas and answers that match the syllabus (10% per day, closes after 10 days, On-Time Submissions category, nothing accepted in finals week) are all present and work, with one minor error or omission."
+      proficient: "Quiz: all four policy questions answered in Canvas and answers that match the syllabus (10% per day, closes after 10 days, On-Time Submissions category, nothing accepted in finals week) are all present, correct, and work as the instructions describe."
+    - weight: 8
+      description: "Submitted on time"
+      preemerging: "Submitted 6 to 10 days late, so the 10% per day late penalty applies and the deliverable is about to close (it closes 10 days after the due date, and nothing is accepted in finals week)."
+      beginning: "Submitted 2 to 5 days late, and the 10% per day late penalty applies."
+      progressing: "Submitted within 1 day after the due date, and the 10% late penalty for that day applies."
+      proficient: "Submitted on or before the due date and time, with no late penalty."
+    - weight: 6
+      description: "Submission logistics"
+      preemerging: "The submission cannot be found or opened, or it is not the file type asked for (a single Canvas submission with your survey answers, syllabus answers, and headshot, plus the Syllabus Quiz taken in Canvas)."
+      beginning: "Submitted, but in the wrong format or place, split into several submissions, or with links that do not work, so the grader had to search or ask."
+      progressing: "Submitted as a single Canvas submission with your survey answers, syllabus answers, and headshot, plus the Syllabus Quiz taken in Canvas with one minor problem, such as a link that needs permission or a name that does not match the instructions."
+      proficient: "Submitted as a single Canvas submission with your survey answers, syllabus answers, and headshot, plus the Syllabus Quiz taken in Canvas, in one submission, with every link and attachment opening."
+    - weight: 5
+      description: "Documentation"
+      preemerging: "No answer write-up, or it is a template with nothing filled in."
+      beginning: "The answer write-up is present but thin: it leaves out several things the instructions ask for, or a grader could not tell how to run or read the work."
+      progressing: "The answers are numbered to match the questions on the page and written in clear sentences, with no README needed (the page says none is required), with one small gap such as a missing run step or one unanswered question."
+      proficient: "The answers are numbered to match the questions on the page and written in clear sentences, with no README needed (the page says none is required), and a grader can follow it to run or read the work without asking anything."
+    - weight: 5
+      description: "All required files included"
+      preemerging: "Most required items are missing, or the submission is empty or will not open."
+      beginning: "Several required items are missing, empty, or do not open."
+      progressing: "Every required item is present except one minor item, or one item does not open."
+      proficient: "Every item the page asks for is present and opens: the survey answers, the headshot, the introduction post and reply on the Canvas forum, the syllabus answers, and the Syllabus Quiz."
+    - weight: 3
+      description: "Nothing extraneous"
+      preemerging: "Large unrelated material is included (unrelated attachments, extra personal data, or files of the wrong type), or a secret such as a password or key is in the submission."
+      beginning: "Several stray items are included, such as build output, IDE or operating system files, or duplicate or old copies."
+      progressing: "One stray item is included, such as a single temporary file or one old copy."
+      proficient: "Only what was asked for is included: no unrelated attachments, extra personal data, or files of the wrong type, no duplicate or old copies, and no secrets."
+    - weight: 4
+      description: "Organization"
+      preemerging: "Items are in no clear order or place, so the grader has to hunt for each part."
+      beginning: "Some structure exists, but an answer is out of order or hard to match to its question in several places."
+      progressing: "The layout is clear, with one place where an answer is out of order or hard to match to its question."
+      proficient: "The layout is clear and consistent: answers follow the order of the page's numbered questions, with survey and syllabus answers in clearly separate sections."
+    - weight: 3
+      description: "Naming"
+      preemerging: "Names are default, misleading, or random, so no file, table, or item can be identified from its name alone."
+      beginning: "Some names are descriptive, but several are vague, inconsistent, or do not follow what the page or the style guide asks."
+      progressing: "Names follow the page's wording (your name or the pseudonym you asked for used the same way everywhere, and a headshot file with a clear name such as lastname_headshot.jpg) with one or two exceptions."
+      proficient: "Every name follows the page's wording (your name or the pseudonym you asked for used the same way everywhere, and a headshot file with a clear name such as lastname_headshot.jpg) and says what the thing is or does."
   
 tags:
   - introduction

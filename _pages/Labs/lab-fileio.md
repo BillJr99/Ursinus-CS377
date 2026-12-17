@@ -10,30 +10,108 @@ info:
   goals:
     - To use file I/O to read and process records in a flat file format
   rubric:
-    - weight: 30
-      description: File Format Writer Implementation
-      preemerging: The algorithm fails on the test inputs due to major issues, or the program fails to compile and/or run
-      beginning: The algorithm fails on the test inputs due to one or more minor issues
-      progressing: The algorithm is implemented to solve the problem correctly according to given test inputs, but would fail if executed in a general case due to a minor issue or omission in the algorithm design or implementation
-      proficient: A reasonable algorithm is implemented to solve the problem which correctly solves the problem according to the given test inputs, and would be reasonably expected to solve the problem in the general case
-    - weight: 30
-      description: Partner File Reader Implementation
-      preemerging: The algorithm fails on the test inputs due to major issues, or the program fails to compile and/or run
-      beginning: The algorithm fails on the test inputs due to one or more minor issues
-      progressing: The algorithm is implemented to solve the problem correctly according to given test inputs, but would fail if executed in a general case due to a minor issue or omission in the algorithm design or implementation
-      proficient: A reasonable algorithm is implemented to solve the problem which correctly solves the problem according to the given test inputs, and would be reasonably expected to solve the problem in the general case      
-    - weight: 30
-      description: Code Quality and Documentation
-      preemerging: Code commenting and structure are absent, or code structure departs significantly from best practice, and/or the code departs significantly from the style guide
-      beginning: Code commenting and structure is limited in ways that reduce the readability of the program, and/or there are minor departures from the style guide
-      progressing: Thorough documentation is given on the file format chosen that is suitable for exchange with a partner for implementation
-      proficient: Thorough documentation is given on the file format chosen that is suitable for exchange with a partner for implementation; additionally, a meaningful reflection is given about the experience writing a file reader that conforms to someone else's file specifications
-    - weight: 10
-      description: Writeup and Submission
-      preemerging: An incomplete submission is provided
-      beginning: The program is submitted, but not according to the directions in one or more ways (for example, because it is lacking a readme writeup or missing answers to written questions)
-      progressing: The program is submitted according to the directions with a minor omission or correction needed, including a readme writeup describing the solution and answering nearly all questions posed in the instructions
-      proficient: The program is submitted according to the directions, including a readme writeup describing the solution and answering all questions posed in the instructions
+    - weight: 8
+      description: "File format design"
+      preemerging: "File format: at most one of a unique identification record number for each person, relationships that refer to those numbers, and no duplicated data in the file is present, or the work does not run or open."
+      beginning: "File format: only some of a unique identification record number for each person, relationships that refer to those numbers, and no duplicated data in the file are present or correct, or the work runs only on the simplest case."
+      progressing: "File format: a unique identification record number for each person, relationships that refer to those numbers, and no duplicated data in the file are all present and work, with one minor error or omission."
+      proficient: "File format: a unique identification record number for each person, relationships that refer to those numbers, and no duplicated data in the file are all present, correct, and work as the instructions describe."
+    - weight: 8
+      description: "People and relationships in the format"
+      preemerging: "File contents: at most one of people with name and date of birth, relationships such as parent, child, and sibling, and any extra information you chose to include is present, or the work does not run or open."
+      beginning: "File contents: only some of people with name and date of birth, relationships such as parent, child, and sibling, and any extra information you chose to include are present or correct, or the work runs only on the simplest case."
+      progressing: "File contents: people with name and date of birth, relationships such as parent, child, and sibling, and any extra information you chose to include are all present and work, with one minor error or omission."
+      proficient: "File contents: people with name and date of birth, relationships such as parent, child, and sibling, and any extra information you chose to include are all present, correct, and work as the instructions describe."
+    - weight: 12
+      description: "File format documentation"
+      preemerging: "Format documentation: at most one of a detailed explanation of how the format works, what each part of the file represents, and how to read and write the file is present, or the work does not run or open."
+      beginning: "Format documentation: only some of a detailed explanation of how the format works, what each part of the file represents, and how to read and write the file are present or correct, or the work runs only on the simplest case."
+      progressing: "Format documentation: a detailed explanation of how the format works, what each part of the file represents, and how to read and write the file are all present and work, with one minor error or omission."
+      proficient: "Format documentation: a detailed explanation of how the format works, what each part of the file represents, and how to read and write the file are all present, correct, and work as the instructions describe."
+    - weight: 12
+      description: "File writer program"
+      preemerging: "Writer: at most one of takes input at the console, writes a file in your format, and the file represents a family tree is present, or the work does not run or open."
+      beginning: "Writer: only some of takes input at the console, writes a file in your format, and the file represents a family tree are present or correct, or the work runs only on the simplest case."
+      progressing: "Writer: takes input at the console, writes a file in your format, and the file represents a family tree are all present and work, with one minor error or omission."
+      proficient: "Writer: takes input at the console, writes a file in your format, and the file represents a family tree are all present, correct, and work as the instructions describe."
+    - weight: 12
+      description: "Partner file reader"
+      preemerging: "Reader: at most one of reads a file in your partner's format, built from their documentation, not their code, and handles their people and relationships is present, or the work does not run or open."
+      beginning: "Reader: only some of reads a file in your partner's format, built from their documentation, not their code, and handles their people and relationships are present or correct, or the work runs only on the simplest case."
+      progressing: "Reader: reads a file in your partner's format, built from their documentation, not their code, and handles their people and relationships are all present and work, with one minor error or omission."
+      proficient: "Reader: reads a file in your partner's format, built from their documentation, not their code, and handles their people and relationships are all present, correct, and work as the instructions describe."
+    - weight: 6
+      description: "Family tree printed to the screen"
+      preemerging: "Printed tree: at most one of every person shown, the relationships shown, and readable output is present, or the work does not run or open."
+      beginning: "Printed tree: only some of every person shown, the relationships shown, and readable output are present or correct, or the work runs only on the simplest case."
+      progressing: "Printed tree: every person shown, the relationships shown, and readable output are all present and work, with one minor error or omission."
+      proficient: "Printed tree: every person shown, the relationships shown, and readable output are all present, correct, and work as the instructions describe."
+    - weight: 8
+      description: "Dotty graph generated"
+      preemerging: "Dotty graph: at most one of a .dot file with a node per person, edges labeled with the relationship, and converts to an image with dot -Tpng is present, or the work does not run or open."
+      beginning: "Dotty graph: only some of a .dot file with a node per person, edges labeled with the relationship, and converts to an image with dot -Tpng are present or correct, or the work runs only on the simplest case."
+      progressing: "Dotty graph: a .dot file with a node per person, edges labeled with the relationship, and converts to an image with dot -Tpng are all present and work, with one minor error or omission."
+      proficient: "Dotty graph: a .dot file with a node per person, edges labeled with the relationship, and converts to an image with dot -Tpng are all present, correct, and work as the instructions describe."
+    - weight: 3
+      description: "Reflection question 1: improving your own format"
+      preemerging: "Question 1: at most one of the discussion with your partner recorded and specific suggestions for improvement documented is present, or the work does not run or open."
+      beginning: "Question 1: only some of the discussion with your partner recorded and specific suggestions for improvement documented are present or correct, or the work runs only on the simplest case."
+      progressing: "Question 1: the discussion with your partner recorded and specific suggestions for improvement documented are all present and work, with one minor error or omission."
+      proficient: "Question 1: the discussion with your partner recorded and specific suggestions for improvement documented are all present, correct, and work as the instructions describe."
+    - weight: 3
+      description: "Reflection question 2: why relationships are hard in CSV or json"
+      preemerging: "Question 2: at most one of a specific difficulty named and reasoning given is present, or the work does not run or open."
+      beginning: "Question 2: only some of a specific difficulty named and reasoning given are present or correct, or the work runs only on the simplest case."
+      progressing: "Question 2: a specific difficulty named and reasoning given are all present and work, with one minor error or omission."
+      proficient: "Question 2: a specific difficulty named and reasoning given are all present, correct, and work as the instructions describe."
+    - weight: 3
+      description: "Reflection question 3: data structures to speed up relationship search"
+      preemerging: "Question 3: at most one of at least one data structure named, how it speeds up search, and how it could be encoded in the file is present, or the work does not run or open."
+      beginning: "Question 3: only some of at least one data structure named, how it speeds up search, and how it could be encoded in the file are present or correct, or the work runs only on the simplest case."
+      progressing: "Question 3: at least one data structure named, how it speeds up search, and how it could be encoded in the file are all present and work, with one minor error or omission."
+      proficient: "Question 3: at least one data structure named, how it speeds up search, and how it could be encoded in the file are all present, correct, and work as the instructions describe."
+    - weight: 5
+      description: "Submitted on time"
+      preemerging: "Submitted 6 to 10 days late, so the 10% per day late penalty applies and the deliverable is about to close (it closes 10 days after the due date, and nothing is accepted in finals week)."
+      beginning: "Submitted 2 to 5 days late, and the 10% per day late penalty applies."
+      progressing: "Submitted within 1 day after the due date, and the 10% late penalty for that day applies."
+      proficient: "Submitted on or before the due date and time, with no late penalty."
+    - weight: 3
+      description: "Submission logistics"
+      preemerging: "The submission cannot be found or opened, or it is not the file type asked for (one ZIP file exported from the project, submitted in Canvas)."
+      beginning: "Submitted, but in the wrong format or place, split into several submissions, or with links that do not work, so the grader had to search or ask."
+      progressing: "Submitted as one ZIP file exported from the project, submitted in Canvas with one minor problem, such as a link that needs permission or a name that does not match the instructions."
+      proficient: "Submitted as one ZIP file exported from the project, submitted in Canvas, in one submission, with every link and attachment opening."
+    - weight: 5
+      description: "Documentation"
+      preemerging: "No README, or it is a template with nothing filled in."
+      beginning: "The README is present but thin: it leaves out several things the instructions ask for, or a grader could not tell how to run or read the work."
+      progressing: "A README holds the file format documentation, the reflection on how easy or difficult it was to follow your partner's documentation and why, and answers to the three questions, and says how to run the writer and the reader, with comments in the code, with one small gap such as a missing run step or one unanswered question."
+      proficient: "A README holds the file format documentation, the reflection on how easy or difficult it was to follow your partner's documentation and why, and answers to the three questions, and says how to run the writer and the reader, with comments in the code, and a grader can follow it to run or read the work without asking anything."
+    - weight: 4
+      description: "All required files included"
+      preemerging: "Most required items are missing, or the submission is empty or will not open."
+      beginning: "Several required items are missing, empty, or do not open."
+      progressing: "Every required item is present except one minor item, or one item does not open."
+      proficient: "Every item the page asks for is present and opens: the README (with the reflection), your file format documentation, the writer program, the reader program, a sample file in your format, and the dotty file with its image, exported together in one ZIP."
+    - weight: 3
+      description: "Nothing extraneous"
+      preemerging: "Large unrelated material is included (your partner's code, compiled files, virtual environments, or IDE files), or a secret such as a password or key is in the submission."
+      beginning: "Several stray items are included, such as build output, IDE or operating system files, or duplicate or old copies."
+      progressing: "One stray item is included, such as a single temporary file or one old copy."
+      proficient: "Only what was asked for is included: no copy of your partner's code, compiled files, virtual environments, or IDE files, no duplicate or old copies, and no secrets."
+    - weight: 3
+      description: "Organization"
+      preemerging: "Items are in no clear order or place, so the grader has to hunt for each part."
+      beginning: "Some structure exists, but a file sits in an odd place or the formatting is inconsistent in several places."
+      progressing: "The layout is clear, with one place where a file sits in an odd place or the formatting is inconsistent."
+      proficient: "The layout is clear and consistent: source, data, and the README are in a clear folder layout, with code in a logical order and consistent formatting."
+    - weight: 2
+      description: "Naming"
+      preemerging: "Names are default, misleading, or random, so no file, table, or item can be identified from its name alone."
+      beginning: "Some names are descriptive, but several are vague, inconsistent, or do not follow what the page or the style guide asks."
+      progressing: "Names follow the course style guide and the page (descriptive names for the writer, the reader, the sample file, and the dot file) with one or two exceptions."
+      proficient: "Every name follows the course style guide and the page (descriptive names for the writer, the reader, the sample file, and the dot file) and says what the thing is or does."
   readings:
     - rtitle: "Text and File Management Activity"
       rlink: "../Activities/TextAndFileManagement"    

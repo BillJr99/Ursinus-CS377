@@ -11,24 +11,96 @@ info:
     - To identify good database design elements
     - To identify instances of a database system design that could be improved
   rubric:
-    - weight: 60
-      description: Partner Design Review Reports
-      preemerging: At least one review report is present, and the report lists at least one instance of style and one area for improvement
-      beginning: At least one review report is present, and the report presents in detail at least two instances of style and two areas for improvement
-      progressing: At least two review reports are present, and each report lists at least three meaningful instances of style and three areas for improvement
-      proficient: At least two review reports are present, and each report presents in detail at least three meaningful instances of design style and three areas for improvement
-    - weight: 30
-      description: System Revision
-      preemerging: The sample revision resulted in lower quality than the original sample, but the system remained functional after the review
-      beginning: The sample was revised according to some of the feedback received, but the revision was not an improvement to the design as identified by the reports
-      progressing: The sample was revised according to at least some of the feedback received
-      proficient: The sample design and implementation were revised appropriately according to the feedback received
+    - weight: 5
+      description: "Chosen project"
+      preemerging: "Project: at most one of a recent lab or assignment of yours and the project database design and code included is present, or the work does not run or open."
+      beginning: "Project: only some of a recent lab or assignment of yours and the project database design and code included are present or correct, or the work runs only on the simplest case."
+      progressing: "Project: a recent lab or assignment of yours and the project database design and code included are all present and work, with one minor error or omission."
+      proficient: "Project: a recent lab or assignment of yours and the project database design and code included are all present, correct, and work as the instructions describe."
+    - weight: 12
+      description: "Review reports written for each partner"
+      preemerging: "Reports: at most one of one report for each of your two partners, each at least one page, and each covering database design and code style is present, or the work does not run or open."
+      beginning: "Reports: only some of one report for each of your two partners, each at least one page, and each covering database design and code style are present or correct, or the work runs only on the simplest case."
+      progressing: "Reports: one report for each of your two partners, each at least one page, and each covering database design and code style are all present and work, with one minor error or omission."
+      proficient: "Reports: one report for each of your two partners, each at least one page, and each covering database design and code style are all present, correct, and work as the instructions describe."
     - weight: 10
-      description: Writeup and Submission
-      preemerging: An incomplete submission is provided
-      beginning: The program is submitted, but not according to the directions in one or more ways (for example, because it is lacking a readme writeup or missing answers to written questions)
-      progressing: The program is submitted according to the directions with a minor omission or correction needed, including a readme writeup describing the solution and answering nearly all questions posed in the instructions
-      proficient: The program is submitted according to the directions, including a readme writeup describing the solution and answering all questions posed in the instructions    
+      description: "At least three things done well"
+      preemerging: "Strengths: at most one of three items per report, each specific, and covering both readability and style and database design is present, or the work does not run or open."
+      beginning: "Strengths: only some of three items per report, each specific, and covering both readability and style and database design are present or correct, or the work runs only on the simplest case."
+      progressing: "Strengths: three items per report, each specific, and covering both readability and style and database design are all present and work, with one minor error or omission."
+      proficient: "Strengths: three items per report, each specific, and covering both readability and style and database design are all present, correct, and work as the instructions describe."
+    - weight: 10
+      description: "At least three improvements"
+      preemerging: "Improvements: at most one of three items per report, each specific enough for the partner to act on, and each saying what to do is present, or the work does not run or open."
+      beginning: "Improvements: only some of three items per report, each specific enough for the partner to act on, and each saying what to do are present or correct, or the work runs only on the simplest case."
+      progressing: "Improvements: three items per report, each specific enough for the partner to act on, and each saying what to do are all present and work, with one minor error or omission."
+      proficient: "Improvements: three items per report, each specific enough for the partner to act on, and each saying what to do are all present, correct, and work as the instructions describe."
+    - weight: 8
+      description: "Reports exchanged and discussed"
+      preemerging: "Exchange: at most one of each report given to the right partner and a note in the README that the discussion with partners took place is present, or the work does not run or open."
+      beginning: "Exchange: only some of each report given to the right partner and a note in the README that the discussion with partners took place are present or correct, or the work runs only on the simplest case."
+      progressing: "Exchange: each report given to the right partner and a note in the README that the discussion with partners took place are all present and work, with one minor error or omission."
+      proficient: "Exchange: each report given to the right partner and a note in the README that the discussion with partners took place are all present, correct, and work as the instructions describe."
+    - weight: 15
+      description: "Recommendations implemented"
+      preemerging: "Changes: at most one of changes made to the database design, changes made to the program implementation, and each partner recommendation addressed or declined with a reason is present, or the work does not run or open."
+      beginning: "Changes: only some of changes made to the database design, changes made to the program implementation, and each partner recommendation addressed or declined with a reason are present or correct, or the work runs only on the simplest case."
+      progressing: "Changes: changes made to the database design, changes made to the program implementation, and each partner recommendation addressed or declined with a reason are all present and work, with one minor error or omission."
+      proficient: "Changes: changes made to the database design, changes made to the program implementation, and each partner recommendation addressed or declined with a reason are all present, correct, and work as the instructions describe."
+    - weight: 10
+      description: "Received report submitted with the project"
+      preemerging: "Received reports: at most one of the report you received included and the revised project included is present, or the work does not run or open."
+      beginning: "Received reports: only some of the report you received included and the revised project included are present or correct, or the work runs only on the simplest case."
+      progressing: "Received reports: the report you received included and the revised project included are all present and work, with one minor error or omission."
+      proficient: "Received reports: the report you received included and the revised project included are all present, correct, and work as the instructions describe."
+    - weight: 5
+      description: "Partners' work removed"
+      preemerging: "Cleanup: at most one of no copies of your partners' code or design left in your submission and only the reports you wrote and received is present, or the work does not run or open."
+      beginning: "Cleanup: only some of no copies of your partners' code or design left in your submission and only the reports you wrote and received are present or correct, or the work runs only on the simplest case."
+      progressing: "Cleanup: no copies of your partners' code or design left in your submission and only the reports you wrote and received are all present and work, with one minor error or omission."
+      proficient: "Cleanup: no copies of your partners' code or design left in your submission and only the reports you wrote and received are all present, correct, and work as the instructions describe."
+    - weight: 5
+      description: "Submitted on time"
+      preemerging: "Submitted 6 to 10 days late, so the 10% per day late penalty applies and the deliverable is about to close (it closes 10 days after the due date, and nothing is accepted in finals week)."
+      beginning: "Submitted 2 to 5 days late, and the 10% per day late penalty applies."
+      progressing: "Submitted within 1 day after the due date, and the 10% late penalty for that day applies."
+      proficient: "Submitted on or before the due date and time, with no late penalty."
+    - weight: 3
+      description: "Submission logistics"
+      preemerging: "The submission cannot be found or opened, or it is not the file type asked for (one ZIP file exported from the project, submitted in Canvas)."
+      beginning: "Submitted, but in the wrong format or place, split into several submissions, or with links that do not work, so the grader had to search or ask."
+      progressing: "Submitted as one ZIP file exported from the project, submitted in Canvas with one minor problem, such as a link that needs permission or a name that does not match the instructions."
+      proficient: "Submitted as one ZIP file exported from the project, submitted in Canvas, in one submission, with every link and attachment opening."
+    - weight: 5
+      description: "Documentation"
+      preemerging: "No README, or it is a template with nothing filled in."
+      beginning: "The README is present but thin: it leaves out several things the instructions ask for, or a grader could not tell how to run or read the work."
+      progressing: "A README summarizes the review, lists each recommendation you received and what you changed in response, answers every bolded question on the page, and says how to run the project, with one small gap such as a missing run step or one unanswered question."
+      proficient: "A README summarizes the review, lists each recommendation you received and what you changed in response, answers every bolded question on the page, and says how to run the project, and a grader can follow it to run or read the work without asking anything."
+    - weight: 4
+      description: "All required files included"
+      preemerging: "Most required items are missing, or the submission is empty or will not open."
+      beginning: "Several required items are missing, empty, or do not open."
+      progressing: "Every required item is present except one minor item, or one item does not open."
+      proficient: "Every item the page asks for is present and opens: the README, your revised project, the reports you wrote, and the reports you received, exported together in one ZIP."
+    - weight: 3
+      description: "Nothing extraneous"
+      preemerging: "Large unrelated material is included (your partners' code, compiled files, virtual environments, or IDE files), or a secret such as a password or key is in the submission."
+      beginning: "Several stray items are included, such as build output, IDE or operating system files, or duplicate or old copies."
+      progressing: "One stray item is included, such as a single temporary file or one old copy."
+      proficient: "Only what was asked for is included: no copy of your partners' code, compiled files, virtual environments, or IDE files, no duplicate or old copies, and no secrets."
+    - weight: 3
+      description: "Organization"
+      preemerging: "Items are in no clear order or place, so the grader has to hunt for each part."
+      beginning: "Some structure exists, but a file sits in an odd place or the formatting is inconsistent in several places."
+      progressing: "The layout is clear, with one place where a file sits in an odd place or the formatting is inconsistent."
+      proficient: "The layout is clear and consistent: source, data, and the README are in a clear folder layout, with code in a logical order and consistent formatting."
+    - weight: 2
+      description: "Naming"
+      preemerging: "Names are default, misleading, or random, so no file, table, or item can be identified from its name alone."
+      beginning: "Some names are descriptive, but several are vague, inconsistent, or do not follow what the page or the style guide asks."
+      progressing: "Names follow the course style guide and the page (reports named by author and reviewer, for example review-of-name-by-name) with one or two exceptions."
+      proficient: "Every name follows the course style guide and the page (reports named by author and reviewer, for example review-of-name-by-name) and says what the thing is or does."
 
 tags:
   - review

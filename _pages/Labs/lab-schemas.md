@@ -10,24 +10,84 @@ info:
   goals:
     - To create a database schema that handles relational references
   rubric:
-    - weight: 60
-      description: Algorithm Implementation
-      preemerging: The algorithm fails on the test inputs due to major issues, or the program fails to compile and/or run
-      beginning: The algorithm fails on the test inputs due to one or more minor issues
-      progressing: The algorithm is implemented to solve the problem correctly according to given test inputs, but would fail if executed in a general case due to a minor issue or omission in the algorithm design or implementation
-      proficient: A reasonable algorithm is implemented to solve the problem which correctly solves the problem according to the given test inputs, and would be reasonably expected to solve the problem in the general case
-    - weight: 30
-      description: Code Quality and Documentation
-      preemerging: Code commenting and structure are absent, or code structure departs significantly from best practice, and/or the code departs significantly from the style guide
-      beginning: Code commenting and structure is limited in ways that reduce the readability of the program, and/or there are minor departures from the style guide
-      progressing: Code documentation is present that re-states the explicit code definitions, and/or code is written that mostly adheres to the style guide
-      proficient: Code is documented at non-trivial points in a manner that enhances the readability of the program, and code is written according to the style guide
+    - weight: 15
+      description: "Schema design for graduation requirements"
+      preemerging: "Design: at most one of a table for courses, a table for requirements, and keys that connect them is present, or the work does not run or open."
+      beginning: "Design: only some of a table for courses, a table for requirements, and keys that connect them are present or correct, or the work runs only on the simplest case."
+      progressing: "Design: a table for courses, a table for requirements, and keys that connect them are all present and work, with one minor error or omission."
+      proficient: "Design: a table for courses, a table for requirements, and keys that connect them are all present, correct, and work as the instructions describe."
+    - weight: 15
+      description: "Course to requirement mapping table"
+      preemerging: "Mapping table: at most one of one row maps a course ID to a requirement ID, several rows allowed for the same course, and the 1:many relationship works is present, or the work does not run or open."
+      beginning: "Mapping table: only some of one row maps a course ID to a requirement ID, several rows allowed for the same course, and the 1:many relationship works are present or correct, or the work runs only on the simplest case."
+      progressing: "Mapping table: one row maps a course ID to a requirement ID, several rows allowed for the same course, and the 1:many relationship works are all present and work, with one minor error or omission."
+      proficient: "Mapping table: one row maps a course ID to a requirement ID, several rows allowed for the same course, and the 1:many relationship works are all present, correct, and work as the instructions describe."
     - weight: 10
-      description: Writeup and Submission
-      preemerging: An incomplete submission is provided
-      beginning: The program is submitted, but not according to the directions in one or more ways (for example, because it is lacking a readme writeup or missing answers to written questions)
-      progressing: The program is submitted according to the directions with a minor omission or correction needed, including a readme writeup describing the solution and answering nearly all questions posed in the instructions
-      proficient: The program is submitted according to the directions, including a readme writeup describing the solution and answering all questions posed in the instructions
+      description: "Primary and foreign keys"
+      preemerging: "Keys: at most one of a primary key in each table and foreign keys that reference the parent tables is present, or the work does not run or open."
+      beginning: "Keys: only some of a primary key in each table and foreign keys that reference the parent tables are present or correct, or the work runs only on the simplest case."
+      progressing: "Keys: a primary key in each table and foreign keys that reference the parent tables are all present and work, with one minor error or omission."
+      proficient: "Keys: a primary key in each table and foreign keys that reference the parent tables are all present, correct, and work as the instructions describe."
+    - weight: 15
+      description: "CREATE TABLE statements"
+      preemerging: "Table creation: at most one of a CREATE TABLE statement for each table, statements that run without errors, and tables that match your design is present, or the work does not run or open."
+      beginning: "Table creation: only some of a CREATE TABLE statement for each table, statements that run without errors, and tables that match your design are present or correct, or the work runs only on the simplest case."
+      progressing: "Table creation: a CREATE TABLE statement for each table, statements that run without errors, and tables that match your design are all present and work, with one minor error or omission."
+      proficient: "Table creation: a CREATE TABLE statement for each table, statements that run without errors, and tables that match your design are all present, correct, and work as the instructions describe."
+    - weight: 15
+      description: "INSERT INTO statements"
+      preemerging: "Data: at most one of INSERT INTO for each table, rows that insert without errors, and data that respects the foreign keys is present, or the work does not run or open."
+      beginning: "Data: only some of INSERT INTO for each table, rows that insert without errors, and data that respects the foreign keys are present or correct, or the work runs only on the simplest case."
+      progressing: "Data: INSERT INTO for each table, rows that insert without errors, and data that respects the foreign keys are all present and work, with one minor error or omission."
+      proficient: "Data: INSERT INTO for each table, rows that insert without errors, and data that respects the foreign keys are all present, correct, and work as the instructions describe."
+    - weight: 5
+      description: "One course satisfying multiple requirements"
+      preemerging: "Example: at most one of a course that meets two or more requirements and that course appearing in the mapping table more than once is present, or the work does not run or open."
+      beginning: "Example: only some of a course that meets two or more requirements and that course appearing in the mapping table more than once are present or correct, or the work runs only on the simplest case."
+      progressing: "Example: a course that meets two or more requirements and that course appearing in the mapping table more than once are all present and work, with one minor error or omission."
+      proficient: "Example: a course that meets two or more requirements and that course appearing in the mapping table more than once are all present, correct, and work as the instructions describe."
+    - weight: 5
+      description: "Submitted on time"
+      preemerging: "Submitted 6 to 10 days late, so the 10% per day late penalty applies and the deliverable is about to close (it closes 10 days after the due date, and nothing is accepted in finals week)."
+      beginning: "Submitted 2 to 5 days late, and the 10% per day late penalty applies."
+      progressing: "Submitted within 1 day after the due date, and the 10% late penalty for that day applies."
+      proficient: "Submitted on or before the due date and time, with no late penalty."
+    - weight: 3
+      description: "Submission logistics"
+      preemerging: "The submission cannot be found or opened, or it is not the file type asked for (one ZIP file exported from the project, submitted in Canvas)."
+      beginning: "Submitted, but in the wrong format or place, split into several submissions, or with links that do not work, so the grader had to search or ask."
+      progressing: "Submitted as one ZIP file exported from the project, submitted in Canvas with one minor problem, such as a link that needs permission or a name that does not match the instructions."
+      proficient: "Submitted as one ZIP file exported from the project, submitted in Canvas, in one submission, with every link and attachment opening."
+    - weight: 5
+      description: "Documentation"
+      preemerging: "No README, or it is a template with nothing filled in."
+      beginning: "The README is present but thin: it leaves out several things the instructions ask for, or a grader could not tell how to run or read the work."
+      progressing: "A README describes the design and each table, answers every bolded question on the page, and says how to run the SQL, with comments in the SQL file, with one small gap such as a missing run step or one unanswered question."
+      proficient: "A README describes the design and each table, answers every bolded question on the page, and says how to run the SQL, with comments in the SQL file, and a grader can follow it to run or read the work without asking anything."
+    - weight: 4
+      description: "All required files included"
+      preemerging: "Most required items are missing, or the submission is empty or will not open."
+      beginning: "Several required items are missing, empty, or do not open."
+      progressing: "Every required item is present except one minor item, or one item does not open."
+      proficient: "Every item the page asks for is present and opens: the README, the schema design, and the SQL file with the CREATE TABLE and INSERT INTO statements, exported together in one ZIP."
+    - weight: 3
+      description: "Nothing extraneous"
+      preemerging: "Large unrelated material is included (database files generated by a run, scratch work, or old copies), or a secret such as a password or key is in the submission."
+      beginning: "Several stray items are included, such as build output, IDE or operating system files, or duplicate or old copies."
+      progressing: "One stray item is included, such as a single temporary file or one old copy."
+      proficient: "Only what was asked for is included: no database files generated by a run, scratch work, or old copies, no duplicate or old copies, and no secrets."
+    - weight: 3
+      description: "Organization"
+      preemerging: "Items are in no clear order or place, so the grader has to hunt for each part."
+      beginning: "Some structure exists, but a file sits in an odd place or the formatting is inconsistent in several places."
+      progressing: "The layout is clear, with one place where a file sits in an odd place or the formatting is inconsistent."
+      proficient: "The layout is clear and consistent: source, data, and the README are in a clear folder layout, with code in a logical order and consistent formatting."
+    - weight: 2
+      description: "Naming"
+      preemerging: "Names are default, misleading, or random, so no file, table, or item can be identified from its name alone."
+      beginning: "Some names are descriptive, but several are vague, inconsistent, or do not follow what the page or the style guide asks."
+      progressing: "Names follow the course style guide and the page (descriptive table names such as course and requirement, and key names such as course_id) with one or two exceptions."
+      proficient: "Every name follows the course style guide and the page (descriptive table names such as course and requirement, and key names such as course_id) and says what the thing is or does."
   readings:
     - rtitle: "Data Modeling and Schemas Activity"
       rlink: "../Activities/Modeling/Schemas" 
