@@ -5,6 +5,7 @@ title: "CS377: Database Design - ER Modeling"
 
 
 info:
+  purpose: "To draw an entity-relationship model of a real domain and turn it into a relational schema."
   coursenum: CS377
   points: 100
   rubric:

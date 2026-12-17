@@ -5,6 +5,7 @@ title: "CS377: Database Design - Schemas"
 
 
 info:
+  purpose: "To map graduation requirements onto a relational schema."
   coursenum: CS377
   points: 100
   goals:
