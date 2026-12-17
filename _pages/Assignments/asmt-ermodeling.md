@@ -10,22 +10,22 @@ info:
   rubric:
     - weight: 25
       description: "Chapter 8 Exercise 2"
-      preemerging: "Exercise 2: at most one of every part of the exercise is answered, the answer matches what the exercise specifies (entities, relationships, keys, or cardinalities as asked), and diagrams or tables are legible and labeled is present, or the work does not run or open."
-      beginning: "Exercise 2: only some of every part of the exercise is answered, the answer matches what the exercise specifies (entities, relationships, keys, or cardinalities as asked), and diagrams or tables are legible and labeled are present or correct, or the work runs only on the simplest case."
-      progressing: "Exercise 2: every part of the exercise is answered, the answer matches what the exercise specifies (entities, relationships, keys, or cardinalities as asked), and diagrams or tables are legible and labeled are all present and work, with one minor error or omission."
-      proficient: "Exercise 2: every part of the exercise is answered, the answer matches what the exercise specifies (entities, relationships, keys, or cardinalities as asked), and diagrams or tables are legible and labeled are all present and correct, and they work as the instructions describe."
+      preemerging: "Exercise 2: the work does not run or open, or at most one of these is in place: every part of the exercise is answered, the answer matches what the exercise specifies (entities, relationships, keys, or cardinalities as asked), and diagrams or tables are legible and labeled."
+      beginning: "Exercise 2: the work runs only on the simplest case, or only some of these are in place and correct: every part of the exercise is answered, the answer matches what the exercise specifies (entities, relationships, keys, or cardinalities as asked), and diagrams or tables are legible and labeled."
+      progressing: "Exercise 2: all of these are in place and work, with one minor error or omission: every part of the exercise is answered, the answer matches what the exercise specifies (entities, relationships, keys, or cardinalities as asked), and diagrams or tables are legible and labeled."
+      proficient: "Exercise 2: all of these are in place, correct, and working as the instructions describe: every part of the exercise is answered, the answer matches what the exercise specifies (entities, relationships, keys, or cardinalities as asked), and diagrams or tables are legible and labeled."
     - weight: 25
       description: "Chapter 8 Exercise 4"
-      preemerging: "Exercise 4: at most one of every part of the exercise is answered, the answer matches what the exercise specifies (entities, relationships, keys, or cardinalities as asked), and diagrams or tables are legible and labeled is present, or the work does not run or open."
-      beginning: "Exercise 4: only some of every part of the exercise is answered, the answer matches what the exercise specifies (entities, relationships, keys, or cardinalities as asked), and diagrams or tables are legible and labeled are present or correct, or the work runs only on the simplest case."
-      progressing: "Exercise 4: every part of the exercise is answered, the answer matches what the exercise specifies (entities, relationships, keys, or cardinalities as asked), and diagrams or tables are legible and labeled are all present and work, with one minor error or omission."
-      proficient: "Exercise 4: every part of the exercise is answered, the answer matches what the exercise specifies (entities, relationships, keys, or cardinalities as asked), and diagrams or tables are legible and labeled are all present and correct, and they work as the instructions describe."
+      preemerging: "Exercise 4: the work does not run or open, or at most one of these is in place: every part of the exercise is answered, the answer matches what the exercise specifies (entities, relationships, keys, or cardinalities as asked), and diagrams or tables are legible and labeled."
+      beginning: "Exercise 4: the work runs only on the simplest case, or only some of these are in place and correct: every part of the exercise is answered, the answer matches what the exercise specifies (entities, relationships, keys, or cardinalities as asked), and diagrams or tables are legible and labeled."
+      progressing: "Exercise 4: all of these are in place and work, with one minor error or omission: every part of the exercise is answered, the answer matches what the exercise specifies (entities, relationships, keys, or cardinalities as asked), and diagrams or tables are legible and labeled."
+      proficient: "Exercise 4: all of these are in place, correct, and working as the instructions describe: every part of the exercise is answered, the answer matches what the exercise specifies (entities, relationships, keys, or cardinalities as asked), and diagrams or tables are legible and labeled."
     - weight: 25
       description: "Chapter 8 Exercise 5"
-      preemerging: "Exercise 5: at most one of every part of the exercise is answered, the answer matches what the exercise specifies (entities, relationships, keys, or cardinalities as asked), and diagrams or tables are legible and labeled is present, or the work does not run or open."
-      beginning: "Exercise 5: only some of every part of the exercise is answered, the answer matches what the exercise specifies (entities, relationships, keys, or cardinalities as asked), and diagrams or tables are legible and labeled are present or correct, or the work runs only on the simplest case."
-      progressing: "Exercise 5: every part of the exercise is answered, the answer matches what the exercise specifies (entities, relationships, keys, or cardinalities as asked), and diagrams or tables are legible and labeled are all present and work, with one minor error or omission."
-      proficient: "Exercise 5: every part of the exercise is answered, the answer matches what the exercise specifies (entities, relationships, keys, or cardinalities as asked), and diagrams or tables are legible and labeled are all present and correct, and they work as the instructions describe."
+      preemerging: "Exercise 5: the work does not run or open, or at most one of these is in place: every part of the exercise is answered, the answer matches what the exercise specifies (entities, relationships, keys, or cardinalities as asked), and diagrams or tables are legible and labeled."
+      beginning: "Exercise 5: the work runs only on the simplest case, or only some of these are in place and correct: every part of the exercise is answered, the answer matches what the exercise specifies (entities, relationships, keys, or cardinalities as asked), and diagrams or tables are legible and labeled."
+      progressing: "Exercise 5: all of these are in place and work, with one minor error or omission: every part of the exercise is answered, the answer matches what the exercise specifies (entities, relationships, keys, or cardinalities as asked), and diagrams or tables are legible and labeled."
+      proficient: "Exercise 5: all of these are in place, correct, and working as the instructions describe: every part of the exercise is answered, the answer matches what the exercise specifies (entities, relationships, keys, or cardinalities as asked), and diagrams or tables are legible and labeled."
     - weight: 5
       description: "Submitted on time"
       preemerging: "Submitted 6 to 10 days late, so the 10% per day late penalty applies and the deliverable is about to close (it closes 10 days after the due date, and nothing is accepted in finals week)."
@@ -55,7 +55,7 @@ info:
       preemerging: "You included large unrelated material (unrelated files, scratch work, or old copies of earlier drafts), or a secret such as a password or key."
       beginning: "You included several stray items, such as build output, IDE or operating system files, or duplicate or old copies."
       progressing: "You included one stray item, such as a single temporary file or one old copy."
-      proficient: "You included only what was asked for: no unrelated files, scratch work, or old copies of earlier drafts, no duplicate or old copies, and no secrets."
+      proficient: "You included only what was asked for: no unrelated files, scratch work, or old copies of earlier drafts, and no secrets."
     - weight: 3
       description: "Organization"
       preemerging: "Your items are in no clear order or place, so the grader has to hunt for each part."
