@@ -167,7 +167,6 @@ schedule:
       - dtitle: "Programming Assignment: Warmup Handed Out"
         dlink: "Assignments/Warmup"
         points: 15
-        submission_types: "onpaper"
     readings:
       - rtitle: "Introduction to Databases"
         rlink: "https://www.geeksforgeeks.org/dbms/what-is-database/"
@@ -188,7 +187,6 @@ schedule:
       - dtitle: "Programming Assignment: Warmup Due"
         dlink: "Assignments/Warmup"
         points: 15
-        submission_types: "onpaper"
       - dtitle: "Lab: File I/O Handed Out"
         dlink: "Labs/FileIO"
         points: 100
