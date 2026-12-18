@@ -129,26 +129,41 @@ tags:
   
 ---
 
-## Written Assignment
+## What to Do
 
-Complete Exercises 1, 2, 5, 7, 8, 9, 11, 12, 13, 16, 17 in Chapter 16 of the Database Design textbook.
+Complete Exercises 1, 2, 5, 7, 8, 9, 11, 12, 13, 16 and 17 in Chapter 16 of the Database Design textbook.
 
-These exercises use the Microsoft Northwind Pubs database.  The SQLite version of this database is not apparently available for download.  As a result, I have converted the files for you here \[[^1]\]:
+These exercises use the Microsoft Northwind Pubs database. A SQLite version is not available for download, so I converted the files for you \[[^1]\]:
 
-- [pubs.sqlite](../files/mspubs/pubs.sqlite) file for inserting into a Sqlite program
-- [pubs.db](../files/mspubs/pubs.db) file for use with a Pythong sqlite3 library program
-- [pubs.pdf](../files/mspubs/pubs.pdf) schema description
+- [pubs.sqlite](../files/mspubs/pubs.sqlite), for loading into a SQLite program
+- [pubs.db](../files/mspubs/pubs.db), for a Python `sqlite3` library program
+- [pubs.pdf](../files/mspubs/pubs.pdf), the schema description
 
-You may implement your answers to these questions using either SQL statements, or a program with a SQL library (or a combination of the two).
+1. Open the schema description first, so you know the table and column names before you write any SQL.
+2. Answer each exercise with SQL statements, with a program that uses a SQL library, or with a combination of the two.
+3. Run every query against the database and check that the rows look right before you move on.
+4. Put each exercise in its own labeled file or section.
 
 ## What to Turn In
 
-When you're done, write a README for your project, and save all your files, before exporting your project to ZIP.  In your README, answer any bolded questions presented on this page.  
+Write a README, save all your files, and export your project to one ZIP file. In your README, answer any bolded questions on this page.
 
 1. Submit one ZIP file exported from your project, in a single Canvas submission.
-2. Name your ZIP and the files in it clearly, and use the same naming convention throughout; this page does not require specific names.
-3. Include a README that answers every bolded question on this page, and the SQL statements or program for Chapter 16 Exercises 1, 2, 5, 7, 8, 9, 11, 12, 13, 16, and 17, with one labeled file or section per exercise.
+2. Name your ZIP and the files in it clearly, and use the same naming convention throughout. This page does not require specific names.
+3. Include a README that answers every bolded question on this page, and the SQL statements or program for Chapter 16 Exercises 1, 2, 5, 7, 8, 9, 11, 12, 13, 16 and 17, with one labeled file or section per exercise.
 4. Leave out the pubs database files you were given.
 5. Leave out compiled files, virtual environments, IDE and operating system files, database files created by running your program, duplicate or old copies, and anything secret. If you keep the project in a repository, add a `.gitignore` for these.
+
+## How It Is Graded
+
+The rubric below lists every item I look for, with the four levels for each. The four levels are pre-emerging (below 50%), beginning (50%), progressing (85%) and proficient (100%).
+
+## Self-Check
+
+Before you submit, open your ZIP and check each of these:
+
+- All eleven exercises are there, each in its own labeled file or section.
+- Each query ran against the pubs database and returned rows that answer the question.
+- The pubs files are not in the ZIP.
 
 [^1]: Copyright Microsoft, Inc. 1994-2000, and converted from Microsoft SQL Server Definition available at  [https://github.com/microsoft/sql-server-samples/blob/master/samples/databases/northwind-pubs/instpubs.sql](https://github.com/microsoft/sql-server-samples/blob/master/samples/databases/northwind-pubs/instpubs.sql)
