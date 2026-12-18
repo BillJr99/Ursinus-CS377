@@ -7,3 +7,7 @@
 
 - [ ] Consider proficiency-based grading standards (for example, standards- or specifications-based grading) that reward on-time submissions and consistent, sustained effort across the term. (added 2026-10-29)
 
+- [ ] Vector databases activity: confirm the extensions. The deck keeps the original statement that the `vecs` library "uses the `cube` extension for storing vectors and the `pg_trgm` extension for text search", but `vecs` is documented as a client for `pgvector`. (added 2026-12-17)
+- [ ] Vector databases activity: the old page also described GIS vector data (points, lines, polygons, the Simple Feature Model and PostGIS). The deck leaves it out because the session teaches embeddings. Decide whether the course should cover spatial data elsewhere. (added 2026-12-17)
+- [ ] Relational model part 2: the sample script tests `EndDate = NULL`, which never matches a row. It probably should be `EndDate IS NULL`. Left as written. (added 2026-12-17)
+- [ ] Data integrity activity: the schema references `EMPLOYEES` but the table is named `EMPLOYEE`. Left as written because a discussion question uses the schema. (added 2026-12-17)

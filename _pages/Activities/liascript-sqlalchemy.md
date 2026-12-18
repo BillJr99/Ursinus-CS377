@@ -377,3 +377,8 @@ Do the N+1 count live with a handful of rows. The number of statements grows wit
 The quick start is the shortest path to the rest of what we need for the assignment.
 
 </details>
+
+## Further Reading
+
+- [SQL Injections from Computerphile](https://www.youtube.com/watch?v=_jKylhJtPmI)
+- [Avoiding SQL Injection Attacks by Learning to Execute One](https://www.youtube.com/watch?v=ciNHn38EyRc)

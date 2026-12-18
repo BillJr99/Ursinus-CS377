@@ -543,3 +543,7 @@ You can now write the four core statements, call SQL from Python, defend a query
 Remind teams to install Docker before the next session.
 
 </details>
+
+## Further Reading
+
+- [SQL DDL Slides](https://www.billmongan.com/Ursinus-CS377/files/cosc_304/topics/5_sql_ddl/304_5_SQL_DDL.pdf)

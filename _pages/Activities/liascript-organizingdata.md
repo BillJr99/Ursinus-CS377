@@ -351,3 +351,7 @@ The graph example is the payoff. A node's neighbors are one slice of `indices`, 
 Collect the exit questions. Hand out the File I/O lab and point at the key. Teams that had trouble with the empty row in the encoding exercise should redo it.
 
 </details>
+
+## Further Reading
+
+- [Database Introduction](https://comptoolsres.github.io/Database_Introduction.html)

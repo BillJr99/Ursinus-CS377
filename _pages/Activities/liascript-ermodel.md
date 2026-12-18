@@ -182,3 +182,7 @@ The diagrams on the earlier slides were made exactly this way.
 Collect the exit questions. The assignment is due next session, so leave a few minutes for teams to compare their diagrams.
 
 </details>
+
+## Further Reading
+
+- [EER Design Slides](https://www.billmongan.com/Ursinus-CS377/files/cosc_304/topics/10_eer_design/304_10_EER.pdf)
