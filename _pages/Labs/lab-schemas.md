@@ -99,21 +99,34 @@ tags:
   
 ---
 
-In this lab, you will create a database schema design including hierarchical relationships.  
+## What to Do
 
-Consider the problem of planning your graduation requirements.  Certain courses meet various requirements within your major, both for the major itself and for the college.  You might be required to take a certain number of those courses, but it may also be the case that one course satisfies multiple requirements simultaneously.  
+In this lab, you will create a database schema design that includes hierarchical relationships.
 
-Design a database schema including tables and keys that helps to satisfy these requirements.  You may find it helpful to create a table just for handling requirements, mapping a single course ID to a single requirement ID, but allowing several entries for the same course ID (this implements the 1:many relationship of a hierarchical model!).
+Consider planning your graduation requirements. A course can meet several requirements at once, both for your major and for the college, and you must take a certain number of courses for each requirement.
 
-### Implementing the Database in SQL
-Once you have created your design, create the tables using SQL `CREATE TABLE` statements.  Insert data into each of the tables with `INSERT INTO` commands.
+1. Design a schema, with tables and keys, that helps you satisfy these requirements. A good start is a table just for requirements, which maps one course ID to one requirement ID. Several entries may share the same course ID. That is the 1:many relationship of a hierarchical model.
+2. Create the tables with SQL `CREATE TABLE` statements.
+3. Insert data into each table with `INSERT INTO` commands.
 
 ## What to Turn In
 
-When you're done, write a README for your project, and save all your files, before exporting your project to ZIP.  In your README, answer any bolded questions presented on this page.  
+Write a README, save all your files, and export your project to one ZIP file. In your README, answer any bolded questions on this page.
 
 1. Submit one ZIP file exported from your project, in a single Canvas submission.
-2. Name your ZIP and the files in it clearly, and use the same naming convention throughout; this page does not require specific names.
+2. Name your ZIP and the files in it clearly, and use the same naming convention throughout. This page does not require specific names.
 3. Include a README that answers every bolded question on this page, your schema design, and the SQL file with your `CREATE TABLE` and `INSERT INTO` statements.
 4. Leave out database files created by running your SQL.
 5. Leave out compiled files, virtual environments, IDE and operating system files, database files created by running your program, duplicate or old copies, and anything secret. If you keep the project in a repository, add a `.gitignore` for these.
+
+## How It Is Graded
+
+The rubric below lists every item I look for, with the four levels for each. The four levels are pre-emerging (below 50%), beginning (50%), progressing (85%) and proficient (100%).
+
+## Self-Check
+
+Before you submit, open your ZIP and check each of these:
+
+- Your design shows every table and key, including the table that maps courses to requirements.
+- One course can satisfy more than one requirement in your data.
+- Your SQL file creates the tables and inserts the data when you run it from the start.
