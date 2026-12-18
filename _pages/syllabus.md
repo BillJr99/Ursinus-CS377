@@ -14,7 +14,7 @@ info:
   ical: files/CS377.ics
   course_prerequisites: "CS271"
   course_start_date: "2023/08/28"
-  course_end_date: "2023/12/08"
+  course_end_date: "2023/12/8"
   course_description: "The concepts involved in designing and using a database management system. Logical and physical database design.  Entity-Relational Modeling. Various types of database structures, manipulations of a database structure through applications, query techniques, and programming in a database language. Prerequisite: CS-271. Offered in the fall of  odd years. Three hours per week."
   welcome_message: "Welcome to CS377!"
   class_meets_days:
@@ -563,7 +563,7 @@ university:
   academicyear: "2023-24"
   fall:
   - kname: "Add Deadline"
-    kdate: "2023/09/08"
+    kdate: "2023/09/8"
     kdisplay: true
   - kname: "Mid Semester Grades Posted"
     kdate: "2023/10/13"
@@ -572,7 +572,7 @@ university:
     kdate: "2023/10/25"
     kdisplay: true  
   - kname: "Reading Day"
-    kdate: "2023/12/09"
+    kdate: "2023/12/9"
     kdisplay: true     
   - kname: "Finals Week Begins"
     kdate: "2023/12/11"
@@ -585,13 +585,13 @@ university:
     kdate: "2024/01/30"
     kdisplay: true
   - kname: "Mid Semester Grades Posted"
-    kdate: "2024/03/01"
+    kdate: "2024/03/1"
     kdisplay: false    
   - kname: "Drop with a W Deadline"
     kdate: "2024/03/20"
     kdisplay: true    
   - kname: "Reading Day"
-    kdate: "2024/05/02"
+    kdate: "2024/05/2"
     kdisplay: false    
   - kname: "Finals Week Begins"
     kdate: "2024/05/03"
@@ -617,11 +617,11 @@ university:
   - date: "2023/11/26"
   springholidays:
   - date: "2024/01/15"  
-  - date: "2024/03/04"  
-  - date: "2024/03/05"  
-  - date: "2024/03/06"  
-  - date: "2024/03/07"  
-  - date: "2024/03/08"  
+  - date: "2024/03/4"  
+  - date: "2024/03/5"  
+  - date: "2024/03/6"  
+  - date: "2024/03/7"  
+  - date: "2024/03/8"  
   
 tags:
   - syllabus
