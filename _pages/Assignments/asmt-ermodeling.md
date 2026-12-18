@@ -5,7 +5,7 @@ title: "CS377: Database Design - ER Modeling"
 
 
 info:
-  purpose: "To draw an entity-relationship model of a real domain and turn it into a relational schema."
+  purpose: "To practice entity-relationship modeling: finding the entities, relationships, keys and cardinalities in a described domain."
   coursenum: CS377
   points: 100
   rubric:
@@ -81,15 +81,32 @@ tags:
   
 ---
 
-## Written Assignment
+## What to Do
 
-Complete Exercises 2, 4, and 5 in Chapter 8 of the Database Design textbook.
+Complete Exercises 2, 4 and 5 in Chapter 8 of the Database Design textbook. For each exercise:
+
+1. Read the whole exercise and underline every thing the domain keeps track of. These are your entities.
+2. List the relationships between the entities, and decide for each one whether it is one-to-one, one-to-many or many-to-many.
+3. Draw the diagram, with the primary key of each entity and the cardinality of each relationship, as the exercise asks.
+4. Label your answer with its exercise number.
 
 ## What to Turn In
 
-When you're done, write a README for your project, and save all your files, before exporting your project to ZIP.  In your README, answer any bolded questions presented on this page.  
+Write a README, save all your files, and export your project to one ZIP file. In your README, answer any bolded questions on this page.
 
 1. Submit one ZIP file exported from your project, in a single Canvas submission.
-2. Name your ZIP and the files in it clearly, and use the same naming convention throughout; this page does not require specific names.
-3. Include a README that answers every bolded question on this page, and your written answers or diagrams for Chapter 8 Exercises 2, 4, and 5, each labeled with its exercise number.
+2. Name your ZIP and the files in it clearly, and use the same naming convention throughout. This page does not require specific names.
+3. Include a README that answers every bolded question on this page, and your written answers or diagrams for Chapter 8 Exercises 2, 4 and 5, each labeled with its exercise number.
 4. Leave out compiled files, virtual environments, IDE and operating system files, database files created by running your program, duplicate or old copies, and anything secret. If you keep the project in a repository, add a `.gitignore` for these.
+
+## How It Is Graded
+
+The rubric below lists every item I look for, with the four levels for each. The four levels are pre-emerging (below 50%), beginning (50%), progressing (85%) and proficient (100%).
+
+## Self-Check
+
+Before you submit, open your ZIP and check each of these:
+
+- Each of the three exercises is answered in full and labeled with its number.
+- Every diagram is legible, and its entities, relationships, keys and cardinalities are labeled as the exercise asks.
+- The README lists which exercises you completed.
