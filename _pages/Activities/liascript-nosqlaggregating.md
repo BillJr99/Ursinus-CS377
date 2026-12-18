@@ -44,10 +44,10 @@ Think about which two cursor methods you need, and whether the order you call th
 # ... with a variable called client
 
 # Compute the average of the $grade field in the collection, in a key called TotalGrade
-collection.aggregate([{$group: {"_id": "_id", "TotalGrade": {"$avg": "$grade"}}}}])
+collection.aggregate([{"$group": {"_id": "_id", "TotalGrade": {"$avg": "$grade"}}}])
 
 # Compute the average grade of each assignment type
-collection.aggregate([{$group: {"_id": "$asmttype", "TotalGrade": {"$avg": "$grade"}}}}])
+collection.aggregate([{"$group": {"_id": "$asmttype", "TotalGrade": {"$avg": "$grade"}}}])
 ```
 
 **Discuss:** By specifying an `_id` of `_id`, each item is individually counted in the average. Suppose `asmttype` is a key in your document; what do you think using that key as the `_id` of the aggregation does to the group?
