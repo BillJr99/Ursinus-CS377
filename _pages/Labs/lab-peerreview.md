@@ -108,29 +108,42 @@ tags:
   
 ---
 
-In this lab, you will review a sample from each partner in your group, identify good examples of database design principles, and make recommendations for improvement.  When you receive these recommendations from each partner, implement them in your project database design *and* program implementation, and submit your chosen project along with the report you received.
-
-You will work in groups of three in this lab, so that each person will review the code of two other people, and receive feedback from two others as well.
-
 ## What to Do
-Choose one of your recent database design and implementation projects (a lab or an assignment), and exchange it with your partners, one-at-a-time.  You can do this by sharing your screen with them via a Zoom or Google Hangouts connection.  While your partner is reviewing your project, you can review theirs.
 
-Write a report of at least one page for each partner's work, commenting on their database design and implementation code style.  Specifically, you should highlight at least three items that were done well in terms of code readability and style as well as database system design, plus at least three items that could be improved.  You will be asked to make the changes from your partner's feedback, so the more detailed and specific you can be about what to do, the easier it will be for your partner (and, in turn, for you!).  
+In this lab, you will review a sample from each partner in your group, point out good examples of database design principles, and recommend improvements. When you receive your partners' recommendations, you will make the changes in your own database design *and* program, and turn in your project with the reports you received. You work in groups of three, so each person reviews two other people's code and gets feedback from two others.
 
-When you are finished writing your reports, exchange each with the appropriate partner.  Each partner should take turns sharing their screen and allowing the other partners to discuss the code and their reports as a group together.
+1. Choose one of your recent database design and implementation projects (a lab or an assignment).
+2. Exchange it with your partners, one at a time. You can share your screen on a Zoom or Google Hangouts connection. While your partner reviews your project, you review theirs.
+3. Write a report of at least one page for each partner's work, on their database design and implementation code style. Include at least three items done well, in readability and style as well as in database design, and at least three items that could be improved. You will make the changes your partner asks for, so the more detailed and specific you are about what to do, the easier it is for your partner (and, in turn, for you).
+4. Exchange each report with the right partner. Take turns sharing your screens, and discuss the code and the reports together as a group.
+5. Make the changes from the reports you received, in your database design and in your program.
+6. Remove the work you received from your partners when you finish.
 
-Remove the work you received from your partners when finished.
+### About Code Reviews
 
-## A Word about Code Reviews
+Sharing your code in a [code review](https://en.wikipedia.org/wiki/Code_review) can feel unnatural at first. Writing code is a creative process, and it shows how you think about solving problems. A code review does not judge how you solve problems. Its goal is to find bugs and vulnerabilities, and to raise everyone's code quality by discussing best practices as a group.
 
-Sharing your code with others in a [code review](https://en.wikipedia.org/wiki/Code_review) for feedback can feel unnatural at first, since you are exposing your creative effort to others for their opinions.  Writing code is indeed a creative process, and it reveals something about the way each individual thinks about solving problems.  One important thing to remember is that the code review process does not exist to critique one's approach to problem solving; instead, the goal is to find bugs or vulnerabilities in that code, and to help elevate everyone's coding quality by discussing best practices as a group.  I remember learning programming the first time and wondering "am I really doing this correctly?"  Code review offers a peer review process that is intended not to critique your work, but rather to offer opportunities to elevate your code quality in ways you might not have considered before.  Computer Science and software development are collaborative disciplines and activities, and writing code that is easy to share with others benefits your team and your software's users.  Remember that it is not personal: it is about helping each other to make good code even better.
+I remember learning to program and wondering "am I really doing this correctly?" Code review gives you a peer review process that offers ways to improve that you might not have considered. Computer Science and software development are collaborative, and code that is easy to share benefits your team and your software's users. It is not personal. It is about helping each other make good code even better.
 
 ## What to Turn In
 
-When you're done, write a README for your project, and save all your files, before exporting your project to ZIP.  In your README, answer any bolded questions presented on this page.  
+Write a README, save all your files, and export your project to one ZIP file. In your README, answer any bolded questions on this page.
 
 1. Submit one ZIP file exported from your project, in a single Canvas submission.
-2. Name your ZIP and the files in it clearly, and use the same naming convention throughout; this page does not require specific names.
+2. Name your ZIP and the files in it clearly, and use the same naming convention throughout. This page does not require specific names.
 3. Include a README that answers every bolded question on this page, your revised project, the review reports you wrote, and the review reports you received.
-4. Remove the work you received from your partners; do not include their code.
+4. Remove the work you received from your partners. Do not include their code.
 5. Leave out compiled files, virtual environments, IDE and operating system files, database files created by running your program, duplicate or old copies, and anything secret. If you keep the project in a repository, add a `.gitignore` for these.
+
+## How It Is Graded
+
+The rubric below lists every item I look for, with the four levels for each. The four levels are pre-emerging (below 50%), beginning (50%), progressing (85%) and proficient (100%).
+
+## Self-Check
+
+Before you submit, open your ZIP and check each of these:
+
+- You wrote a report of at least one page for each partner, with at least three strengths and three improvements.
+- Your revised project includes the changes from the reports you received.
+- Both the reports you wrote and the reports you received are in the ZIP.
+- No partner code is in the ZIP.
