@@ -118,13 +118,15 @@ tags:
   
 ---
 
-In this assignment, you will develop a program to read a [GEDCOM](https://en.wikipedia.org/wiki/GEDCOM) ancestral history file, generating object records for each individual and family relationship, and outputting a graphical family tree using the [DOT](https://graphviz.org/doc/info/lang.html) graphing language.
+## What to Do
+
+In this assignment, you will write a program that reads a [GEDCOM](https://en.wikipedia.org/wiki/GEDCOM) ancestral history file, builds an object record for each individual and family relationship, and outputs a graphical family tree using the [DOT](https://graphviz.org/doc/info/lang.html) graphing language.
 
 The [FamilySearch GEDCOM Specification](https://gedcom.io/specifications/FamilySearchGEDCOMv7.html) was developed by the Family History Department of The Church of Jesus Christ of Latter-day Saints, and released under the [Apache 2.0](http://www.apache.org/licenses/LICENSE-2.0) license.
 
-### Reading the Records File
+### Part 1: Read the Records File
 
-The GEDCOM file format uses a line-based hierarchical structure to represent individuals and relationships.  Each line has roughly the same format, with each field separated by spaces:
+A GEDCOM file is line-based and hierarchical. Each line has roughly the same format, with the fields separated by spaces:
 
 ```
 NUM TYPE DATA
@@ -153,7 +155,7 @@ For example:
 1 CHIL @I2@
 ```
 
-In this example, Kelly Lee has one child named Chris.  On each line, the number represents the level in the hierarchy; higher numbers represent data within the umbrella of the higher number that came above.  You might think of this example according to that hierarchy:
+In this example, Kelly Lee has one child named Chris. On each line, the number is the level in the hierarchy. A higher number is data that belongs to the nearest lower-numbered line above it. Here is the same file as an outline:
 
 - 0 @I1@ INDI
   - 1 NAME Kelly /Lee/
@@ -174,19 +176,27 @@ In this example, Kelly Lee has one child named Chris.  On each line, the number 
   - 1 WIFE @I1@
   - 1 CHIL @I2@
   
-The first line (`0 @I1@ INDI`) specifies that an individual is being defined.  The `1 NAME Kelly /Lee/` line indicates that the person's name is Kelly Lee (the slashes indicate the person's surname, as opposed to their given name; keep in mind that this is not always the person's "last name").  Specifically, Kelly Lee is the name of the person referred to by `@I1@`, because it appears below that line in the hierarchy.  In general, if you read the file one-line-at-a-time, each time you encounter a `0` line, you're defining a new person or family structure.  You can read the first two tokens of each line, after tokenizing by space, to determine the hierarchy number and record type/identifier.  The rest of the line is the data associated with the record, which you can de-tokenize (or append, or extract from the text of the line) and store in a variable.
+The first line (`0 @I1@ INDI`) says that an individual is being defined. The `1 NAME Kelly /Lee/` line says that the person's name is Kelly Lee. The slashes mark the surname, as opposed to the given name; keep in mind that this is not always the person's "last name." Kelly Lee is the person referred to by `@I1@`, because that line sits below `@I1@` in the hierarchy.
 
-Example files can be found on the [GEDCOM website](https://www.gedcom.org/samples.html).  The GEDCOM file format specification is large and detailed; it is not necessary to process every type of relationship.  At a minimum, you should extract the names of individuals and their familial relationships (*i.e.*, spouse, children, *etc*).  You are welcome, and encouraged, to extract additional information as your creativity allows!
+To read the file:
 
-### Creating the Internal Records Representation
+1. Read one line at a time. Each time you meet a `0` line, you are defining a new person or family structure.
+2. Split each line on spaces. The first two tokens give the hierarchy number and the record type or identifier.
+3. The rest of the line is the data for the record. Join it back together (or extract it from the text of the line) and store it in a variable.
 
-Before you convert the records file to a graph, it is helpful to create an in-memory structure that models the individuals and relationships that you will process.  Create a `struct` or `class` to represent a person, and create an object for each person that you process within your file.  You should store, as fields, each piece information about the person that you intend to graph.  At a minimum, this should include the person's name, and an integer with a unique serial number that you generate (you can simply add one to this number each time you create a person object).  
+Example files are on the [GEDCOM website](https://www.gedcom.org/samples.html). The specification is large, and you do not have to process every type of relationship. At a minimum, extract the names of individuals and their familial relationships (*i.e.*, spouse, children, *etc*). You are welcome, and encouraged, to extract more as your creativity allows.
 
-Create an additional `struct` or `class` to represent a relationship.  This should contain a pointer to, or the serial number you created of, each person in the relationship.  Create a global `const int` to represent each type of relationship (spouse, sibling, *etc*), and store the type of relationship as well.  At a minimum, your structure should contain references to the two people in the relationship, and an integer representing the type of relationship.  Note that you should never have more than one instance of an individual person in-memory; instead, the reference, serial number, or pointer to that object should be used in the relationship structures.
+### Part 2: Build the Internal Records
 
-### Outputting the Graph
+Before you convert the file to a graph, build an in-memory structure that models the individuals and relationships.
 
-You will use the DOT file format to generate your graph.  This is another text file format in which each line represents an edge of the graph, and additional lines of text represent attributes about the node (such as label, color, and shape).  Here is an example graph to help you understand the format:
+1. Create a `struct` or `class` for a person, and make one object for each person in your file. Store, as fields, each piece of information you plan to graph. At a minimum, store the person's name and an integer serial number that you generate (add one each time you create a person).
+2. Create a second `struct` or `class` for a relationship. It holds a pointer to, or the serial number of, each person in the relationship, and an integer for the type of relationship. Create a global `const int` for each type of relationship (spouse, sibling, *etc*).
+3. Never keep more than one instance of a person in memory. Relationships hold the reference, serial number or pointer to the person, not a copy.
+
+### Part 3: Output the Graph
+
+You will use the DOT file format for your graph. It is a text file in which each line is an edge of the graph, and further lines give attributes of a node (such as label, color and shape). Here is an example:
 
 ```
 digraph mygraph {
@@ -202,35 +212,48 @@ This graph generates the following image when compiled using the Graphviz parser
 
 ![Example graph resulting from the sample DOT file, with three nodes A, B, and C, and edges between A and B, and B and C.](../../images/asmt-gedcom/example.jpg)
 
-Iterate over your internal representation and output a node for each individual, and create an edge between nodes that are related (spouse, child, *etc*).  Label each node with the name of the person, and label each edge with the type of relationship.  You can label nodes and edges with additional information about the person if you'd like; feel free to get creative!
+Loop over your internal representation. Output a node for each individual, labeled with the person's name, and an edge between nodes that are related (spouse, child, *etc*), labeled with the type of relationship. You may label them with more information if you like.
 
-#### Viewing the Graph
+#### View the Graph
 
-You can convert your DOT graph to a graphical format like [jpeg](https://en.wikipedia.org/wiki/JPEG) using the [Graphviz](https://graphviz.org/download/) tool.  Download and install Graphviz, and you can run this command from the console:
+Convert your DOT graph to a graphical format like [jpeg](https://en.wikipedia.org/wiki/JPEG) with the [Graphviz](https://graphviz.org/download/) tool. Download and install Graphviz, and run this command from the console:
 
 ```
 dot -Tsvg -o example.svg example.dot
 ```
 
-This command outputs an [SVG](https://en.wikipedia.org/wiki/Scalable_Vector_Graphics) graphic from the input dotty graph, which you can open in most web browsers.  Some installations support other file formats as well; for example, you can output to a jpeg or [postscript](https://en.wikipedia.org/wiki/PostScript) file using one of these variants:
+This outputs an [SVG](https://en.wikipedia.org/wiki/Scalable_Vector_Graphics) graphic from the input graph, which you can open in most web browsers. Some installations support other formats too. For example, you can output a jpeg or [postscript](https://en.wikipedia.org/wiki/PostScript) file with one of these variants:
 
 ```
 dot -Tjpg -o example.jpg example.dot
 dot -Tps -o example.ps example.dot
 ```
 
-The `-o` parameter specifies the output file (here, `example.jpg` or `example.ps`), the `-T` parameter specifies the output file type (if you enter an invalid one, it will list the formats that the software supports), and the last parameter is the input graph filename (here, `example.dot`).  Feel free to choose your favorite supported format, and you can open the output graph to view your results!
+The `-o` parameter names the output file (here, `example.jpg` or `example.ps`). The `-T` parameter names the output file type; if you enter an invalid one, the software lists the formats it supports. The last parameter is the input graph file (here, `example.dot`). Choose your favorite supported format and open the output graph to check your results.
 
-### Testing Your Program
+### Part 4: Test Your Program
 
-Create at least two family tree structures with meaningful relationships, and, using your program, generate a DOT graph for each.  Convert your DOT graph to a graphical output, and verify that it correctly depicts the relationships you've modeled in the tests.
+Create at least two family trees with meaningful relationships, and use your program to generate a DOT graph for each. Convert each DOT graph to an image, and check that it shows the relationships you modeled.
 
 ## What to Turn In
 
-When you're done, write a README for your project, and save all your files, before exporting your project to ZIP.  In your README, answer any bolded questions presented on this page.  
+Write a README, save all your files, and export your project to one ZIP file. In your README, answer any bolded questions on this page.
 
 1. Submit one ZIP file exported from your project, in a single Canvas submission.
-2. Name your ZIP and the files in it clearly, and use the same naming convention throughout; this page does not require specific names.
+2. Name your ZIP and the files in it clearly, and use the same naming convention throughout. This page does not require specific names.
 3. Include a README that answers every bolded question on this page, your source code, each GEDCOM test file you used (at least two family trees), each `.dot` file you generated, and each converted graph image.
 4. Include only the GEDCOM files you used, not the full sample library.
 5. Leave out compiled files, virtual environments, IDE and operating system files, database files created by running your program, duplicate or old copies, and anything secret. If you keep the project in a repository, add a `.gitignore` for these.
+
+## How It Is Graded
+
+The rubric below lists every item I look for, with the four levels for each. The four levels are pre-emerging (below 50%), beginning (50%), progressing (85%) and proficient (100%).
+
+## Self-Check
+
+Before you submit, open your ZIP and check each of these:
+
+- Your program reads each GEDCOM file and finds every person and the family relationships.
+- Each person exists once in memory, and relationships refer to people by reference or serial number.
+- Each `.dot` file converts to an image, and each image shows the nodes and labeled edges you expect.
+- You have at least two family trees, each with its `.dot` file and image.

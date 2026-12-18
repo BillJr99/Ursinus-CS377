@@ -174,7 +174,8 @@ schedule:
   - week: "0"
     date: "1"
     title: "Managing Data: Text and Files"
-    link: "Activities/TextAndFileManagement"
+    link: "Activities/liascript-textandfile.md"
+    liapage: true
     readings:
       - rtitle: "DD Ch. 1"
         rlink: false
@@ -183,7 +184,8 @@ schedule:
   - week: "1"
     date: "0"
     title: "Organizing Data: Fields, Records, and Keys"
-    link: "Activities/OrganizingData"
+    link: "Activities/liascript-organizingdata.md"
+    liapage: true
     deliverables:
       - dtitle: "Programming Assignment: Warmup Due"
         dlink: "Assignments/Warmup"
@@ -198,14 +200,13 @@ schedule:
         rlink: false
       - rtitle: "Why Using Microsoft Excel caused Covid-19 results to be lost"
         rlink: "https://www.bbc.com/news/technology-54423988"
-      - rtitle: "Database Introduction"
-        rlink: "https://comptoolsres.github.io/Database_Introduction.html"
       - rtitle: "JSON Slides"
         rlink: "./files/cosc_304/topics/20_json/304_20_JSON.pdf"
   - week: "1"
     date: "1"
     title: "Vector Databases"
-    link: "Activities/VectorDB"
+    link: "Activities/liascript-vectordb.md"
+    liapage: true
     deliverables:
       - dtitle: "Programming Assignment: Vector Databases Handed Out"
         dlink: "Assignments/VectorDB"
@@ -219,14 +220,16 @@ schedule:
   - week: "2"
     date: "0"
     title: "Relational Database Systems (RDS)"
-    link: "Activities/RDS"
+    link: "Activities/liascript-rds.md"
+    liapage: true
     readings:
       - rtitle: "Relational Model Slides"
         rlink: "./files/cosc_304/topics/3_relational_model/304_3_Relational_Model.pdf"
   - week: "2"
     date: "1"
     title: "Processing and Aggregating Data Records"
-    link: "Activities/RDS/Aggregating"
+    link: "Activities/liascript-rdsaggregating.md"
+    liapage: true
     deliverables:
       - dtitle: "Lab: File I/O Due"
         dlink: "Labs/FileIO"
@@ -247,10 +250,13 @@ schedule:
   - week: "3"
     date: "0"
     title: "Processing and Aggregating Data Records"
+    link: "Activities/liascript-rdsaggregating2.md"
+    liapage: true
   - week: "3"
     date: "1"
     title: "SQL and Database Programming"
-    link: "Activities/SQL"
+    link: "Activities/liascript-sql.md"
+    liapage: true
     deliverables:
       - dtitle: "Lab: Database Tables Lab Handed Out"
         dlink: "Labs/DatabaseTables"
@@ -261,13 +267,13 @@ schedule:
         rlink: false
       - rtitle: "A Gentle Introduction to SQL"
         rlink: "https://a-gentle-introduction-to-sql.readthedocs.io/en/latest/"
-      - rtitle: "SQL DDL Slides"
-        rlink: "./files/cosc_304/topics/5_sql_ddl/304_5_SQL_DDL.pdf"
       - rtitle: "SQL Slides"
         rlink: "./files/cosc_304/topics/6_sql/304_6_SQL.pdf"
   - week: "4"
     date: "0"
     title: "SQL and Database Programming"
+    link: "Activities/liascript-sql2.md"
+    liapage: true
     deliverables:
       - dtitle: "Programming Assignment: Vector Databases Due"
         dlink: "Assignments/VectorDB"
@@ -283,7 +289,8 @@ schedule:
   - week: "4"
     date: "1"
     title: "Data Modeling and Schemas"
-    link: "Activities/Modeling/Schemas"
+    link: "Activities/liascript-modelingschemas.md"
+    liapage: true
     deliverables:
       - dtitle: "Lab: Database Tables Lab Due"
         dlink: "Labs/DatabaseTables"
@@ -314,7 +321,8 @@ schedule:
   - week: "5"
     date: "1"
     title: "Relational Model and Programming"
-    link: "Activities/RelationalModel"
+    link: "Activities/liascript-relationalmodel.md"
+    liapage: true
     deliverables:
       - dtitle: "Lab: Schemas Due"
         dlink: "Labs/Schemas"
@@ -327,28 +335,24 @@ schedule:
     readings:
       - rtitle: "DD Ch. 6-7"
         rlink: false
-      - rtitle: "PyMySQL Python Library"
-        rlink: "https://pypi.org/project/PyMySQL/"
       - rtitle: "Sqlite3 Python Library"
         rlink: "https://docs.python.org/3/library/sqlite3.html"
-      - rtitle: "PostgreSQL Python Library"
-        rlink: "https://www.tutorialspoint.com/postgresql/postgresql_python.htm"
       - rtitle: "Databases and SQL"
         rlink: "https://github.com/comptoolsres/Jupyter_content/blob/main/py4e_ch15_databases.ipynb"
   - week: "6"
     date: "0"
     title: "Relational Model and Programming"
-    link: "Activities/SQLAlchemy"
+    link: "Activities/liascript-sqlalchemy.md"
+    liapage: true
     deliverables:
       - dtitle: "Exercise: SQL Aggregation"
         dlink: "Modules/SQL/Aggregation/Exercise"
         points: 3
         submission_types: "onpaper"    
     readings:
-      - rtitle: "SQL Injections from Computerphile"
-        rlink: "https://www.youtube.com/watch?v=_jKylhJtPmI"
-      - rtitle: "Avoiding SQL Injection Attacks by Learning to Execute One"
-        rlink: "https://www.youtube.com/watch?v=ciNHn38EyRc"
+      - rtitle: "Relational Data Model, part 2 (the second activity for this session)"
+        rlink: "Activities/liascript-relationalmodel2.md"
+        liapage: true
       - rtitle: "SQL Security Slides"
         rlink: "./files/cosc_304/topics/17_security/304_17_Security.pdf"
       - rtitle: "SQLAlchemy ORM Quick Start"
@@ -356,20 +360,20 @@ schedule:
   - week: "6"
     date: "1"
     title: "The Entity-Relational (ER) Model"
-    link: "Activities/ERModel"
+    link: "Activities/liascript-ermodel.md"
+    liapage: true
     readings:
       - rtitle: "DD Ch. 8"
         rlink: false
       - rtitle: "ER Design Slides"
         rlink: "./files/cosc_304/topics/9_er_design/304_9_ER.pdf"
-      - rtitle: "EER Design Slides"
-        rlink: "./files/cosc_304/topics/10_eer_design/304_10_EER.pdf"
       - rtitle: "ER to Relational Slides"
         rlink: "./files/cosc_304/topics/11_er_to_relational/304_11_ER_to_Relational.pdf"
   - week: "7"
     date: "1"
     title: "Data Integrity"
-    link: "Activities/DataIntegrity"
+    link: "Activities/liascript-dataintegrity.md"
+    liapage: true
     deliverables:
       - dtitle: "Programming Assignment: ER Modeling Due"
         dlink: "Assignments/ERModeling"
@@ -388,7 +392,8 @@ schedule:
   - week: "8"
     date: "0"
     title: "Integrity and the SQL Join"
-    link: "Activities/Modeling/Join"
+    link: "Activities/liascript-modelingjoin.md"
+    liapage: true
     deliverables:
       - dtitle: "Lab: Database Design Lab Due"
         dlink: "Labs/DatabaseDesign"
@@ -407,7 +412,8 @@ schedule:
   - week: "8"
     date: "1"
     title: "Facilitating Integrity with SQL Triggers"
-    link: "Activities/Triggers"
+    link: "Activities/liascript-sqltriggers.md"
+    liapage: true
     readings:
       - rtitle: "SQL Views Slides"
         rlink: "./files/cosc_304/topics/16_views/304_16_Views.pdf"
@@ -416,7 +422,8 @@ schedule:
   - week: "9"
     date: "0"
     title: "ER Modeling and Normalization"
-    link: "Activities/Modeling/Normalization"
+    link: "Activities/liascript-modelingnormalization.md"
+    liapage: true
     deliverables:
       - dtitle: "Exercise: SQL Joins"
         dlink: "Modules/SQL/Join/Exercise"
@@ -436,7 +443,8 @@ schedule:
   - week: "10"
     date: "0"
     title: "NoSQL Database Models"
-    link: "Activities/NoSQL"
+    link: "Activities/liascript-nosqlmongodb.md"
+    liapage: true
     deliverables:
       - dtitle: "Project: Final Project Handed Out"
         dlink: "Projects/Final"
@@ -463,7 +471,8 @@ schedule:
   - week: "10"
     date: "1"
     title: "CRUD with NoSQL"
-    link: "Activities/NoSQL/CRUD"
+    link: "Activities/liascript-nosqlcrud.md"
+    liapage: true
     readings:
       - rtitle: "M Ch. 5 (2)"
         rlink: false
@@ -472,12 +481,11 @@ schedule:
   - week: "11"
     date: "0"
     title: "RESTful Web Services with Databases"
-    link: "Activities/WebServices"
+    link: "Activities/liascript-webservices.md"
+    liapage: true
     readings:
       - rtitle: "Flask RESTful Web Services"
         rlink: "https://blog.miguelgrinberg.com/post/designing-a-restful-api-with-python-and-flask"
-      - rtitle: "Python Requests Library"
-        rlink: "https://realpython.com/python-requests/"
       - rtitle: "How to use curl"
         rlink: "https://flaviocopes.com/http-curl/"
       - rtitle: "Web DB Programming Slides"
@@ -503,7 +511,8 @@ schedule:
   - week: "12"
     date: "0"
     title: "NoSQL Data Processing and Aggregation"
-    link: "Activities/NoSQL/Aggregating"
+    link: "Activities/liascript-nosqlaggregating.md"
+    liapage: true
     readings:
       - rtitle: "M Ch. 6, 9 (3, 6)"
         rlink: false
@@ -512,7 +521,8 @@ schedule:
   - week: "13"
     date: "0"
     title: "NoSQL Data Models"
-    link: "Activities/NoSQL/DataModels"
+    link: "Activities/liascript-nosqldatamodels.md"
+    liapage: true
     deliverables:
       - dtitle: "Programming Assignment: SQL Joins Due"
         dlink: "Assignments/Join"
@@ -534,11 +544,13 @@ schedule:
       - rtitle: "Types of NoSQL Databases"
         rlink: "https://www.mongodb.com/scale/types-of-nosql-databases"
       - rtitle: "Redis Data Structures and Caching Activity"
-        rlink: "Activities/Redis"
+        rlink: "Activities/liascript-redis.md"
+        liapage: true
   - week: "13"
     date: "1"
     title: "Indexing a Denormalized NoSQL Datastore"
-    link: "Activities/NoSQL/Indexing"
+    link: "Activities/liascript-nosqlindexing.md"
+    liapage: true
     readings:
       - rtitle: "M Ch. 7 (4)"
         rlink: false

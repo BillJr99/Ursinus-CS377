@@ -151,27 +151,36 @@ tags:
   
 ---
 
-In this assignment, you will connect to a database engine and write a program to execute SQL commands on that engine.
+## What to Do
 
-### Connecting to the Database
+In this assignment, you will connect to a database engine and write a program that runs SQL commands on it.
 
-You can [install the MySQL database engine](https://dev.mysql.com/doc/mysql-installation-excerpt/5.7/en/) locally.  This will provide you with connection details for the database, including a username, password, hostname, port number, and possibly a connection string that includes all of this information in a single URI.  You may also use sqlite using the [`sqlite3` library](https://docs.python.org/3/library/sqlite3.html)
-
-**Do not hard-code these connection details in your source code.**  Store them in a `.env` file loaded with the [python-dotenv](https://pypi.org/project/python-dotenv/) library, and read them with `os.getenv` as shown in the [SQL activity's dotenv section](../Activities/SQL#keeping-credentials-out-of-your-code-with-dotenv).  Add `.env` to your project's `.gitignore` so credentials never enter version control, and include a `.env.example` file (with placeholder values) in your submission so the grader knows which keys to supply.  If you use sqlite, your `.env` may simply hold the database file path - the habit is what matters.
-
-Import the appropriate library for the database engine you are using (for example, PostgreSQL), and write a program that implements a database schema of your choosing.  You can be creative here!  Your schema should have at least three tables with relationships to other tables via foreign keys, and at least one of those relationships should be 1:many.  Draw you schema before implementing it.
-
-Your implementation should use a class structure to model each table, and that class should include a method that returns a string with SQL code including the field values you wish to insert into your database.  
-
-Execute each statement to create and insert records into your database.  I recommend reading the data to insert from a text file so that you can test repeatedly very quickly!
-
-Finally, include at least three aggregated queries (mathematical aggregations, joins, *etc*) across your tables.  Use a loop to iterate over the result set and print the results to the screen in a meaningful way.
+1. **Choose a database engine.** You can [install the MySQL database engine](https://dev.mysql.com/doc/mysql-installation-excerpt/5.7/en/) locally. It gives you the connection details: a username, password, hostname, port number, and possibly a connection string that holds all of them in one URI. You may also use sqlite with the [`sqlite3` library](https://docs.python.org/3/library/sqlite3.html).
+2. **Keep the connection details out of your code.** **Do not hard-code them in your source code.** Store them in a `.env` file loaded with the [python-dotenv](https://pypi.org/project/python-dotenv/) library, and read them with `os.getenv`, as in the [SQL activity's dotenv section](../Activities/SQL#keeping-credentials-out-of-your-code-with-dotenv). Add `.env` to your project's `.gitignore` so credentials never enter version control, and include a `.env.example` file with placeholder values so the grader knows which keys to supply. If you use sqlite, your `.env` may simply hold the database file path. The habit is what matters.
+3. **Design a schema and draw it before you write code.** Choose any domain you like, and be creative. Your schema needs at least three tables related through foreign keys, and at least one of those relationships must be 1:many.
+4. **Model each table as a class.** Import the library for your database engine (for example, PostgreSQL). Give each class a method that returns a string of SQL with the field values you want to insert.
+5. **Create the tables and insert the records.** Execute each statement. I recommend reading the data to insert from a text file, so that you can test again and again very quickly.
+6. **Write at least three aggregated queries** across your tables (mathematical aggregations, joins and so on). Loop over each result set and print the results to the screen in a meaningful way.
 
 ## What to Turn In
 
-When you're done, write a README for your project, and save all your files, before exporting your project to ZIP.  In your README, answer any bolded questions presented on this page.  
+Write a README, save all your files, and export your project to one ZIP file. In your README, answer any bolded questions on this page.
 
 1. Submit one ZIP file exported from your project, in a single Canvas submission.
-2. Name your ZIP and the files in it clearly, and use the same naming convention throughout; this page does not require specific names.
+2. Name your ZIP and the files in it clearly, and use the same naming convention throughout. This page does not require specific names.
 3. Include a README that answers every bolded question on this page, a `.env.example` file (never your real `.env`), your schema drawing, your source code, and the data text file.
 4. Leave out compiled files, virtual environments, IDE and operating system files, database files created by running your program, duplicate or old copies, and anything secret. If you keep the project in a repository, add a `.gitignore` for these.
+
+## How It Is Graded
+
+The rubric below lists every item I look for, with the four levels for each. The four levels are pre-emerging (below 50%), beginning (50%), progressing (85%) and proficient (100%).
+
+## Self-Check
+
+Before you submit, open your ZIP and check each of these:
+
+- The program connects using values from `.env`, and no password or hostname appears in the source.
+- The schema has at least three tables, with foreign keys and one 1:many relationship, and the drawing matches the code.
+- The program creates the tables and inserts the data from the text file without changes by hand.
+- At least three aggregated queries print readable results.
+- `.env` is not in the ZIP, and `.env.example` is.

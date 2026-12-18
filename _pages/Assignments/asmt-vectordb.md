@@ -148,13 +148,15 @@ tags:
   
 ---
 
-In this assignment, you will create and use a vector database for an application domain of your choosing, and use it to make recommendations by finding nearest neighbors to your query vector of features.
+## What to Do
 
-## Using a Flat File to Store Vector Data
+In this assignment, you will create and use a vector database for an application domain of your choosing. You will use it to make recommendations by finding the nearest neighbors of a query vector of features.
 
-You can use a database, grid, or other structure to store vector data; however, for simplicity, we will use a flat file using the `json` library in Python.  Flat files are not efficient for storage or retrieval, but will simplify our programming.  We will discuss methods to more efficiently store and search data during the course.
+### Start with a Flat File Store
 
-The following `Collection` class will simulate a database of vector data by creating an array of dictionary objects; each dictionary will contain the vector of features.  The dimension of the collection is equal to the length of the features vector (in other words, if each item in the collection has 7 features, then the dimension of the collection is 7).
+You could store vector data in a database, a grid or another structure. To keep the programming simple, we use a flat file and the `json` library in Python. Flat files are not efficient for storing or retrieving data, and we will discuss better methods during the course.
+
+The `Collection` class below simulates a database of vector data. It keeps an array of dictionaries, and each dictionary holds a vector of features. The dimension of the collection is the length of the features vector. If each item has 7 features, the dimension is 7.
 
 ```python
 import numpy as np
@@ -205,23 +207,31 @@ class Collection:
         return c
 ```
 
-You can instantiate one of these collections as follows, and then you can call `upsert` and `search` as you normally would.
+You can instantiate a collection like this, and then call `upsert` and `search` as you normally would:
 
 ```python
 restaurants = Collection(name="restaurants", dimension=7)
 ```
 
-## Part 1: Porting the Restaurants Tutorial
-Using the tutorial example from class, set up the restaurants example using a flat file store above, and verify that you are able to query for a given feature vector.
+### Part 1: Port the Restaurants Tutorial
 
-## Part 2: Implementing Your Own Vector Database and Making Recommendations with User Input
-Be creative here!  Modify your program to use feature vectors of your choice.  You could search for videos, houses, books, or anything else that you can describe semantically using feature vectors.  Create an initial vector database of sample data by reading vector features from a CSV file with well-described headers (so that another person could create sample data for your program!).  Then, prompt the user within your program to enter their preferences, and search and return the top `k` nearest matches.
+Set up the restaurants example from class using the flat file store above, and check that you can query for a given feature vector.
 
-## Part 3: Improving Search Performance Using Approximate Nearest Neighbors (ANN)
-Modify the `Collection` class to support ANN for increased search efficiency over using the cosine similarity metric.  Use the example from our class notes to get started with sample code demonstrating the usage of ANN via the `annoy` library in Python.
+### Part 2: Build Your Own Vector Database and Recommend from User Input
 
-### Modifying the Flat File
-To save and load this into your flat file, you can modify the `save` and `load` functions of the `Collection` class as follows:
+Be creative here. Modify your program to use feature vectors of your choice. You could search for videos, houses, books, or anything else you can describe with feature vectors.
+
+1. Read the vector features from a CSV file with well-described headers, so that another person could create sample data for your program. This is your initial vector database.
+2. Prompt the user in your program to enter their preferences.
+3. Search, and return the top `k` nearest matches.
+
+### Part 3: Speed Up the Search with Approximate Nearest Neighbors (ANN)
+
+Modify the `Collection` class to use ANN, so that search is more efficient than the cosine similarity metric. Use the example from our class notes to get started. It shows how to use ANN through the `annoy` library in Python. These three changes help.
+
+#### Save and Load the Index
+
+To save and load the index with your flat file, change the `save` and `load` functions of the `Collection` class like this:
 
 ```python
     def save(self, filename):
@@ -239,15 +249,30 @@ To save and load this into your flat file, you can modify the `save` and `load` 
         return c
 ```
 
-### Passing the Right Input to `get_nns_by_vector`
-When you call `annoy_index.get_nns_by_vector`, the `annoy` library assumes that you are passing a single vector of size `dimension`.  The `cosine_similarity` function takes a 2-dimensional array in which the first item is an array of size `dimension`.  You can simply pass `query_vectors[0]` to `annoy_index.get_nns_by_vector` instead of `query_vectors` to remedy this.
+#### Pass the Right Input to `get_nns_by_vector`
 
-### Calculating a Score for each Nearest Neighbor
-`get_nns_by_vector` does not return the scores, but you can obtain distances which you can insert into your result object for each score by calling `annoy_index.get_distance(i, j)` to get the distance between each item (`i`) in the return set of `get_nns_by_vector` and the `query_vectors[0]` input (`j`).  Since the score is inversely proportional to the distance (that is, higher distances imply a lower score), you can set the score to `1/distance` for each distance.
+When you call `annoy_index.get_nns_by_vector`, the `annoy` library expects a single vector of size `dimension`. The `cosine_similarity` function takes a 2-dimensional array whose first item is an array of size `dimension`. Pass `query_vectors[0]` to `annoy_index.get_nns_by_vector` instead of `query_vectors`.
+
+#### Calculate a Score for Each Nearest Neighbor
+
+`get_nns_by_vector` does not return scores, but you can get distances to use as scores. Call `annoy_index.get_distance(i, j)` to get the distance between each item `i` in the returned set and the input `j`, which is `query_vectors[0]`. A higher distance means a lower score, so set the score to `1/distance` and put it in your result object.
 
 ## What to Turn In
 
 1. Submit one ZIP file exported from your project, in a single Canvas submission.
-2. Name your ZIP and the files in it clearly, and use the same naming convention throughout; this page does not require specific names.
+2. Name your ZIP and the files in it clearly, and use the same naming convention throughout. This page does not require specific names.
 3. Include a README that answers every bolded question on this page, your source code, the CSV of sample data (describe its headers in the README), and the saved `.json` and `.ann` files if you saved them.
 4. Leave out compiled files, virtual environments, IDE and operating system files, database files created by running your program, duplicate or old copies, and anything secret. If you keep the project in a repository, add a `.gitignore` for these.
+
+## How It Is Graded
+
+The rubric below lists every item I look for, with the four levels for each. The four levels are pre-emerging (below 50%), beginning (50%), progressing (85%) and proficient (100%).
+
+## Self-Check
+
+Before you submit, check each of these:
+
+- The restaurants example runs on the flat file store and returns the nearest matches for a feature vector.
+- Your CSV has well-described headers, and your program searches it from the user's preferences.
+- The ANN search returns the top `k` matches with a score for each.
+- Your README describes the CSV headers.

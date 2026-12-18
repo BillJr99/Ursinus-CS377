@@ -138,21 +138,36 @@ tags:
   
 ---
 
-In this assignment, you will write a program to implement the insurance database we considered in class (shown below).  Specifically, you may have noticed that it was difficult to create a dependent insurance entry into the `DEPENDENTCOVERAGE` table for every dependent of a given employee.  
+## What to Do
 
-## Implementing a SQL-based Database Program
+In this assignment, you will write a program to implement the insurance database we considered in class. You may have noticed that it was hard to add a `DEPENDENTCOVERAGE` entry for every dependent of an employee. This time, a function will do it for you. The reference schema is at the bottom of this page.
 
-Using the [sqlite3](https://docs.python.org/3/library/sqlite3.html) Python library, write a program to create the insurance coverage database schema, and insert records into that schema.  This time, write a function to add an employee's dependents into the database.  Look up the employee's dependents, and in a loop, add a row for each of them into the `DEPENDENTCOVERAGE` table.
+1. Using the [sqlite3](https://docs.python.org/3/library/sqlite3.html) Python library, write a program that creates the insurance coverage schema. Match the table and column names in the reference schema.
+2. Insert records into the tables.
+3. Write a function that adds an employee's dependents to the database. Look up the employee's dependents, and in a loop, add a row for each one into the `DEPENDENTCOVERAGE` table.
+4. Call your function for at least one employee who has more than one dependent, and print the `DEPENDENTCOVERAGE` rows to check them.
 
 ## What to Turn In
 
-When you're done, write a README for your project, and save all your files, before exporting your project to ZIP.  In your README, answer any bolded questions presented on this page.  
+Write a README, save all your files, and export your project to one ZIP file. In your README, answer any bolded questions on this page.
 
 1. Submit one ZIP file exported from your project, in a single Canvas submission.
-2. Name your ZIP and the files in it clearly, and use the same naming convention throughout; this page does not require specific names.
+2. Name your ZIP and the files in it clearly, and use the same naming convention throughout. This page does not require specific names.
 3. Include a README that answers every bolded question on this page, and your Python program. Match the table and column names in the reference schema below.
 4. Leave out any database file your program creates when it runs.
 5. Leave out compiled files, virtual environments, IDE and operating system files, database files created by running your program, duplicate or old copies, and anything secret. If you keep the project in a repository, add a `.gitignore` for these.
+
+## How It Is Graded
+
+The rubric below lists every item I look for, with the four levels for each. The four levels are pre-emerging (below 50%), beginning (50%), progressing (85%) and proficient (100%).
+
+## Self-Check
+
+Before you submit, check each of these:
+
+- Your program creates the tables and columns named in the reference schema.
+- Your function adds one `DEPENDENTCOVERAGE` row for every dependent of the employee.
+- The program runs from a fresh start, and the database file it creates is not in the ZIP.
 
 ## Reference Schema
 

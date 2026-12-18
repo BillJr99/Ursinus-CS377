@@ -113,17 +113,36 @@ tags:
   
 ---
 
-In this assignment, you will create a database design in a relational model, and in a NoSQL model (they can be the same design, implemented in both models, or two different designs as appropriate to each model).  Implement a RESTful web service interface, tested with curl or a client program, that implements the database and creates, reads, updates, and deletes data within each database.
+## What to Do
 
-Your web service is the top layer of the database interface stack described in the [Web Services activity](../Activities/WebServices#layers-of-database-interfaces): clients speak HTTP to your Flask service, and your service speaks to the databases through their Python interfaces.  Map each CRUD operation to an HTTP method and route (`POST` to create, `GET` to read, `PUT` to update, `DELETE` to delete), and return appropriate HTTP status codes (for example, `404` for a missing record, `400` for invalid input).
+In this assignment, you will design a database in a relational model and in a NoSQL model, and put a RESTful web service in front of them. The two designs can be the same design implemented in both models, or two different designs that suit each model. Your service creates, reads, updates and deletes data in each database, and you test it with curl or a client program.
 
-Your service holds credentials for *two* databases, so configuration management matters here: keep connection details (hostnames, usernames, passwords, connection URIs) in a `.env` file loaded with [python-dotenv](https://pypi.org/project/python-dotenv/) rather than in your source code, add `.env` to your `.gitignore`, and submit a `.env.example` with placeholder values instead.  See the [SQL activity's dotenv section](../Activities/SQL#keeping-credentials-out-of-your-code-with-dotenv) for the pattern.
+Your web service is the top layer of the database interface stack in the [Web Services activity](../Activities/WebServices#layers-of-database-interfaces). Clients speak HTTP to your Flask service, and your service speaks to the databases through their Python interfaces.
+
+1. Design both databases and set them up.
+2. Write the Flask service. Map each CRUD operation to an HTTP method and route: `POST` to create, `GET` to read, `PUT` to update and `DELETE` to delete.
+3. Return appropriate HTTP status codes, for example `404` for a missing record and `400` for invalid input.
+4. Keep your connection details out of your code. Your service holds credentials for *two* databases, so configuration matters here. Put hostnames, usernames, passwords and connection URIs in a `.env` file loaded with [python-dotenv](https://pypi.org/project/python-dotenv/), add `.env` to your `.gitignore`, and submit a `.env.example` with placeholder values. The [SQL activity's dotenv section](../Activities/SQL#keeping-credentials-out-of-your-code-with-dotenv) shows the pattern.
+5. Test every operation against both databases with curl commands or a client program, and keep the commands.
 
 ## What to Turn In
 
-When you're done, write a README for your project, and save all your files, before exporting your project to ZIP.  In your README, answer any bolded questions presented on this page.  
+Write a README, save all your files, and export your project to one ZIP file. In your README, answer any bolded questions on this page.
 
 1. Submit one ZIP file exported from your project, in a single Canvas submission.
-2. Name your ZIP and the files in it clearly, and use the same naming convention throughout; this page does not require specific names.
+2. Name your ZIP and the files in it clearly, and use the same naming convention throughout. This page does not require specific names.
 3. Include a README that answers every bolded question on this page, a `.env.example` file (never your real `.env`), your Flask service code, your database setup code, and the `curl` commands or client program you used to test the service.
 4. Leave out compiled files, virtual environments, IDE and operating system files, database files created by running your program, duplicate or old copies, and anything secret. If you keep the project in a repository, add a `.gitignore` for these.
+
+## How It Is Graded
+
+The rubric below lists every item I look for, with the four levels for each. The four levels are pre-emerging (below 50%), beginning (50%), progressing (85%) and proficient (100%).
+
+## Self-Check
+
+Before you submit, open your ZIP and check each of these:
+
+- Create, read, update and delete each work against both the relational and the NoSQL database.
+- A missing record returns `404` and invalid input returns `400`.
+- No credential appears in the source, and `.env` is not in the ZIP.
+- Your test commands run against the service as submitted.
