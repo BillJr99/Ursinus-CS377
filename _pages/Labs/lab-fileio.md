@@ -124,27 +124,35 @@ tags:
 
 In this lab, you will create and document your own file format for a family tree. You will also write a program to input information and output a family tree file in your format. You will then exchange file formats with a partner, who will write a program to read a file in your format and print the family tree to the screen and generate a dotty graph of the family tree.
 
-## File Format Creation
+## What to Do
 
-Invent your own file format for a family tree. Be careful to avoid duplicating data within the file. Each person should have a unique identification record number that is referred to elsewhere in the file. The family tree file should include people (with their name, date of birth, and any other information you'd like to include), as well as relationships between family members (parent, child, sibling, *etc.*).
+### 1. Design the format
 
-## File Format Documentation
+Invent your own file format for a family tree. Each person gets a unique identification number, and
+everywhere else the file refers to that number. Do not duplicate data: write a person's name and dates
+once, and refer to them.
 
-Document your file format thoroughly. This should include a detailed explanation of how the file format works, what each part of the file represents, and how to read and write to the file.
+The file holds people (name, date of birth, and anything else you want) and relationships between them
+(parent, child, sibling and so on).
 
-## File Writer
+### 2. Document the format
 
-Write a program that allows the user to enter information at the console and output a family tree file in your format. The program should be able to take input from the user and create a file in your format that represents a family tree.
+Write down how the format works: what each part of a line means, and how to read and write the file.
+Your partner will build their reader from this document alone, so it has to stand by itself.
 
-## Exchanging File Formats and Creating a File Reader
+### 3. Write the file writer
 
-Exchange your file format documentation (but not your code) with a partner. Your partner will write a program to read a file in your format.
+Write a program that asks for information at the console and writes a family tree file in your format.
 
-Each partner will write a program that can read a file in the other partner's format, print the family tree to the screen, and generate a [dotty graph](https://graphviz.org/doc/info/lang.html) of the family tree.
+### 4. Exchange and write the reader
 
-### Dotty Graph Example
+Swap your documentation with a partner. Do not swap code.
 
-Here is an example of a directed graph in the DOT language.  The node names are given in quotes, with their label inside the properties brackets.  Then, the edges are defined by specifying two node names with a textual arrow `->` between them.  Edges can be labeled as well (for example, with the type of relationship between the two people).
+Then write a program that reads a file in **your partner's** format, prints the family tree to the
+screen, and makes a [dotty graph](https://graphviz.org/doc/info/lang.html) of it.
+
+Here is a directed graph in the DOT language. Node names are quoted, with the label in the properties
+brackets. Edges join two node names with `->` and can carry a label, such as the relationship.
 
 ```
 digraph family_tree {
@@ -162,22 +170,45 @@ digraph family_tree {
 }
 ```
 
-This graph can be converted to an image using the following command, assuming you have dotty/graphviz installed: `dot -Tpng filename.dot -o outfile.png`
+Convert it to an image with `dot -Tpng filename.dot -o outfile.png` once graphviz is installed.
 
-## Reflection
+### 5. Reflect
 
-Reflect in your README about how easy or difficult it was to follow the file format documentation, and why. Consider what made the documentation easy or difficult to understand, and how the documentation could be improved.  Specifically, answer the following questions:
+In your README, write about how easy or difficult it was to follow your partner's documentation, and
+why. Then answer these three questions.
 
-1. Discuss with your partner ways that you could improve your own file format.  Document those suggestions here.
-2. Why might it be difficult to encode relationships using a text-based format like CSV or json?  It's not impossible - you can do it, but what makes it difficult for you to do?
-3. What are some ways you might use data structures to improve your program's performance to search and find relationships within your file format?  You don't have to make these changes, just discuss how you might use them, and how you might encode them into your file.
+1. Talk with your partner about ways to improve your own format, and write down what you decided.
+2. Why is it hard to encode relationships in a text format such as CSV or json? You can do it. What
+   makes it hard?
+3. How could a data structure speed up searching for relationships in your format? You do not have to
+   build it. Describe how you would use one and how you would store it in the file.
 
 ## What to Turn In
 
-When you're done, write a README for your project, and save all your files, before exporting your project to ZIP.  In your README, answer any bolded questions presented on this page.  
+Save everything, then export your project to one ZIP file and submit it once in Canvas.
 
-1. Submit one ZIP file exported from your project, in a single Canvas submission.
-2. Name your ZIP and the files in it clearly, and use the same naming convention throughout; this page does not require specific names.
-3. Include a README that answers every bolded question on this page, your file format documentation, your reflection on how easy or difficult it was to follow your partner's documentation, your writer program, your reader program, a sample file in your format, and the dotty file you generated.
+1. One ZIP file, exported from your project, in one Canvas submission.
+2. Name the ZIP and the files inside it clearly, and use the same naming convention throughout. This
+   page does not require specific names.
+3. Include your README (with the format documentation, your reflection on your partner's documentation,
+   and the three answers), your writer program, your reader program, a sample file in your format, and
+   the dotty file with its image.
 4. Leave out your partner's code.
-5. Leave out compiled files, virtual environments, IDE and operating system files, database files created by running your program, duplicate or old copies, and anything secret. If you keep the project in a repository, add a `.gitignore` for these.
+5. Leave out compiled files, virtual environments, IDE and operating system files, database files your
+   program created, duplicate or old copies, and anything secret. If you keep the project in a
+   repository, add a `.gitignore` for these.
+
+## How It Is Graded
+
+The rubric below lists every item I look for, with the four levels for each. The four levels are
+pre-emerging (below 50%), beginning (50%), progressing (85%) and proficient (100%).
+
+## Self-Check
+
+Before you submit, open your ZIP and check each of these:
+
+- The format documentation is there, and a reader who has not seen your code could follow it.
+- The writer runs and produces a file in your format; the reader runs on your partner's sample file.
+- The screen shows the whole family tree and the dotty image opens.
+- The README answers all three reflection questions.
+- Your partner's code is not in the ZIP.
