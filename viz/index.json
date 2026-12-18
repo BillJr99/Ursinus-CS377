@@ -1,15 +1,15 @@
 {
  "course": "cs377",
  "site": "https://billjr99.github.io/Ursinus-CS377",
- "built": "2026-11-15 00:53",
+ "built": "2026-12-18 01:16",
  "examples": [
   {
    "id": "cs377-activity-dataintegrity-2",
    "viz": "env",
    "lang": "python",
-   "page": "_pages/Activities/activity-dataintegrity.md",
-   "line": 143,
-   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/activity-dataintegrity",
+   "page": "_pages/Activities/liascript-dataintegrity.md",
+   "line": 210,
+   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/liascript-dataintegrity",
    "error": null,
    "steps": 18,
    "modes": [
@@ -21,9 +21,9 @@
    "id": "cs377-activity-nosqlaggregating-1",
    "viz": "env",
    "lang": "python",
-   "page": "_pages/Activities/activity-nosqlaggregating.md",
-   "line": 56,
-   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/activity-nosqlaggregating",
+   "page": "_pages/Activities/liascript-nosqlaggregating.md",
+   "line": 68,
+   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/liascript-nosqlaggregating",
    "error": null,
    "steps": 24,
    "modes": [
@@ -35,9 +35,9 @@
    "id": "cs377-activity-organizingdata-1",
    "viz": "env",
    "lang": "python",
-   "page": "_pages/Activities/activity-organizingdata.md",
-   "line": 198,
-   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/activity-organizingdata",
+   "page": "_pages/Activities/liascript-organizingdata.md",
+   "line": 292,
+   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/liascript-organizingdata",
    "error": null,
    "steps": 10,
    "modes": [
@@ -49,9 +49,9 @@
    "id": "cs377-activity-rds-2",
    "viz": "env",
    "lang": "python",
-   "page": "_pages/Activities/activity-rds.md",
-   "line": 185,
-   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/activity-rds",
+   "page": "_pages/Activities/liascript-rds.md",
+   "line": 105,
+   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/liascript-rds",
    "error": null,
    "steps": 35,
    "modes": [
@@ -63,9 +63,9 @@
    "id": "cs377-activity-rdsaggregating2-1",
    "viz": "sql",
    "lang": "sql",
-   "page": "_pages/Activities/activity-rdsaggregating2.md",
-   "line": 22,
-   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/activity-rdsaggregating2",
+   "page": "_pages/Activities/liascript-rdsaggregating2.md",
+   "line": 31,
+   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/liascript-rdsaggregating2",
    "error": null,
    "steps": 19,
    "modes": [
@@ -77,9 +77,9 @@
    "id": "cs377-activity-rdsaggregating2-2",
    "viz": "sql",
    "lang": "sql",
-   "page": "_pages/Activities/activity-rdsaggregating2.md",
-   "line": 78,
-   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/activity-rdsaggregating2",
+   "page": "_pages/Activities/liascript-rdsaggregating2.md",
+   "line": 108,
+   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/liascript-rdsaggregating2",
    "error": null,
    "steps": 3,
    "modes": [
@@ -91,9 +91,9 @@
    "id": "cs377-activity-rdsaggregating2-3",
    "viz": "sql",
    "lang": "sql",
-   "page": "_pages/Activities/activity-rdsaggregating2.md",
-   "line": 135,
-   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/activity-rdsaggregating2",
+   "page": "_pages/Activities/liascript-rdsaggregating2.md",
+   "line": 189,
+   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/liascript-rdsaggregating2",
    "error": null,
    "steps": 3,
    "modes": [
@@ -105,9 +105,9 @@
    "id": "cs377-activity-relationalmodel2-1",
    "viz": "sql",
    "lang": "sql",
-   "page": "_pages/Activities/activity-relationalmodel2.md",
-   "line": 137,
-   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/activity-relationalmodel2",
+   "page": "_pages/Activities/liascript-relationalmodel2.md",
+   "line": 149,
+   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/liascript-relationalmodel2",
    "error": null,
    "steps": 2,
    "modes": [
@@ -119,9 +119,9 @@
    "id": "cs377-activity-relationalmodel2-2",
    "viz": "sql",
    "lang": "sql",
-   "page": "_pages/Activities/activity-relationalmodel2.md",
-   "line": 160,
-   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/activity-relationalmodel2",
+   "page": "_pages/Activities/liascript-relationalmodel2.md",
+   "line": 182,
+   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/liascript-relationalmodel2",
    "error": null,
    "steps": 2,
    "modes": [
@@ -133,9 +133,9 @@
    "id": "cs377-activity-relationalmodel2-3",
    "viz": "sql",
    "lang": "sql",
-   "page": "_pages/Activities/activity-relationalmodel2.md",
-   "line": 172,
-   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/activity-relationalmodel2",
+   "page": "_pages/Activities/liascript-relationalmodel2.md",
+   "line": 194,
+   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/liascript-relationalmodel2",
    "error": null,
    "steps": 1,
    "modes": [
@@ -147,9 +147,9 @@
    "id": "cs377-activity-sql-1",
    "viz": "java",
    "lang": "java",
-   "page": "_pages/Activities/activity-sql.md",
-   "line": 404,
-   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/activity-sql",
+   "page": "_pages/Activities/liascript-sql.md",
+   "line": 467,
+   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/liascript-sql",
    "error": null,
    "steps": 6,
    "modes": [
@@ -161,9 +161,9 @@
    "id": "cs377-activity-sql2-1",
    "viz": "sql",
    "lang": "sql",
-   "page": "_pages/Activities/activity-sql2.md",
-   "line": 98,
-   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/activity-sql2",
+   "page": "_pages/Activities/liascript-sql2.md",
+   "line": 129,
+   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/liascript-sql2",
    "error": null,
    "steps": 3,
    "modes": [
@@ -175,39 +175,11 @@
    "id": "cs377-activity-sqltriggers-2",
    "viz": "sql",
    "lang": "sql",
-   "page": "_pages/Activities/activity-sqltriggers.md",
-   "line": 167,
-   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/activity-sqltriggers",
+   "page": "_pages/Activities/liascript-sqltriggers.md",
+   "line": 241,
+   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/liascript-sqltriggers",
    "error": null,
    "steps": 1,
-   "modes": [
-    "run",
-    "explain"
-   ]
-  },
-  {
-   "id": "cs377-activity-textandfile-1",
-   "viz": "env",
-   "lang": "python",
-   "page": "_pages/Activities/activity-textandfile.md",
-   "line": 128,
-   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/activity-textandfile",
-   "error": null,
-   "steps": 5,
-   "modes": [
-    "run",
-    "explain"
-   ]
-  },
-  {
-   "id": "cs377-activity-textandfile-2",
-   "viz": "env",
-   "lang": "python",
-   "page": "_pages/Activities/activity-textandfile.md",
-   "line": 152,
-   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/activity-textandfile",
-   "error": null,
-   "steps": 6,
    "modes": [
     "run",
     "explain"
@@ -217,51 +189,9 @@
    "id": "cs377-activity-textandfile-8",
    "viz": "env",
    "lang": "python",
-   "page": "_pages/Activities/activity-textandfile.md",
-   "line": 353,
-   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/activity-textandfile",
-   "error": null,
-   "steps": 6,
-   "modes": [
-    "run",
-    "explain"
-   ]
-  },
-  {
-   "id": "cs377-activity-textandfile-12",
-   "viz": "env",
-   "lang": "python",
-   "page": "_pages/Activities/activity-textandfile.md",
-   "line": 427,
-   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/activity-textandfile",
-   "error": null,
-   "steps": 5,
-   "modes": [
-    "run",
-    "explain"
-   ]
-  },
-  {
-   "id": "cs377-activity-textandfile-13",
-   "viz": "env",
-   "lang": "python",
-   "page": "_pages/Activities/activity-textandfile.md",
-   "line": 460,
-   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/activity-textandfile",
-   "error": null,
-   "steps": 8,
-   "modes": [
-    "run",
-    "explain"
-   ]
-  },
-  {
-   "id": "cs377-activity-textandfile-14",
-   "viz": "env",
-   "lang": "python",
-   "page": "_pages/Activities/activity-textandfile.md",
-   "line": 481,
-   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/activity-textandfile",
+   "page": "_pages/Activities/liascript-textandfile-practice.md",
+   "line": 151,
+   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/liascript-textandfile-practice",
    "error": null,
    "steps": 6,
    "modes": [
@@ -273,11 +203,81 @@
    "id": "cs377-activity-textandfile-21",
    "viz": "env",
    "lang": "python",
-   "page": "_pages/Activities/activity-textandfile.md",
-   "line": 698,
-   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/activity-textandfile",
+   "page": "_pages/Activities/liascript-textandfile-practice.md",
+   "line": 302,
+   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/liascript-textandfile-practice",
    "error": null,
    "steps": 8,
+   "modes": [
+    "run",
+    "explain"
+   ]
+  },
+  {
+   "id": "cs377-activity-textandfile-1",
+   "viz": "env",
+   "lang": "python",
+   "page": "_pages/Activities/liascript-textandfile.md",
+   "line": 134,
+   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/liascript-textandfile",
+   "error": null,
+   "steps": 5,
+   "modes": [
+    "run",
+    "explain"
+   ]
+  },
+  {
+   "id": "cs377-activity-textandfile-2",
+   "viz": "env",
+   "lang": "python",
+   "page": "_pages/Activities/liascript-textandfile.md",
+   "line": 163,
+   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/liascript-textandfile",
+   "error": null,
+   "steps": 6,
+   "modes": [
+    "run",
+    "explain"
+   ]
+  },
+  {
+   "id": "cs377-activity-textandfile-12",
+   "viz": "env",
+   "lang": "python",
+   "page": "_pages/Activities/liascript-textandfile.md",
+   "line": 320,
+   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/liascript-textandfile",
+   "error": null,
+   "steps": 5,
+   "modes": [
+    "run",
+    "explain"
+   ]
+  },
+  {
+   "id": "cs377-activity-textandfile-13",
+   "viz": "env",
+   "lang": "python",
+   "page": "_pages/Activities/liascript-textandfile.md",
+   "line": 346,
+   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/liascript-textandfile",
+   "error": null,
+   "steps": 8,
+   "modes": [
+    "run",
+    "explain"
+   ]
+  },
+  {
+   "id": "cs377-activity-textandfile-14",
+   "viz": "env",
+   "lang": "python",
+   "page": "_pages/Activities/liascript-textandfile.md",
+   "line": 374,
+   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/liascript-textandfile",
+   "error": null,
+   "steps": 6,
    "modes": [
     "run",
     "explain"
@@ -287,9 +287,9 @@
    "id": "cs377-activity-vectordb-1",
    "viz": "env",
    "lang": "python",
-   "page": "_pages/Activities/activity-vectordb.md",
-   "line": 125,
-   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/activity-vectordb",
+   "page": "_pages/Activities/liascript-vectordb.md",
+   "line": 119,
+   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/liascript-vectordb",
    "error": null,
    "steps": 13,
    "modes": [
@@ -301,9 +301,9 @@
    "id": "cs377-activity-vectordb-2",
    "viz": "env",
    "lang": "python",
-   "page": "_pages/Activities/activity-vectordb.md",
+   "page": "_pages/Activities/liascript-vectordb.md",
    "line": 210,
-   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/activity-vectordb",
+   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/liascript-vectordb",
    "error": null,
    "steps": 10,
    "modes": [
