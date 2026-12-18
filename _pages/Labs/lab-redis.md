@@ -108,19 +108,19 @@ tags:
   
 ---
 
-In this lab, you will create a graph database schema design including graph-based relationships.  
+## What to Do
 
-Using [Redis](https://redis.com/), create a graph database and connect to it from a Python program using the [redis-py](https://redis-py.readthedocs.io/en/stable/) library.  When you create your database, enable the RedisGraph module!
+In this lab, you will create a graph database schema design with graph-based relationships.
 
-Read a GEDCOM file, and create a node for each person that you identify.  For each relationship, create an edge.  Write a query to output a particular set of relationships.  You can choose the relationship, but it should include at least two links.  For example, aunts and uncles, grandparents, or cousins, as opposed to parents or siblings.
+1. Using [Redis](https://redis.com/), create a graph database, and connect to it from a Python program with the [redis-py](https://redis-py.readthedocs.io/en/stable/) library. When you create your database, enable the RedisGraph module.
+2. Read a GEDCOM file (described below). Create a node for each person you identify, and an edge for each relationship.
+3. Write a query that outputs a set of relationships you choose. The query must follow at least two links. For example, ask for aunts and uncles, grandparents or cousins, rather than parents or siblings.
 
-### The GEDCOM File Format and Specification
+### The GEDCOM File Format
 
 The [FamilySearch GEDCOM Specification](https://gedcom.io/specifications/FamilySearchGEDCOMv7.html) was developed by the Family History Department of The Church of Jesus Christ of Latter-day Saints, and released under the [Apache 2.0](http://www.apache.org/licenses/LICENSE-2.0) license.
 
-#### Reading the Records File
-
-The GEDCOM file format uses a line-based hierarchical structure to represent individuals and relationships.  Each line has roughly the same format, with each field separated by spaces:
+A GEDCOM file is line-based and hierarchical. Each line has roughly the same format, with the fields separated by spaces:
 
 ```
 NUM TYPE DATA
@@ -149,7 +149,7 @@ For example:
 1 CHIL @I2@
 ```
 
-In this example, Kelly Lee has one child named Chris.  On each line, the number represents the level in the hierarchy; higher numbers represent data within the umbrella of the higher number that came above.  You might think of this example according to that hierarchy:
+In this example, Kelly Lee has one child named Chris. On each line, the number is the level in the hierarchy. A higher number is data that belongs to the nearest lower-numbered line above it. Here is the same file as an outline:
 
 - 0 @I1@ INDI
   - 1 NAME Kelly /Lee/
@@ -170,16 +170,35 @@ In this example, Kelly Lee has one child named Chris.  On each line, the number 
   - 1 WIFE @I1@
   - 1 CHIL @I2@
   
-The first line (`0 @I1@ INDI`) specifies that an individual is being defined.  The `1 NAME Kelly /Lee/` line indicates that the person's name is Kelly Lee (the slashes indicate the person's surname, as opposed to their given name; keep in mind that this is not always the person's "last name").  Specifically, Kelly Lee is the name of the person referred to by `@I1@`, because it appears below that line in the hierarchy.  In general, if you read the file one-line-at-a-time, each time you encounter a `0` line, you're defining a new person or family structure.  You can read the first two tokens of each line, after tokenizing by space, to determine the hierarchy number and record type/identifier.  The rest of the line is the data associated with the record, which you can de-tokenize (or append, or extract from the text of the line) and store in a variable.
+The first line (`0 @I1@ INDI`) says that an individual is being defined. The `1 NAME Kelly /Lee/` line says that the person's name is Kelly Lee. The slashes mark the surname, as opposed to the given name; keep in mind that this is not always the person's "last name." Kelly Lee is the person referred to by `@I1@`, because that line sits below `@I1@` in the hierarchy.
 
-Example files can be found on the [GEDCOM website](https://www.gedcom.org/samples.html).  The GEDCOM file format specification is large and detailed; it is not necessary to process every type of relationship.  At a minimum, you should extract the names of individuals and their familial relationships (*i.e.*, spouse, children, *etc*).  You are welcome, and encouraged, to extract additional information as your creativity allows!
+To read the file:
+
+1. Read one line at a time. Each time you meet a `0` line, you are defining a new person or family structure.
+2. Split each line on spaces. The first two tokens give the hierarchy number and the record type or identifier.
+3. The rest of the line is the data for the record. Join it back together (or extract it from the text of the line) and store it in a variable.
+
+Example files are on the [GEDCOM website](https://www.gedcom.org/samples.html). The specification is large, and you do not have to process every type of relationship. At a minimum, extract the names of individuals and their familial relationships (*i.e.*, spouse, children, *etc*). You are welcome, and encouraged, to extract more as your creativity allows.
 
 ## What to Turn In
 
-When you're done, write a README for your project, and save all your files, before exporting your project to ZIP.  In your README, answer any bolded questions presented on this page.  
+Write a README, save all your files, and export your project to one ZIP file. In your README, answer any bolded questions on this page.
 
 1. Submit one ZIP file exported from your project, in a single Canvas submission.
-2. Name your ZIP and the files in it clearly, and use the same naming convention throughout; this page does not require specific names.
+2. Name your ZIP and the files in it clearly, and use the same naming convention throughout. This page does not require specific names.
 3. Include a README that answers every bolded question on this page, your source code, the GEDCOM file you used, and your database setup notes.
 4. Leave out Redis data and dump files.
 5. Leave out compiled files, virtual environments, IDE and operating system files, database files created by running your program, duplicate or old copies, and anything secret. If you keep the project in a repository, add a `.gitignore` for these.
+
+## How It Is Graded
+
+The rubric below lists every item I look for, with the four levels for each. The four levels are pre-emerging (below 50%), beginning (50%), progressing (85%) and proficient (100%).
+
+## Self-Check
+
+Before you submit, open your ZIP and check each of these:
+
+- The program connects to Redis with RedisGraph enabled and creates a node for each person and an edge for each relationship.
+- Your query follows at least two links, and its output shows the relationships you chose.
+- Your database setup notes say how to start Redis and enable RedisGraph.
+- The Redis data and dump files are not in the ZIP.
