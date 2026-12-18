@@ -180,7 +180,7 @@ schedule:
       - rtitle: "DD Ch. 1"
         rlink: false
       - rtitle: "Introduction to Databases Slides"
-        rlink: "./files/cosc_304/topics/2_database_introduction/304_2_DBIntro.pdf"
+        rlink: "./files/cosc_304/topics/02_database_introduction/304_2_DBIntro.pdf"
   - week: "1"
     date: "0"
     title: "Organizing Data: Fields, Records, and Keys"
@@ -224,7 +224,7 @@ schedule:
     liapage: true
     readings:
       - rtitle: "Relational Model Slides"
-        rlink: "./files/cosc_304/topics/3_relational_model/304_3_Relational_Model.pdf"
+        rlink: "./files/cosc_304/topics/03_relational_model/304_3_Relational_Model.pdf"
   - week: "2"
     date: "1"
     title: "Processing and Aggregating Data Records"
@@ -246,7 +246,7 @@ schedule:
       - rtitle: "Sqlite Aggregating Functions"
         rlink: "https://www.sqlite.org/lang_aggfunc.html"
       - rtitle: "Relational Algebra Slides"
-        rlink: "./files/cosc_304/topics/4_relational_algebra/304_4_Relational_Algebra.pdf"
+        rlink: "./files/cosc_304/topics/04_relational_algebra/304_4_Relational_Algebra.pdf"
   - week: "3"
     date: "0"
     title: "Processing and Aggregating Data Records"
@@ -268,7 +268,7 @@ schedule:
       - rtitle: "A Gentle Introduction to SQL"
         rlink: "https://a-gentle-introduction-to-sql.readthedocs.io/en/latest/"
       - rtitle: "SQL Slides"
-        rlink: "./files/cosc_304/topics/6_sql/304_6_SQL.pdf"
+        rlink: "./files/cosc_304/topics/06_sql/304_6_SQL.pdf"
   - week: "4"
     date: "0"
     title: "SQL and Database Programming"
@@ -281,7 +281,7 @@ schedule:
         rubricpath: "_pages/Assignments/asmt-vectordb.md"
     readings:
       - rtitle: "SQL Aggregation Slides"
-        rlink: "./files/cosc_304/topics/7_sql_aggregation/304_7_SQL_aggregation.pdf"
+        rlink: "./files/cosc_304/topics/07_sql_aggregation/304_7_SQL_aggregation.pdf"
       - rtitle: "Database Programming Slides"
         rlink: "./files/cosc_304/topics/12_db_programming/304_12_DBProgramming.pdf"
       - rtitle: "Python Database Programming Slides"
@@ -304,7 +304,7 @@ schedule:
       - rtitle: "DD Ch. 4-5"
         rlink: false
       - rtitle: "DB Design Slides"
-        rlink: "./files/cosc_304/topics/8_db_design/304_8_DBDesign.pdf"
+        rlink: "./files/cosc_304/topics/08_db_design/304_8_DBDesign.pdf"
   - week: "5"
     date: "0"
     title: "Data Modeling and Schemas"
@@ -366,7 +366,7 @@ schedule:
       - rtitle: "DD Ch. 8"
         rlink: false
       - rtitle: "ER Design Slides"
-        rlink: "./files/cosc_304/topics/9_er_design/304_9_ER.pdf"
+        rlink: "./files/cosc_304/topics/09_er_design/304_9_ER.pdf"
       - rtitle: "ER to Relational Slides"
         rlink: "./files/cosc_304/topics/11_er_to_relational/304_11_ER_to_Relational.pdf"
   - week: "7"
@@ -489,7 +489,7 @@ schedule:
       - rtitle: "How to use curl"
         rlink: "https://flaviocopes.com/http-curl/"
       - rtitle: "Web DB Programming Slides"
-        rlink: "./files/cosc_304/topics/304_14_Web_Programming.pdf"
+        rlink: "./files/cosc_304/topics/14_web_programming/304_14_Web_Programming.pdf"
     deliverables:
       - dtitle: "Programming Assignment: SQL Programming Due"
         dlink: "Assignments/SQLProgramming"
