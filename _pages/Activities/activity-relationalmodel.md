@@ -17,4 +17,4 @@ tags:
   - programming  
 ---
 
-This activity is now a walk-through deck: [open the The Relational Data Model deck](https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS377/gh-pages/_pages/Activities/liascript-relationalmodel.md).
+This activity is now a walk-through deck: [open The Relational Data Model deck](https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS377/gh-pages/_pages/Activities/liascript-relationalmodel.md).
