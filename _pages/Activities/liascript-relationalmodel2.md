@@ -308,7 +308,7 @@ SELECT * FROM Insurance INNER JOIN People
 			ON Insurance.PersonID = People.ID
 	WHERE FName = "Bill" 
 	AND LName = "Mongan" 
-	AND EndDate = NULL;
+	AND EndDate IS NULL;
 
 -- Invalidate someone's insurance and give them a new policy
 BEGIN TRANSACTION;
@@ -327,6 +327,8 @@ UPDATE People SET is_deleted = 1 WHERE LName = "Mongan";
 SELECT * FROM People WHERE is_deleted = 0;
 SELECT * FROM Insurance;
 ```
+
+In SQL, `NULL` means "unknown", so `EndDate = NULL` is never true, even for a row whose `EndDate` is empty. Use `EndDate IS NULL` to find the rows with no end date.
 
 **Discuss:** What does `CHECK(Age >= 0)` do to enforce the domain and range of values?
 

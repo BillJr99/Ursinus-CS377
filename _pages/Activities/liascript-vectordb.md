@@ -172,7 +172,7 @@ In PostgreSQL, vector data can be stored in several ways:
 - **Cube extension:** the `cube` type represents multidimensional cubes, in other words vectors, with functions and operators for them.
 - **Custom extensions:** extensions built for vectors, such as the FAISS extension for PostgreSQL, for efficient similarity search.
 
-The `vecs` library in the example uses the `cube` extension for storing vectors and the `pg_trgm` extension for text search. Each vector is a `cube` column value that can carry an ID and metadata.
+The `vecs` library in the example is a Python client for [pgvector](https://github.com/pgvector/pgvector), a PostgreSQL extension that adds a `vector` column type and similarity search. The [vecs documentation](https://supabase.github.io/vecs/) describes it as a client for managing and querying vector stores in PostgreSQL that uses the pgvector extension. It does not use `cube` or `pg_trgm`. Each record in a `vecs` collection holds an ID, a vector and optional metadata.
 
 PostgreSQL and its extensions can store vectors and operate on them, but they do not match a dedicated vector database or a vector search library like FAISS. For advanced vector operations you would normally use a specialized tool. We use an RDBMS here to show the approach with an engine you already know.
 
