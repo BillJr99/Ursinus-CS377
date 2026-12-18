@@ -178,7 +178,7 @@ Image: Ahzf (transferred by Obersachse), CC0, via [Wikimedia Commons](https://co
 
 ![RDF graph](https://commons.wikimedia.org/w/index.php?title=Special:Redirect/file/Rdf-graph3.png)
 
-Image: public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rdf-graph3.png).
+Image: [Rdf-graph3.png](https://commons.wikimedia.org/wiki/File:Rdf-graph3.png#/media/File:Rdf-graph3.png), public domain, via Wikimedia Commons ([link](https://commons.wikimedia.org/w/index.php?curid=17096)).
 
 **Discuss:** What types of applications are best suited to this model?
 
