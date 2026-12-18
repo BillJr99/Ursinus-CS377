@@ -159,40 +159,53 @@ tags:
   
 ---
 
-In this assignment, you will query an existing large database to answer meaningful questions.
+## What to Do
 
-## Written Assignment
+In this assignment, you will query an existing large database to answer meaningful questions. There is a written part and a programming part.
+
+### Part 1: Written
 
 Complete Exercise 8 in Chapter 12 on Database Normalization of the Database Design textbook.
 
-## Programming Assignment
+### Part 2: Programming
 
 Write a program that uses the [`sqlite3` database library](https://docs.python.org/3/library/sqlite3.html) to connect to [this database](
-https://github.com/WebucatorTraining/lahman-baseball-mysql/raw/master/lahmansbaseballdb.sqlite) and to execute your queries.
+https://github.com/WebucatorTraining/lahman-baseball-mysql/raw/master/lahmansbaseballdb.sqlite) and run your queries.
 
-### About the Dataset
-The [Baseball Archive](https://web.archive.org/web/20220127211238/http://www.seanlahman.com/baseball-archive/statistics/) database is maintained by Sean Lahman \[[^1]\], and contains a number of statistics about players and teams up to and including the current baseball season.  We will use the database for the 2019 season.  It is not important that you are familiar with the game of baseball to query this data; rather, that you use the links shown in the database schema to connect relevant tables together.  This is often helpful when we are called upon to answer questions about data with queries in application domains about which we are less familiar!  The schema for this database is provided below:
+The [Baseball Archive](https://web.archive.org/web/20220127211238/http://www.seanlahman.com/baseball-archive/statistics/) database is maintained by Sean Lahman \[[^1]\], and holds statistics about players and teams up to and including the current baseball season. We use the 2019 season. You do not need to know baseball. Use the links shown in the schema below to connect the tables that hold what you need. That is a useful habit whenever we answer questions about a domain we do not know well.
 
 ![Lahman Baseball Database Schema](../images/asmt-joinprogramming/lahmansbaseballdb.sqlite.png)
 
-### What to Do
-Answer the following questions using the dataset (feel free to write these queries for any year if you'd like to explore!):
+Answer these questions. You may write the queries for any year if you want to explore.
 
-1. How many wins did the Philadelphia Phillies have in 2019?  You will use the `teams` table to find this.
-2. Which team had the most hits in 2019?  The `teams` table has this as well.
-3. Who was the highest paid player in 2016?  To find this, you will connect the `salaries` table with the `people` table .  Recall that `MAX` is an aggregating function that can be used in a `SELECT` statement.
-4. What players played in the all-star game in 2019?  You will connect the `allstarfull` table with the `people` table to find this.
-5. For each player in the major leagues in 2019 that also played in college, what is the name of the school(s) they attended?  You will connect the `people`, `appearances`, `collegeplaying`, and `schools` table to find this.
-6. Make up any question you'd like and answer it.  If you're not a baseball fan, you can keep this relatively simple, but a little data exploration can be fun and we will compare our questions and queries (anonymously if you prefer!) in class.
+1. How many wins did the Philadelphia Phillies have in 2019? Use the `teams` table.
+2. Which team had the most hits in 2019? The `teams` table has this too.
+3. Who was the highest paid player in 2016? Connect the `salaries` table with the `people` table. Recall that `MAX` is an aggregating function that you can use in a `SELECT` statement.
+4. Which players played in the all-star game in 2019? Connect the `allstarfull` table with the `people` table.
+5. For each player in the major leagues in 2019 who also played in college, what is the name of the school or schools they attended? Connect the `people`, `appearances`, `collegeplaying` and `schools` tables.
+6. Make up any question you like and answer it. If you are not a baseball fan, keep it simple. A little data exploration can be fun, and we will compare our questions and queries in class (anonymously if you prefer).
 
 ## What to Turn In
 
-When you're done, write a README for your project, and save all your files, before exporting your project to ZIP.  In your README, answer any bolded questions presented on this page.  
+Write a README, save all your files, and export your project to one ZIP file. In your README, answer any bolded questions on this page.
 
 1. Submit one ZIP file exported from your project, in a single Canvas submission.
-2. Name your ZIP and the files in it clearly, and use the same naming convention throughout; this page does not require specific names.
-3. Include a README that answers every bolded question on this page (and state your Question 6 and why you chose it), your program, and your written answer to Chapter 12 Exercise 8.
-4. Link to the Lahman database as the page does; do not include a copy of it.
+2. Name your ZIP and the files in it clearly, and use the same naming convention throughout. This page does not require specific names.
+3. Include a README that answers every bolded question on this page (and states your Question 6 and why you chose it), your program, and your written answer to Chapter 12 Exercise 8.
+4. Link to the Lahman database as the page does. Do not include a copy of it.
 5. Leave out compiled files, virtual environments, IDE and operating system files, database files created by running your program, duplicate or old copies, and anything secret. If you keep the project in a repository, add a `.gitignore` for these.
+
+## How It Is Graded
+
+The rubric below lists every item I look for, with the four levels for each. The four levels are pre-emerging (below 50%), beginning (50%), progressing (85%) and proficient (100%).
+
+## Self-Check
+
+Before you submit, check each of these:
+
+- Your program answers questions 1 to 6, and each answer prints on the screen.
+- Questions 3 to 5 join the tables the question names.
+- Your README states your own question 6 and why you chose it.
+- Your answer to Chapter 12 Exercise 8 is included, and the database file is not.
 
 [^1]: The database is copyright 1996-2021 by Sean Lahman and licensed under a Creative Commons Attribution-ShareAlike 3.0 Unported License.  For details see: [http://creativecommons.org/licenses/by-sa/3.0/](http://creativecommons.org/licenses/by-sa/3.0/)
