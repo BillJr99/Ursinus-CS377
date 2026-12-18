@@ -128,17 +128,34 @@ tags:
   
 ---
 
-In this lab, you will create (or use an existing design of your own creation) a database schema, and implement that design using a programming language and database library.  Your schema should utilize primary and foreign keys, and use Python and a SQL library to construct, populate, and query that database.
+## What to Do
 
-Begin by sketching an ER diagram of your proposed database tables.  You should have at least three tables, each with primary and foreign key dependencies.  You should provide at least one aggregate query (*i.e.,* an average), and mechanisms to insert, update, delete, and query data across multiple tables.  When a deletion is made to a dependent table (which should occur at least once), an immediate deletion/update should be made on the parent table to ensure referential integrity.
+In this lab, you will design a database schema (a design of your own, or one you already made) and implement it with a programming language and a database library. Use Python and a SQL library to build, fill and query the database. The application domain is your choice, so be creative.
 
-The application domain is your choice, so feel free to be creative here!
+1. Sketch an ER diagram of your proposed tables. You need at least three tables, each with primary and foreign key dependencies.
+2. Write the program that creates the tables and inserts data into them.
+3. Add mechanisms to insert, update, delete and query data across multiple tables.
+4. Provide at least one aggregate query (*i.e.,* an average).
+5. Delete from a dependent table at least once. When you do, make an immediate deletion or update on the parent table, so that referential integrity holds.
 
 ## What to Turn In
 
-When you're done, write a README for your project, and save all your files, before exporting your project to ZIP.  In your README, answer any bolded questions presented on this page.  
+Write a README, save all your files, and export your project to one ZIP file. In your README, answer any bolded questions on this page.
 
 1. Submit one ZIP file exported from your project, in a single Canvas submission.
-2. Name your ZIP and the files in it clearly, and use the same naming convention throughout; this page does not require specific names.
+2. Name your ZIP and the files in it clearly, and use the same naming convention throughout. This page does not require specific names.
 3. Include a README that answers every bolded question on this page, your ER diagram, your source code, and any SQL or data files your program reads.
 4. Leave out compiled files, virtual environments, IDE and operating system files, database files created by running your program, duplicate or old copies, and anything secret. If you keep the project in a repository, add a `.gitignore` for these.
+
+## How It Is Graded
+
+The rubric below lists every item I look for, with the four levels for each. The four levels are pre-emerging (below 50%), beginning (50%), progressing (85%) and proficient (100%).
+
+## Self-Check
+
+Before you submit, open your ZIP and check each of these:
+
+- The ER diagram shows at least three tables with their primary and foreign keys, and the code matches it.
+- You can insert, update, delete and query across more than one table.
+- At least one aggregate query runs and prints its result.
+- At least one deletion from a dependent table is followed by the matching deletion or update on the parent table.
