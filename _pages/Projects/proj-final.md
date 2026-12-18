@@ -150,34 +150,61 @@ tags:
   
 ---
 
-In this project, you will propose a topic of your choosing and a group of at least 2 and up to 3 total members.  The project must be approved by the instructor before it may commence, but the topic is entirely up to you.  Multidisciplinary projects with a broader impact are encouraged, and you are welcome to collaborate with a stakeholder outside the department for inspiration on potential projects (this person is not to contribute code, only disciplinary context).
+## What to Do
 
-You may use git or another version control system to coordinate between your team.  **Each student shall contribute by checking in meaningful contributions to the project on the version control system.  If a version control system is not used, code sections should be commented with the initials or recognized pseudonym of the student.**
+In this project, you will propose a topic of your choosing, form a group of 2 or 3 members, and build a database system. The instructor must approve the project before it starts, but the topic is entirely up to you. Multidisciplinary projects with a broader impact are encouraged. You are welcome to talk with a stakeholder outside the department for inspiration. This person gives disciplinary context only and does not contribute code.
 
-Finally, prepare as a team a project presentation that you will present live to the class for final presentations.  **Each student must have a speaking role** at the presentation.
+### Step 1: Form a Group and Get Approval
 
-## The Project
+1. Draft a text document with the names of everyone in the group, a summary of the proposed project, and a breakdown of each student's responsibilities.
+2. **Each student** sends this identical document to me by e-mail for approval.
+3. I reply by e-mail to the **entire** group to say the project is approved and which members are on the team. If I add or remove members, I notify the entire group by e-mail. This reply is the agreement of every member to the project responsibilities.
+4. If you do not submit the proposal document within 3 days of the project hand-out date (even if another group's proposal names you), I will assign you to a group and notify you by e-mail.
 
-For your project, design a database system of your choosing, including table or collection design, relationships, architecture models, and application domain.  Implement a program to collect data for that database system that inserts, queries, and updates values as appropriate to the system proposed.  Your program should utilize a RESTful web service interface for exposing the database functionality to an end user.  You can test your program using curl statements or with a client program.
+If a team member does not participate to the standards in the proposal document:
 
-## Group Formation
+1. One or more members notify that student by e-mail of the specific tasks they agreed to in the proposal, with a deadline to reply to the group. Copy me on the message.
+2. If the student does not reply within 2 days, the group notifies me by e-mail.
+3. I investigate. If it is appropriate, I may re-organize the team by moving one or more members to other groups, or remove the student from the group. I notify each affected student by e-mail.
 
-To form a group, students should draft a text document including the names of all students in the group, a summary of the proposed project, and a breakdown of each student's responsibilities on the team.  **Each student** should send this identical document to me for approval via e-mail.  I will respond via e-mail to the **entire** group notifying them that the project has been approved, and which members are on the team.  If I add or remove members from the team, I will notify the entire group via e-mail.  This shall constitute agreement of the project responsibilities by all members of the team.
+### Step 2: Build the System
 
-Students who do not submit the proposal document described above (even if they are named in another group's proposal) within 3 days of the project hand-out date will be assigned to a group and notified via e-mail.
+Design a database system of your choosing. The design covers table or collection design, relationships, architecture models and the application domain.
 
-Should a member of the team fail to participate to the standards set in the proposal document described above, one or more members of the group shall notify that student via e-mail of specific tasks from the proposal document that have been agreed to, along with a deadline to communicate with the group (copy me on the e-mail message).  If the student does not respond within 2 days of that message, the group should notify me via e-mail, and I will investigate and, if appropriate, I may re-organize the team by moving one or more members to other groups (whom I will notify via e-mail), or by removing the student from the group (whom I will notify via e-mail).  
+1. Implement a program that collects data for the database and inserts, queries and updates values as the system you proposed needs.
+2. Expose the database functionality to an end user through a RESTful web service interface.
+3. Test your program with curl statements or with a client program.
 
-## Version Control 
+### Step 3: Share the Work
 
-See [this video](../Modules/Github/Module) for more information on using Git as a version control system to synchronize your project with your partners.
+You may use git or another version control system to coordinate with your team. See [this video](../Modules/Github/Module) on using Git to synchronize your project with your partners.
+
+**Each student shall contribute by checking in meaningful contributions to the project on the version control system.** If you do not use a version control system, comment each code section with the initials or recognized pseudonym of the student who wrote it.
+
+### Step 4: Present
+
+Prepare a project presentation as a team, and present it live to the class in the final presentations. **Each student must have a speaking role.**
 
 ## What to Turn In
 
 1. Submit one submission per team in Canvas, either one ZIP file exported from your project or a link to your team's repository that the instructor can open. List every team member in the submission and in the README.
-2. Name the ZIP and the files in it clearly, and use the same naming convention throughout; this page does not require specific names.
-3. Include a README that describes the project, your database design, and the architecture, lists who did what, answers every bolded question on this page, and says how to set up and run the system. Add a `.env.example` file if the system needs configuration (never your real `.env`).
+2. Name the ZIP and the files in it clearly, and use the same naming convention throughout. This page does not require specific names.
+3. Include a README that describes the project, your database design and the architecture, lists who did what, answers every bolded question on this page, and says how to set up and run the system. Add a `.env.example` file if the system needs configuration (never your real `.env`).
 4. Include the approved proposal document, your source code, your architecture model, the `curl` commands or client program you used to test the service, and your presentation slides.
 5. Leave out compiled files, virtual environments, IDE and operating system files, database files created by running your program, duplicate or old copies, and anything secret. If you keep the project in a repository, add a `.gitignore` for these.
 6. For the first draft, submit what you have by the first draft due date in the same way. For the final, add a short reflection on how you used the feedback.
 7. Present live to the class. Every team member has a speaking role.
+
+## How It Is Graded
+
+The rubric below lists every item I look for, with the four levels for each. The four levels are pre-emerging (below 50%), beginning (50%), progressing (85%) and proficient (100%).
+
+## Self-Check
+
+Before you submit, check each of these:
+
+- The approved proposal is included, and every team member is listed in the submission and the README.
+- The system implements your design, and a RESTful service exposes it.
+- The README says who did what and how to set up and run the system.
+- Every student has meaningful contributions in version control, or initials on the code they wrote.
+- Your presentation is ready, and every student has a speaking role.
