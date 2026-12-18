@@ -11,3 +11,12 @@
 - [ ] Vector databases activity: the old page also described GIS vector data (points, lines, polygons, the Simple Feature Model and PostGIS). The deck leaves it out because the session teaches embeddings. Decide whether the course should cover spatial data elsewhere. (added 2026-12-17)
 - [ ] Relational model part 2: the sample script tests `EndDate = NULL`, which never matches a row. It probably should be `EndDate IS NULL`. Left as written. (added 2026-12-17)
 - [ ] Data integrity activity: the schema references `EMPLOYEES` but the table is named `EMPLOYEE`. Left as written because a discussion question uses the schema. (added 2026-12-17)
+- [ ] Schedule: 8 reading links to the `cosc_304` slides return 404, because that repository renamed its topic folders (for example `5_sql_ddl` is now `05_sql_ddl`). They were broken before the style pass, and reading links were not to be changed in it. Update each `rlink` in `_pages/syllabus.md`. (added 2026-12-17)
+  - `files/cosc_304/topics/2_database_introduction/304_2_DBIntro.pdf` should be `files/cosc_304/topics/02_database_introduction/304_2_DBIntro.pdf`
+  - `files/cosc_304/topics/304_14_Web_Programming.pdf` should be `files/cosc_304/topics/14_web_programming/304_14_Web_Programming.pdf`
+  - `files/cosc_304/topics/3_relational_model/304_3_Relational_Model.pdf` should be `files/cosc_304/topics/03_relational_model/304_3_Relational_Model.pdf`
+  - `files/cosc_304/topics/4_relational_algebra/304_4_Relational_Algebra.pdf` should be `files/cosc_304/topics/04_relational_algebra/304_4_Relational_Algebra.pdf`
+  - `files/cosc_304/topics/6_sql/304_6_SQL.pdf` should be `files/cosc_304/topics/06_sql/304_6_SQL.pdf`
+  - `files/cosc_304/topics/7_sql_aggregation/304_7_SQL_aggregation.pdf` should be `files/cosc_304/topics/07_sql_aggregation/304_7_SQL_aggregation.pdf`
+  - `files/cosc_304/topics/8_db_design/304_8_DBDesign.pdf` should be `files/cosc_304/topics/08_db_design/304_8_DBDesign.pdf`
+  - `files/cosc_304/topics/9_er_design/304_9_ER.pdf` should be `files/cosc_304/topics/09_er_design/304_9_ER.pdf`

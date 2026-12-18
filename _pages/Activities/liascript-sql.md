@@ -546,4 +546,4 @@ Remind teams to install Docker before the next session.
 
 ## Further Reading
 
-- [SQL DDL Slides](https://www.billmongan.com/Ursinus-CS377/files/cosc_304/topics/5_sql_ddl/304_5_SQL_DDL.pdf)
+- [SQL DDL Slides](https://www.billmongan.com/Ursinus-CS377/files/cosc_304/topics/05_sql_ddl/304_5_SQL_DDL.pdf)
