@@ -101,97 +101,66 @@ tags:
   - introduction
   
 ---
+The purpose of this assignment is to get us set up for the course. We will get to know each other, and you will install the tools we use all term. Nothing here is graded for correctness. I want to see that you did each step.
 
-The purpose of this assignment is to get us set up for the course, both by getting to know each other better, and by setting up the software environment.
+## What to Do
 
-## Personal Survey (5 Pts)
+1. Answer the ten survey questions in your Canvas submission. Write them in your own words, and be honest about what worries you and what excites you. Blunt answers are fine.
+2. Attach a headshot photo to the same submission. Your face should be visible, and the file should open in a common image format. I use it to learn your name and to arrange groups in class.
+3. Post a short introduction to the Canvas Introductions discussion forum. Say hello to the class.
+4. Reply to at least one introduction that has no reply yet. If everyone has a reply, reply to anyone.
+5. Fill in the office hours poll and select every block where you can attend at least 30 minutes. This one is not graded; it sets my office hours so that everyone can make at least one.
+6. Tell me if you want to use a pseudonym on your work. We share work with each other all term, so you can use a name other than your own. Say which name you will use, and use it the same way on every assignment.
 
-I gave a couple of fun facts about myself in the class, but I want to get to know you all better. So please submit answers to the following questions in your Canvas submission for this assignment.  You may also send me a private message on {{ page.info.chatname }}, but that is optional.
+## The Syllabus and Its Quiz (5 Pts)
 
-1.  Your Name, Your Nickname (if applicable) / Preferred Pronouns
-2.  What is your reason for taking the course? (Blunt honesty is perfectly fine here, if applicable)
-3.  What are you majoring in / interested in majoring in?
-4.  What do you think you might want to do after Ursinus?
-5.  Have you had any experience with computer science / programming? 
-6.  What are you most excited about in this course?
-7.  What are you the most worried about in this course?
-8.  A fun fact about yourself
-9.  Anything else you think I should know?
-10.  Please attach **a headshot** picture to your Canvas submission. I will use this to help get to know your name, but we will also use this in class to arrange groups.
-11. Please post a short introduction and a hello to the class on the Canvas Introductions discussion forum.  There is also a Water Cooler discussion group that you can use for social discussions as well!
-12. Please post a reply to at least one person's introduction that does not yet have a response.  If everyone has at least one reply, feel free to reply to anyone!
-13.  We will be sharing work with each other through electronic means.  To protect your privacy, you are welcome to use a pseudonym on your work in lieu of your name.  Let me know if you'd like to use a pseudonym on your assignments, and what name you'll use.
+Read [the course syllabus]({{ site.baseurl }}). Then answer these ten questions in the same Canvas submission, numbered to match.
 
-## Web Poll for Office Hours
+1. True or false: if you work with a buddy on a lab, you may look at their code and show them yours.
+2. True or false: if you work with a buddy on a regular assignment, you may look at their code and show them yours.
+3. True or false: you may look at a classmate's code during a regular assignment.
+4. True or false: even on a lab, you and your buddy cannot email or copy each other's code, and your submissions should be substantially different.
+5. True or false: if you are failing the course, you can ask for an incomplete so that you can hand in work from earlier in the term.
+6. Where is the help room?
+7. When and where are my office hours?
+8. What is the link to sign up for one-on-one tutoring with the Institute for Student Success?
+9. What is the grade reduction per day for late work?
+10. How many slack days can you use during the term for extensions?
 
-You will not be graded on this, but I want to setup my office hours so that everyone can make at least one of them. Please [click here]({{ page.info.officehourspoll }}) and select every block in which you can attend at least 30 minutes in your schedule. You may use a pseudonym or post anonymously if you wish.
+Then take the **Syllabus Quiz** in Canvas. It is built from the syllabus, so read the parts about late work, when a deliverable closes, the On-Time Submissions category and finals week first. The quiz asks four things:
+
+1. How much is taken off a late deliverable for each day it is late: 5%, 10%, 15% or 20%?
+2. When does a deliverable close so that Canvas no longer accepts it?
+3. How does the On-Time Submissions category affect your grade?
+4. Will work be accepted during finals week or after the last class meeting?
+
+An extra-credit selfie of yourself in the help room is worth 2 points if you send one.
 
 ## Class Resources
 
-### Class Notebook
-
-We will use an electronic shared notebook throughout the class.  You'll be able to take notes there, see the whiteboard notes that I create, and respond to some reflective journal prompts throughout the course.  We'll use [{{page.info.class_notebook_name}}]({{ page.info.class_notebook }}), which you can access through this link.
+We use a shared electronic notebook all term. You can take notes there, see the whiteboard notes I make, and answer reflective journal prompts. It is [{{ page.info.class_notebook_name }}]({{ page.info.class_notebook }}).
 
 {% if page.info.vpn %}
 ### VPN
 
-You can access the Ursinus network remotely by using a Virtual Private Network (VPN).  This is a protocol and software package that connect your computer to the Ursinus network using your login and password, allowing you to access computers and resources (like library resources) that would normally require you to be physically located on the campus network.  When submitting class exercises, you will connect to the VPN so that we can authenticate and determine which student is completing which exercise.
-
-**If you are planning to access course materials while off-campus, for example, if you are a commuting student, please install the VPN software per the instructiosn above on your computer.  I will request that you be given access to the VPN in the beginning of the semester, so you may not have access immediately on the first day.  If you find that you are unable to connect to the VPN the first time you need it for an assignment or exercise, contact me and I will reach out to Tech Support to get you access.**
-
-If you are not a commuter student, please skip this step!
+If you are a commuting student, install the VPN so that you can reach the Ursinus network from home. I will ask that you be given access at the start of the term, so you may not have it on the first day. If you cannot connect the first time you need it, message me and I will reach out to Tech Support. If you are not a commuter, skip this step.
 {% endif %}
 
-## Syllabus (5 Pts)
-
-Please take a moment to familiarize yourself with [the course syllabus]({{ site.baseurl }}). Then, **please include your answers to the following questions in your Canvas submission**
-
-1.  True/False: If you choose to work with a buddy, you are allowed to look at your buddy's code and show them your code during labs
-2.  True/False: If you choose to work with a buddy, you are allowed to look at your buddy's code and show them your code for regular assignments.
-3.  True/False: You may look at a classmate's code during a regular assignment.
-4.  True/False: Although I can work with my buddy on labs, we cannot email or copy each other's code directly, and our submissions should be substantially unique.
-5.  True/False: I can request an incomplete if I am failing the class in order to submit assignments from earlier in the semester.
-6.  Where is the help room located?
-7.  When and where are my office hours?
-8.  What is the link to sign up for one-on-one tutoring with the Institute for Student Success?
-9.  What is the grade reduction per day for late work?
-10.  How many slack days do you have to use throughout the semester for extensions?
-<!--11.  What happens if you show up after the lecture has already started?-->
-11.  Extra credit (+2) Send me a selfie of yourself inside of the help room.
-
-### Syllabus Quiz
-
-Take the Syllabus Quiz in Canvas.  It is built from this course's syllabus, so read the parts about late work, when assignments close, the On-Time Submissions category, and final exams week first.  These are the questions it asks about those policies, and you will pick your answers in Canvas:
-
-1.  How much is taken off a late deliverable for each day it is late?
-    - a) 5% per day
-    - b) 15% per day
-    - c) 20% per day
-    - d) 10% per day
-
-2.  When does a deliverable close, so that Canvas no longer accepts it?
-    - a) 10 days after its due date, or the last class day if that comes first
-    - b) The day after it is due
-    - c) It never closes, so I can submit at any time
-    - d) 15 days after its due date
-
-3.  How does the On-Time Submissions category affect my grade?
-    - a) It is worth 20% of the final grade, and it only counts missed deliverables
-    - b) It is worth 10% of the final grade, and each late item takes 1 point off it
-    - c) It is extra credit and cannot lower my grade
-    - d) It is worth 10% of the final grade, and each late item takes 5 points off it
-
-4.  Will work be accepted during final exams week or after the final class meeting?
-    - a) Yes, with the usual late penalty
-    - b) No. Nothing is accepted then, even with a late penalty or an accommodation
-    - c) Yes, if I email the instructor first
-    - d) Only during final exams week, not after it
+You do not need to write any documentation for this assignment. Write the survey and syllabus answers in the submission itself; a README is not needed.
 
 ## What to Turn In
 
-1. Submit everything in one Canvas submission for this assignment, and take the Syllabus Quiz in Canvas. You do not need a README or other documentation.
-2. Type your personal survey answers (items 1 to 9 and 13) into the submission, numbered to match the questions.
-3. Attach your headshot as an image file with a clear name.
-4. Type your answers to the ten syllabus questions, numbered to match, and add the extra credit selfie if you send one.
-5. Post your introduction and your reply to a classmate on the Canvas Introductions forum (items 11 and 12). You post these on the forum; you do not attach them.
-6. Attach nothing else, such as unrelated files or extra personal data.
+One Canvas submission with your survey answers, your headshot, and your forum posts made.
+
+## How It Is Graded
+
+The rubric below lists every item I look for, with the four levels for each. The four levels are pre-emerging (below 50%), beginning (50%), progressing (85%) and proficient (100%).
+
+## Self-Check
+
+Before you submit, open your submission and check each of these:
+
+- Every survey question has your own answer, and your name, nickname and pronouns are there.
+- The headshot opens and shows your face.
+- Your introduction post and your reply are both visible on the forum.
+- The office hours poll is filled in.
