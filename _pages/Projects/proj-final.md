@@ -92,7 +92,7 @@ info:
       progressing: "Contributions: all of these are in place and work, with one minor error or omission: each student has meaningful check-ins on version control (or code commented with initials) and a readable history."
       proficient: "Contributions: all of these are in place, correct, and working as the instructions describe: each student has meaningful check-ins on version control (or code commented with initials) and a readable history."
     - weight: 7
-      description: "Final presentation"
+      description: "Final presentation. If you present virtually, your overall project grade cannot exceed a B. If you do not present, it cannot exceed a C."
       preemerging: "Presentation: the work does not run or open, or at most one of these is in place: given live to the class, every student has a speaking role, and covers the design, the program, and a demo."
       beginning: "Presentation: the work runs only on the simplest case, or only some of these are in place and correct: given live to the class, every student has a speaking role, and covers the design, the program, and a demo."
       progressing: "Presentation: all of these are in place and work, with one minor error or omission: given live to the class, every student has a speaking role, and covers the design, the program, and a demo."
