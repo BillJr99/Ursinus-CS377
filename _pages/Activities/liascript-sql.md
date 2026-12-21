@@ -506,7 +506,7 @@ config = {
     'user': 'yourUsername',
     'password': 'yourPassword',
     'host': 'hostname',
-    'port': port,
+    'port': 3306,
     'database': 'dbName',
     'raise_on_warnings': True
 }

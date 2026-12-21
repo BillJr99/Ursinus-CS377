@@ -256,11 +256,11 @@ RUN mkdir -p /docker-entrypoint-initdb.d/
 ADD postgres/init/init.sql /docker-entrypoint-initdb.d/init.sql
 RUN chmod -R 775 /docker-entrypoint-initdb.d
 
-ENV MYSQL_ROOT_PASSWORD root
+
 
 ```
 
-Then change the `db` service in `docker-compose.yml` to build from this directory, mount `init`, and set a default `POSTGRES_ROOT_PASSWORD`:
+Then change the `db` service in `docker-compose.yml` to build from this directory, mount `init`, and set a default `POSTGRES_PASSWORD`:
 
 ```
   db:
@@ -272,7 +272,6 @@ Then change the `db` service in `docker-compose.yml` to build from this director
       POSTGRES_USER: root
       POSTGRES_PASSWORD: root
       POSTGRES_DB: mydb
-      POSTGRES_ROOT_PASSWORD: root
     ports:
       - "5432:5432"
     volumes:
