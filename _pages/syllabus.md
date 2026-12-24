@@ -433,7 +433,7 @@ schedule:
       - rtitle: "DD Ch. 11-12"
         rlink: false
       - rtitle: "Normalization Slides"
-        rlink: "./files/cosc_304/topics/22_normalization/304_22_Normalization.pdf"
+        rlink: "./files/cosc_304/topics/23_normalization/304_23_Normalization.pdf"
   - week: "9"
     date: "1"
     title: "ER Modeling and Normalization"
