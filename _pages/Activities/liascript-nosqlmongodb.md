@@ -26,7 +26,7 @@ Today is hands-on. Get your cluster working in the first ten minutes, because ev
 
 ## Collections and Documents
 
-![MongoDB collections](https://web.archive.org/web/20210303013947/https://docs.mongodb.com/manual/_images/crud-annotated-collection.bakedsvg.svg)
+![MongoDB collections](https://www.mongodb.com/docs/docs_static_manual/_next/static/images/manual/manual/images/crud-annotated-collection.bakedsvg.svg)
 
 Image: MongoDB collections, from mongodb.com.
 

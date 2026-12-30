@@ -172,7 +172,7 @@ Complete Exercise 8 in Chapter 12 on Database Normalization of the Database Desi
 Write a program that uses the [`sqlite3` database library](https://docs.python.org/3/library/sqlite3.html) to connect to [this database](
 https://github.com/WebucatorTraining/lahman-baseball-mysql/raw/master/lahmansbaseballdb.sqlite) and run your queries.
 
-The [Baseball Archive](https://web.archive.org/web/20220127211238/http://www.seanlahman.com/baseball-archive/statistics/) database is maintained by Sean Lahman \[[^1]\], and holds statistics about players and teams up to and including the current baseball season. We use the 2019 season. You do not need to know baseball. Use the links shown in the schema below to connect the tables that hold what you need. That is a useful habit whenever we answer questions about a domain we do not know well.
+The [Baseball Archive](https://sabr.org/lahman-database/) database is maintained by Sean Lahman \[[^1]\], and holds statistics about players and teams up to and including the current baseball season. We use the 2019 season. You do not need to know baseball. Use the links shown in the schema below to connect the tables that hold what you need. That is a useful habit whenever we answer questions about a domain we do not know well.
 
 ![Lahman Baseball Database Schema](../images/asmt-joinprogramming/lahmansbaseballdb.sqlite.png)
 

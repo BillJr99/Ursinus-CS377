@@ -214,7 +214,7 @@ schedule:
         rubricpath: "_pages/Assignments/asmt-vectordb.md"
     readings:
       - rtitle: "Explaining Vector Databases in 3 Levels of Difficulty"
-        rlink: "https://web.archive.org/web/20240202202316/https://towardsdatascience.com/explaining-vector-databases-in-3-levels-of-difficulty-fc392e48ab78?gi=9aeaa8c96414"
+        rlink: "https://www.leoniemonigatti.com/blog/explaining-vector-databases.html"
       - rtitle: "Vector Databases"
         rlink: "https://www.pinecone.io/learn/vector-database/"
   - week: "2"
