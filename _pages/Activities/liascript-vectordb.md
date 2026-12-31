@@ -168,7 +168,7 @@ Draw the pipeline on the board: question, vector, search, retrieved text, answer
 In PostgreSQL, vector data can be stored in several ways:
 
 - **Array data type:** a vector is an array of numbers. This is simple, but it does not support advanced vector operations.
-- **PostGIS extension:** provides types and functions for geographical vector data.
+- **PostGIS extension:** stores geographic features. [Which restaurants are in our delivery zone?](https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS377/gh-pages/_pages/Activities/liascript-postgis.md) uses points, lines and polygons to answer a spatial question.
 - **Cube extension:** the `cube` type represents multidimensional cubes, in other words vectors, with functions and operators for them.
 - **Custom extensions:** extensions built for vectors, such as the FAISS extension for PostgreSQL, for efficient similarity search.
 
