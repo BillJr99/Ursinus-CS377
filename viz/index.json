@@ -1,7 +1,7 @@
 {
  "course": "cs377",
  "site": "https://billjr99.github.io/Ursinus-CS377",
- "built": "2026-12-31 15:37",
+ "built": "2026-12-31 16:39",
  "examples": [
   {
    "id": "cs377-activity-dataintegrity-2",
@@ -9,7 +9,7 @@
    "lang": "python",
    "page": "_pages/Activities/liascript-dataintegrity.md",
    "line": 210,
-   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/liascript-dataintegrity",
+   "page_url": "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS377/gh-pages/_pages/Activities/liascript-dataintegrity.md",
    "error": null,
    "steps": 18,
    "modes": [
@@ -23,7 +23,7 @@
    "lang": "python",
    "page": "_pages/Activities/liascript-nosqlaggregating.md",
    "line": 68,
-   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/liascript-nosqlaggregating",
+   "page_url": "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS377/gh-pages/_pages/Activities/liascript-nosqlaggregating.md",
    "error": null,
    "steps": 24,
    "modes": [
@@ -37,7 +37,7 @@
    "lang": "python",
    "page": "_pages/Activities/liascript-organizingdata.md",
    "line": 292,
-   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/liascript-organizingdata",
+   "page_url": "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS377/gh-pages/_pages/Activities/liascript-organizingdata.md",
    "error": null,
    "steps": 10,
    "modes": [
@@ -51,7 +51,7 @@
    "lang": "python",
    "page": "_pages/Activities/liascript-rds.md",
    "line": 105,
-   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/liascript-rds",
+   "page_url": "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS377/gh-pages/_pages/Activities/liascript-rds.md",
    "error": null,
    "steps": 35,
    "modes": [
@@ -65,7 +65,7 @@
    "lang": "sql",
    "page": "_pages/Activities/liascript-rdsaggregating2.md",
    "line": 31,
-   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/liascript-rdsaggregating2",
+   "page_url": "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS377/gh-pages/_pages/Activities/liascript-rdsaggregating2.md",
    "error": null,
    "steps": 19,
    "modes": [
@@ -79,7 +79,7 @@
    "lang": "sql",
    "page": "_pages/Activities/liascript-rdsaggregating2.md",
    "line": 108,
-   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/liascript-rdsaggregating2",
+   "page_url": "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS377/gh-pages/_pages/Activities/liascript-rdsaggregating2.md",
    "error": null,
    "steps": 3,
    "modes": [
@@ -93,7 +93,7 @@
    "lang": "sql",
    "page": "_pages/Activities/liascript-rdsaggregating2.md",
    "line": 189,
-   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/liascript-rdsaggregating2",
+   "page_url": "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS377/gh-pages/_pages/Activities/liascript-rdsaggregating2.md",
    "error": null,
    "steps": 3,
    "modes": [
@@ -107,7 +107,7 @@
    "lang": "sql",
    "page": "_pages/Activities/liascript-relationalmodel2.md",
    "line": 149,
-   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/liascript-relationalmodel2",
+   "page_url": "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS377/gh-pages/_pages/Activities/liascript-relationalmodel2.md",
    "error": null,
    "steps": 2,
    "modes": [
@@ -121,7 +121,7 @@
    "lang": "sql",
    "page": "_pages/Activities/liascript-relationalmodel2.md",
    "line": 182,
-   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/liascript-relationalmodel2",
+   "page_url": "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS377/gh-pages/_pages/Activities/liascript-relationalmodel2.md",
    "error": null,
    "steps": 2,
    "modes": [
@@ -135,7 +135,7 @@
    "lang": "sql",
    "page": "_pages/Activities/liascript-relationalmodel2.md",
    "line": 194,
-   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/liascript-relationalmodel2",
+   "page_url": "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS377/gh-pages/_pages/Activities/liascript-relationalmodel2.md",
    "error": null,
    "steps": 1,
    "modes": [
@@ -149,7 +149,7 @@
    "lang": "java",
    "page": "_pages/Activities/liascript-sql.md",
    "line": 467,
-   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/liascript-sql",
+   "page_url": "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS377/gh-pages/_pages/Activities/liascript-sql.md",
    "error": null,
    "steps": 6,
    "modes": [
@@ -163,7 +163,7 @@
    "lang": "sql",
    "page": "_pages/Activities/liascript-sql2.md",
    "line": 129,
-   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/liascript-sql2",
+   "page_url": "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS377/gh-pages/_pages/Activities/liascript-sql2.md",
    "error": null,
    "steps": 3,
    "modes": [
@@ -177,7 +177,7 @@
    "lang": "sql",
    "page": "_pages/Activities/liascript-sqltriggers.md",
    "line": 241,
-   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/liascript-sqltriggers",
+   "page_url": "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS377/gh-pages/_pages/Activities/liascript-sqltriggers.md",
    "error": null,
    "steps": 1,
    "modes": [
@@ -191,7 +191,7 @@
    "lang": "python",
    "page": "_pages/Activities/liascript-textandfile-practice.md",
    "line": 151,
-   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/liascript-textandfile-practice",
+   "page_url": "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS377/gh-pages/_pages/Activities/liascript-textandfile-practice.md",
    "error": null,
    "steps": 6,
    "modes": [
@@ -205,7 +205,7 @@
    "lang": "python",
    "page": "_pages/Activities/liascript-textandfile-practice.md",
    "line": 302,
-   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/liascript-textandfile-practice",
+   "page_url": "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS377/gh-pages/_pages/Activities/liascript-textandfile-practice.md",
    "error": null,
    "steps": 8,
    "modes": [
@@ -219,7 +219,7 @@
    "lang": "python",
    "page": "_pages/Activities/liascript-textandfile.md",
    "line": 134,
-   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/liascript-textandfile",
+   "page_url": "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS377/gh-pages/_pages/Activities/liascript-textandfile.md",
    "error": null,
    "steps": 5,
    "modes": [
@@ -233,7 +233,7 @@
    "lang": "python",
    "page": "_pages/Activities/liascript-textandfile.md",
    "line": 163,
-   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/liascript-textandfile",
+   "page_url": "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS377/gh-pages/_pages/Activities/liascript-textandfile.md",
    "error": null,
    "steps": 6,
    "modes": [
@@ -247,7 +247,7 @@
    "lang": "python",
    "page": "_pages/Activities/liascript-textandfile.md",
    "line": 320,
-   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/liascript-textandfile",
+   "page_url": "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS377/gh-pages/_pages/Activities/liascript-textandfile.md",
    "error": null,
    "steps": 5,
    "modes": [
@@ -261,7 +261,7 @@
    "lang": "python",
    "page": "_pages/Activities/liascript-textandfile.md",
    "line": 346,
-   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/liascript-textandfile",
+   "page_url": "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS377/gh-pages/_pages/Activities/liascript-textandfile.md",
    "error": null,
    "steps": 8,
    "modes": [
@@ -275,7 +275,7 @@
    "lang": "python",
    "page": "_pages/Activities/liascript-textandfile.md",
    "line": 374,
-   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/liascript-textandfile",
+   "page_url": "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS377/gh-pages/_pages/Activities/liascript-textandfile.md",
    "error": null,
    "steps": 6,
    "modes": [
@@ -289,7 +289,7 @@
    "lang": "python",
    "page": "_pages/Activities/liascript-vectordb.md",
    "line": 119,
-   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/liascript-vectordb",
+   "page_url": "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS377/gh-pages/_pages/Activities/liascript-vectordb.md",
    "error": null,
    "steps": 13,
    "modes": [
@@ -303,7 +303,7 @@
    "lang": "python",
    "page": "_pages/Activities/liascript-vectordb.md",
    "line": 210,
-   "page_url": "https://billjr99.github.io/Ursinus-CS377/Activities/liascript-vectordb",
+   "page_url": "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS377/gh-pages/_pages/Activities/liascript-vectordb.md",
    "error": null,
    "steps": 10,
    "modes": [
