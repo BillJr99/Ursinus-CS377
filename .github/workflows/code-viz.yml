@@ -32,7 +32,7 @@ jobs:
     outputs:
       rebuild: ${{ steps.scope.outputs.rebuild }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         if: github.event_name == 'push'
         with:
           ref: ${{ github.sha }}
@@ -47,7 +47,6 @@ jobs:
           python3 - <<'PYTHON'
           import os
           import subprocess
-          import sys
 
           def git(*args):
               return subprocess.check_output(["git", *args])
@@ -60,6 +59,10 @@ jobs:
                   b"viz/mode-simulate.js": b"23221a6163f9e7a7e235579b4f08ee7cc2c99335",
                   b"viz/terminal.css": b"06cc012958dae3f3eabe61e44e03227deb4d0574",
               }
+              if not before or not before.strip("0"):
+                  return True
+              if subprocess.run(["git", "cat-file", "-e", before + "^{commit}"], stderr=subprocess.DEVNULL).returncode:
+                  return True
               paths = set(git("diff", "--no-renames", "--name-only", "-z", before, after).split(b"\0")) - {b""}
               rollout = {b"code", *viewer}
               workflow = b".github/workflows/code-viz.yml"
@@ -70,7 +73,7 @@ jobs:
               for path, want in expected.items():
                   entry = git("ls-tree", after, "--", os.fsdecode(path)).split(b"\t", 1)[0]
                   if entry != want:
-                      sys.exit(f"Unexpected line-mode rollout object for {os.fsdecode(path)}")
+                      return True
               print("Verified exact Terminal Viz gitlink and viewer bytes. Pages and site checks run separately.")
               return False
 

@@ -117,7 +117,7 @@ info:
     - rtitle: "Database Table Aggregation Activity"
       rlink: "../Activities/RDS/Aggregating" 
     - rtitle: "File I/O Activity"
-      rlink: "../Activities/FileIO"    
+      rlink: "../Activities/TextAndFileManagement"
     - rtitle: "Database Introduction"
       rlink: "https://comptoolsres.github.io/Database_Introduction.html"
 tags:
