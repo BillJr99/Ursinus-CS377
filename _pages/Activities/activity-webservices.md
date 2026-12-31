@@ -21,4 +21,8 @@ tags:
 - programming
 ---
 
-This activity is now a walk-through deck: [open the deck](https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS377/gh-pages/_pages/Activities/liascript-webservices.md).
+## Layers of Database Interfaces
+
+A client sends an HTTP request to a web service. The service can use an object-relational mapper to translate operations on objects into SQL queries. A database driver sends those queries to the database and returns the results.
+
+Follow a request through [the deck](https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS377/gh-pages/_pages/Activities/liascript-webservices.md).
