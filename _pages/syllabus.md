@@ -458,11 +458,6 @@ schedule:
         dlink: "Assignments/SQLProgramming"
         points: 100
         rubricpath: "_pages/Assignments/asmt-sqlprogramming.md"
-      - dtitle: "Programming Assignment: SQL Programming First Draft Due"
-        dlink: "Assignments/SQLProgramming"
-        points: 9
-        rubricpath: "_pages/Assignments/asmt-sqlprogramming.md"
-        rubricsection: first_draft
     readings:
       - rtitle: "M Ch. 4, 8 (1, 5)"
         rlink: false
@@ -533,11 +528,6 @@ schedule:
         dlink: "Assignments/JoinProgramming"
         points: 100
         rubricpath: "_pages/Assignments/asmt-joinprogramming.md"      
-      - dtitle: "Programming Assignment: Join Programming First Draft Due"
-        dlink: "Assignments/JoinProgramming"
-        points: 9
-        rubricpath: "_pages/Assignments/asmt-joinprogramming.md"
-        rubricsection: first_draft
     readings:
       - rtitle: "M. Ch. 10 (7)"
         rlink: false

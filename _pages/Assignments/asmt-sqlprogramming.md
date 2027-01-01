@@ -10,63 +10,32 @@ info:
   points: 100
   goals:
     - To implement a program to create and populate a database using fundamental programming constructs
-  first_draft:
-    description: "A short first draft, scored 1 to 3 in each category. Submit it by its due date and use the feedback in your final draft."
-    rubric:
-      - description: "Plan"
-        one: "No plan yet."
-        two: "A plan with gaps: some steps, but not how you will test them."
-        three: "A clear plan: the tables, the dependents function, and how you will check the coverage rows."
-      - description: "Working start"
-        one: "Little or no work runs or exists yet."
-        two: "Part of the work exists, or it works only on the simplest case (for example create the schema and add one dependent)."
-        three: "The core of the program runs on a simple case: the schema is created and one employee's dependents are added, and you can show it."
-      - description: "Questions for feedback"
-        one: "No questions or notes."
-        two: "A question or a blocker is described, but not what you tried."
-        three: "Specific questions about what is hard, with what you already tried."
-      - description: "Submitted on time"
-        one: "Submitted more than 1 day after the first draft due date."
-        two: "Submitted within 1 day after the first draft due date."
-        three: "Submitted on or before the first draft due date and time."
-      - description: "Documentation"
-        one: "No README or comments in what you submitted."
-        two: "Your README or comments exist, but leave out how to run it or what is done and not done."
-        three: "Your README or comments say what is done, what is not, and how to run it."
-      - description: "Files and organization"
-        one: "Files are missing or scattered, or build output, IDE files, or old copies are mixed in."
-        two: "Most files are present and in order, with one missing item or a few stray items."
-        three: "Every file the draft needs is present, in a clear folder layout, with nothing extraneous."
-      - description: "Naming"
-        one: "Names are default, vague, or misleading, or the names the assignment specifies are not used."
-        two: "Some names are descriptive; several are vague or inconsistent."
-        three: "You use the names the assignment specifies; every other name follows a reasonable convention that you chose and apply consistently."
   rubric:
-    - weight: 15
+    - weight: 17
       description: "Insurance schema created with sqlite3"
       preemerging: "Schema: the work does not run or open, or at most one of these is in place: the sqlite3 library used, every table of the insurance schema created, including DEPENDENTCOVERAGE, and the primary and foreign keys from the reference schema."
       beginning: "Schema: the work runs only on the simplest case, or only some of these are in place and correct: the sqlite3 library used, every table of the insurance schema created, including DEPENDENTCOVERAGE, and the primary and foreign keys from the reference schema."
       progressing: "Schema: all of these are in place and work, with one minor error or omission: the sqlite3 library used, every table of the insurance schema created, including DEPENDENTCOVERAGE, and the primary and foreign keys from the reference schema."
       proficient: "Schema: all of these are in place, correct, and working as the instructions describe: the sqlite3 library used, every table of the insurance schema created, including DEPENDENTCOVERAGE, and the primary and foreign keys from the reference schema."
-    - weight: 10
+    - weight: 12
       description: "Records inserted"
       preemerging: "Inserts: the work does not run or open, or at most one of these is in place: sample employees inserted, sample dependents inserted, and inserts run without errors."
       beginning: "Inserts: the work runs only on the simplest case, or only some of these are in place and correct: sample employees inserted, sample dependents inserted, and inserts run without errors."
       progressing: "Inserts: all of these are in place and work, with one minor error or omission: sample employees inserted, sample dependents inserted, and inserts run without errors."
       proficient: "Inserts: all of these are in place, correct, and working as the instructions describe: sample employees inserted, sample dependents inserted, and inserts run without errors."
-    - weight: 12
+    - weight: 14
       description: "Function to add an employee's dependents"
       preemerging: "Function: the work does not run or open, or at most one of these is in place: one function that takes the employee, it adds that employee's dependents to the database, and it is called from the program."
       beginning: "Function: the work runs only on the simplest case, or only some of these are in place and correct: one function that takes the employee, it adds that employee's dependents to the database, and it is called from the program."
       progressing: "Function: all of these are in place and work, with one minor error or omission: one function that takes the employee, it adds that employee's dependents to the database, and it is called from the program."
       proficient: "Function: all of these are in place, correct, and working as the instructions describe: one function that takes the employee, it adds that employee's dependents to the database, and it is called from the program."
-    - weight: 10
+    - weight: 12
       description: "Look up the employee's dependents"
       preemerging: "Lookup: the work does not run or open, or at most one of these is in place: a query that finds the employee's dependents, it uses the employee's key, and it handles an employee with no dependents."
       beginning: "Lookup: the work runs only on the simplest case, or only some of these are in place and correct: a query that finds the employee's dependents, it uses the employee's key, and it handles an employee with no dependents."
       progressing: "Lookup: all of these are in place and work, with one minor error or omission: a query that finds the employee's dependents, it uses the employee's key, and it handles an employee with no dependents."
       proficient: "Lookup: all of these are in place, correct, and working as the instructions describe: a query that finds the employee's dependents, it uses the employee's key, and it handles an employee with no dependents."
-    - weight: 12
+    - weight: 14
       description: "Loop adds a DEPENDENTCOVERAGE row per dependent"
       preemerging: "Loop: the work does not run or open, or at most one of these is in place: a loop over the dependents found, one DEPENDENTCOVERAGE row inserted for each, and no dependent skipped or duplicated."
       beginning: "Loop: the work runs only on the simplest case, or only some of these are in place and correct: a loop over the dependents found, one DEPENDENTCOVERAGE row inserted for each, and no dependent skipped or duplicated."
@@ -78,12 +47,6 @@ info:
       beginning: "Verification: the work runs only on the simplest case, or only some of these are in place and correct: a query that prints the DEPENDENTCOVERAGE rows and the printed rows match the dependents."
       progressing: "Verification: all of these are in place and work, with one minor error or omission: a query that prints the DEPENDENTCOVERAGE rows and the printed rows match the dependents."
       proficient: "Verification: all of these are in place, correct, and working as the instructions describe: a query that prints the DEPENDENTCOVERAGE rows and the printed rows match the dependents."
-    - weight: 10
-      description: "Revision from the first draft"
-      preemerging: "No sign that the first-draft feedback was read, and the revision does not mention it."
-      beginning: "The feedback is mentioned, but the revision changes little."
-      progressing: "The revision changes things in response to the feedback, and a short note says what changed and why."
-      proficient: "The revision responds to the feedback throughout, and a short reflection says what changed, what did not, and why."
     - weight: 5
       description: "Submitted on time"
       preemerging: "Submitted 6 to 10 days late, so the 10% per day late penalty applies and the deliverable is about to close (it closes 10 days after the due date, and nothing is accepted in finals week)."
