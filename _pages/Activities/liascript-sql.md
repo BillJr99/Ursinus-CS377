@@ -429,7 +429,14 @@ Pick the platform you will use and skip the others. If an install fights you, mo
 
 ## Connecting to MySQL from Java with JDBC
 
-The Java Database Connectivity (JDBC) API gives Java a set of library functions for connecting to many databases, MySQL included. Connecting takes four steps:
+The Java Database Connectivity (JDBC) API gives Java a set of library functions for connecting to many databases, MySQL included. The API is in the JDK; **the driver for your database is not**. Download the driver jar and put it on the classpath for both the compile and the run:
+
+```bash
+javac -cp mysql-connector-j-9.0.0.jar Example.java
+java -cp mysql-connector-j-9.0.0.jar:. Example      # PostgreSQL: postgresql-42.7.4.jar
+```
+
+Connecting takes four steps:
 
 1. Import the libraries:
 
