@@ -11,98 +11,61 @@ info:
   goals:
     - To implement join statements to query an existing nontrivial database
     - To read and interpret relational models for database systems according to specifications
-  first_draft:
-    description: "A short first draft, scored 1 to 3 in each category. Submit it by its due date and use the feedback in your final draft."
-    rubric:
-      - description: "Plan"
-        one: "No plan yet."
-        two: "A plan with gaps: some steps, but not how you will test them."
-        three: "A clear plan: the query for each question, which tables you will join, and how you will check each answer."
-      - description: "Working start"
-        one: "Little or no work runs or exists yet."
-        two: "Part of the work exists, or it works only on the simplest case (for example connect and answer Question 1)."
-        three: "The core of the program runs on a simple case: it connects to the database and answers at least the first two questions, and you can show it."
-      - description: "Questions for feedback"
-        one: "No questions or notes."
-        two: "A question or a blocker is described, but not what you tried."
-        three: "Specific questions about what is hard, with what you already tried."
-      - description: "Submitted on time"
-        one: "Submitted more than 1 day after the first draft due date."
-        two: "Submitted within 1 day after the first draft due date."
-        three: "Submitted on or before the first draft due date and time."
-      - description: "Documentation"
-        one: "No README or comments in what you submitted."
-        two: "Your README or comments exist, but leave out how to run it or what is done and not done."
-        three: "Your README or comments say what is done, what is not, and how to run it."
-      - description: "Files and organization"
-        one: "Files are missing or scattered, or build output, IDE files, or old copies are mixed in."
-        two: "Most files are present and in order, with one missing item or a few stray items."
-        three: "Every file the draft needs is present, in a clear folder layout, with nothing extraneous."
-      - description: "Naming"
-        one: "Names are default, vague, or misleading, or the names the assignment specifies are not used."
-        two: "Some names are descriptive; several are vague or inconsistent."
-        three: "You use the names the assignment specifies; every other name follows a reasonable convention that you chose and apply consistently."
   rubric:
-    - weight: 10
+    - weight: 12
       description: "Chapter 12 Exercise 8 (normalization)"
       preemerging: "Written exercise: the work does not run or open, or at most one of these is in place: every part of the exercise answered, normal forms identified correctly, and the reasoning for each step shown."
       beginning: "Written exercise: the work runs only on the simplest case, or only some of these are in place and correct: every part of the exercise answered, normal forms identified correctly, and the reasoning for each step shown."
       progressing: "Written exercise: all of these are in place and work, with one minor error or omission: every part of the exercise answered, normal forms identified correctly, and the reasoning for each step shown."
       proficient: "Written exercise: all of these are in place, correct, and working as the instructions describe: every part of the exercise answered, normal forms identified correctly, and the reasoning for each step shown."
-    - weight: 6
+    - weight: 7
       description: "Connect to the Lahman database with sqlite3"
       preemerging: "Connection: the work does not run or open, or at most one of these is in place: the sqlite3 library imported and used, the database opened without hard-coded personal paths, and the connection closed or managed cleanly."
       beginning: "Connection: the work runs only on the simplest case, or only some of these are in place and correct: the sqlite3 library imported and used, the database opened without hard-coded personal paths, and the connection closed or managed cleanly."
       progressing: "Connection: all of these are in place and work, with one minor error or omission: the sqlite3 library imported and used, the database opened without hard-coded personal paths, and the connection closed or managed cleanly."
       proficient: "Connection: all of these are in place, correct, and working as the instructions describe: the sqlite3 library imported and used, the database opened without hard-coded personal paths, and the connection closed or managed cleanly."
-    - weight: 6
+    - weight: 7
       description: "Question 1: Phillies wins in 2019"
       preemerging: "Query 1: the work does not run or open, or at most one of these is in place: the teams table used, the 2019 Phillies row selected, and the wins value printed."
       beginning: "Query 1: the work runs only on the simplest case, or only some of these are in place and correct: the teams table used, the 2019 Phillies row selected, and the wins value printed."
       progressing: "Query 1: all of these are in place and work, with one minor error or omission: the teams table used, the 2019 Phillies row selected, and the wins value printed."
       proficient: "Query 1: all of these are in place, correct, and working as the instructions describe: the teams table used, the 2019 Phillies row selected, and the wins value printed."
-    - weight: 6
+    - weight: 7
       description: "Question 2: team with most hits in 2019"
       preemerging: "Query 2: the work does not run or open, or at most one of these is in place: the teams table used, the 2019 season selected, and the team with the most hits printed."
       beginning: "Query 2: the work runs only on the simplest case, or only some of these are in place and correct: the teams table used, the 2019 season selected, and the team with the most hits printed."
       progressing: "Query 2: all of these are in place and work, with one minor error or omission: the teams table used, the 2019 season selected, and the team with the most hits printed."
       proficient: "Query 2: all of these are in place, correct, and working as the instructions describe: the teams table used, the 2019 season selected, and the team with the most hits printed."
-    - weight: 8
+    - weight: 9
       description: "Question 3: highest paid player in 2016"
       preemerging: "Query 3: the work does not run or open, or at most one of these is in place: salaries joined to people, MAX (or an equivalent) used for 2016, and the player's name and salary printed."
       beginning: "Query 3: the work runs only on the simplest case, or only some of these are in place and correct: salaries joined to people, MAX (or an equivalent) used for 2016, and the player's name and salary printed."
       progressing: "Query 3: all of these are in place and work, with one minor error or omission: salaries joined to people, MAX (or an equivalent) used for 2016, and the player's name and salary printed."
       proficient: "Query 3: all of these are in place, correct, and working as the instructions describe: salaries joined to people, MAX (or an equivalent) used for 2016, and the player's name and salary printed."
-    - weight: 8
+    - weight: 9
       description: "Question 4: 2019 all-star players"
       preemerging: "Query 4: the work does not run or open, or at most one of these is in place: allstarfull joined to people, the 2019 season selected, and player names printed."
       beginning: "Query 4: the work runs only on the simplest case, or only some of these are in place and correct: allstarfull joined to people, the 2019 season selected, and player names printed."
       progressing: "Query 4: all of these are in place and work, with one minor error or omission: allstarfull joined to people, the 2019 season selected, and player names printed."
       proficient: "Query 4: all of these are in place, correct, and working as the instructions describe: allstarfull joined to people, the 2019 season selected, and player names printed."
-    - weight: 9
+    - weight: 10
       description: "Question 5: colleges of 2019 major leaguers"
       preemerging: "Query 5: the work does not run or open, or at most one of these is in place: people, appearances, collegeplaying, and schools joined, restricted to 2019 players who played in college, and each school name printed with its player."
       beginning: "Query 5: the work runs only on the simplest case, or only some of these are in place and correct: people, appearances, collegeplaying, and schools joined, restricted to 2019 players who played in college, and each school name printed with its player."
       progressing: "Query 5: all of these are in place and work, with one minor error or omission: people, appearances, collegeplaying, and schools joined, restricted to 2019 players who played in college, and each school name printed with its player."
       proficient: "Query 5: all of these are in place, correct, and working as the instructions describe: people, appearances, collegeplaying, and schools joined, restricted to 2019 players who played in college, and each school name printed with its player."
-    - weight: 6
+    - weight: 7
       description: "Question 6: your own question"
       preemerging: "Your question: the work does not run or open, or at most one of these is in place: the question stated in the README, a query that answers it, and the answer printed."
       beginning: "Your question: the work runs only on the simplest case, or only some of these are in place and correct: the question stated in the README, a query that answers it, and the answer printed."
       progressing: "Your question: all of these are in place and work, with one minor error or omission: the question stated in the README, a query that answers it, and the answer printed."
       proficient: "Your question: all of these are in place, correct, and working as the instructions describe: the question stated in the README, a query that answers it, and the answer printed."
-    - weight: 6
+    - weight: 7
       description: "Results printed readably"
       preemerging: "Output: the work does not run or open, or at most one of these is in place: a loop over each result set and labeled output for each question number."
       beginning: "Output: the work runs only on the simplest case, or only some of these are in place and correct: a loop over each result set and labeled output for each question number."
       progressing: "Output: all of these are in place and work, with one minor error or omission: a loop over each result set and labeled output for each question number."
       proficient: "Output: all of these are in place, correct, and working as the instructions describe: a loop over each result set and labeled output for each question number."
-    - weight: 10
-      description: "Revision from the first draft"
-      preemerging: "No sign that the first-draft feedback was read, and the revision does not mention it."
-      beginning: "The feedback is mentioned, but the revision changes little."
-      progressing: "The revision changes things in response to the feedback, and a short note says what changed and why."
-      proficient: "The revision responds to the feedback throughout, and a short reflection says what changed, what did not, and why."
     - weight: 5
       description: "Submitted on time"
       preemerging: "Submitted 6 to 10 days late, so the 10% per day late penalty applies and the deliverable is about to close (it closes 10 days after the due date, and nothing is accepted in finals week)."
