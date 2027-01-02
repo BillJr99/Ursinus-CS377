@@ -44,10 +44,10 @@ info:
       proficient: "Item 13: all of these are in place, correct, and working as the instructions describe: a clear yes or no on using a pseudonym and the pseudonym named if yes."
     - weight: 21
       description: "Syllabus questions 1 to 10"
-      preemerging: "Syllabus answers: the work does not run or open, or at most one of these is in place: True/False items 1 to 5 correct, items 6 to 8 (help room, office hours, tutoring link) correct, and items 9 and 10 (late reduction per day, slack days) correct."
-      beginning: "Syllabus answers: the work runs only on the simplest case, or only some of these are in place and correct: True/False items 1 to 5 correct, items 6 to 8 (help room, office hours, tutoring link) correct, and items 9 and 10 (late reduction per day, slack days) correct."
-      progressing: "Syllabus answers: all of these are in place and work, with one minor error or omission: True/False items 1 to 5 correct, items 6 to 8 (help room, office hours, tutoring link) correct, and items 9 and 10 (late reduction per day, slack days) correct."
-      proficient: "Syllabus answers: all of these are in place, correct, and working as the instructions describe: True/False items 1 to 5 correct, items 6 to 8 (help room, office hours, tutoring link) correct, and items 9 and 10 (late reduction per day, slack days) correct."
+      preemerging: "Syllabus answers: the work does not run or open, or at most one of these is in place: True/False items 1 to 5 correct, items 6 to 8 (help room, office hours, tutoring link) correct, and items 9 and 10 (late reduction per day, when a late assignment closes) correct."
+      beginning: "Syllabus answers: the work runs only on the simplest case, or only some of these are in place and correct: True/False items 1 to 5 correct, items 6 to 8 (help room, office hours, tutoring link) correct, and items 9 and 10 (late reduction per day, when a late assignment closes) correct."
+      progressing: "Syllabus answers: all of these are in place and work, with one minor error or omission: True/False items 1 to 5 correct, items 6 to 8 (help room, office hours, tutoring link) correct, and items 9 and 10 (late reduction per day, when a late assignment closes) correct."
+      proficient: "Syllabus answers: all of these are in place, correct, and working as the instructions describe: True/False items 1 to 5 correct, items 6 to 8 (help room, office hours, tutoring link) correct, and items 9 and 10 (late reduction per day, when a late assignment closes) correct."
     - weight: 6
       description: "Syllabus Quiz"
       preemerging: "Quiz: the work does not run or open, or at most one of these is in place: all four policy questions answered in Canvas and answers that match the syllabus (10% per day, closes after 10 days, On-Time Submissions category, nothing accepted in finals week)."
@@ -140,7 +140,7 @@ This is not graded. I set my office hours so that everyone can make at least one
     7. When and where are my office hours?
     8. What is the link to sign up for one-on-one tutoring with the Institute for Student Success?
     9. What is the grade reduction per day for late work?
-    10. How many slack days do you have to use throughout the semester for extensions?
+    10. When does a late assignment close, and does an accommodation move that closing date?
 3. Extra credit (+2): send me a selfie of yourself inside the help room.
 4. Take the **Syllabus Quiz** in Canvas. It is built from the syllabus, so read the parts about late work, when a deliverable closes, the On-Time Submissions category and final exams week first. You pick your answers in Canvas. The quiz asks:
     1. How much is taken off a late deliverable for each day it is late? (5%, 10%, 15% or 20% per day)
