@@ -399,11 +399,6 @@ schedule:
         dlink: "Labs/DatabaseDesign"
         points: 100
         rubricpath: "_pages/Labs/lab-dbdesign.md"
-      - dtitle: "Programming Assignment: Database Programming First Draft Due"
-        dlink: "Assignments/DatabaseProgramming"
-        points: 21
-        rubricpath: "_pages/Assignments/asmt-dbprogramming.md"
-        rubricsection: first_draft
     readings:
       - rtitle: "DD Ch. 10"
         rlink: false
@@ -414,6 +409,12 @@ schedule:
     title: "Facilitating Integrity with SQL Triggers"
     link: "Activities/liascript-sqltriggers.md"
     liapage: true
+    deliverables:
+      - dtitle: "Programming Assignment: Database Programming First Draft Due"
+        dlink: "Assignments/DatabaseProgramming"
+        points: 21
+        rubricpath: "_pages/Assignments/asmt-dbprogramming.md"
+        rubricsection: first_draft
     readings:
       - rtitle: "SQL Views Slides"
         rlink: "./files/cosc_304/topics/16_views/304_16_Views.pdf"
@@ -547,14 +548,15 @@ schedule:
   - week: "14"
     date: "0"
     title: "Review"
-  - week: "14"
-    date: "1"
-    title: "Review"
     deliverables:
       - dtitle: "Programming Assignment: Join Programming Due"
         dlink: "Assignments/JoinProgramming"
         points: 100
-        rubricpath: "_pages/Assignments/asmt-joinprogramming.md"  
+        rubricpath: "_pages/Assignments/asmt-joinprogramming.md"
+  - week: "14"
+    date: "1"
+    title: "Review"
+    deliverables:
       - dtitle: "Project: Final Project Due"
         dlink: "Projects/Final"
         points: 100
