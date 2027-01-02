@@ -18,7 +18,7 @@ info:
   vpn: false
   points: 15
   rubric:
-    - weight: 20
+    - weight: 22
       description: "Personal Survey answers"
       preemerging: "Survey answers: the work does not run or open, or at most one of these is in place: items 1 to 9 each answered in your own words, your name, nickname, and pronouns, and an honest answer to what worries and excites you."
       beginning: "Survey answers: the work runs only on the simplest case, or only some of these are in place and correct: items 1 to 9 each answered in your own words, your name, nickname, and pronouns, and an honest answer to what worries and excites you."
@@ -42,7 +42,7 @@ info:
       beginning: "Item 13: the work runs only on the simplest case, or only some of these are in place and correct: a clear yes or no on using a pseudonym and the pseudonym named if yes."
       progressing: "Item 13: all of these are in place and work, with one minor error or omission: a clear yes or no on using a pseudonym and the pseudonym named if yes."
       proficient: "Item 13: all of these are in place, correct, and working as the instructions describe: a clear yes or no on using a pseudonym and the pseudonym named if yes."
-    - weight: 20
+    - weight: 21
       description: "Syllabus questions 1 to 10"
       preemerging: "Syllabus answers: the work does not run or open, or at most one of these is in place: True/False items 1 to 5 correct, items 6 to 8 (help room, office hours, tutoring link) correct, and items 9 and 10 (late reduction per day, slack days) correct."
       beginning: "Syllabus answers: the work runs only on the simplest case, or only some of these are in place and correct: True/False items 1 to 5 correct, items 6 to 8 (help room, office hours, tutoring link) correct, and items 9 and 10 (late reduction per day, slack days) correct."
@@ -54,12 +54,12 @@ info:
       beginning: "Quiz: the work runs only on the simplest case, or only some of these are in place and correct: all four policy questions answered in Canvas and answers that match the syllabus (10% per day, closes after 10 days, On-Time Submissions category, nothing accepted in finals week)."
       progressing: "Quiz: all of these are in place and work, with one minor error or omission: all four policy questions answered in Canvas and answers that match the syllabus (10% per day, closes after 10 days, On-Time Submissions category, nothing accepted in finals week)."
       proficient: "Quiz: all of these are in place, correct, and working as the instructions describe: all four policy questions answered in Canvas and answers that match the syllabus (10% per day, closes after 10 days, On-Time Submissions category, nothing accepted in finals week)."
-    - weight: 8
+    - weight: 5
       description: "Submitted on time"
-      preemerging: "Submitted 6 to 10 days late, so the 10% per day late penalty applies and the deliverable is about to close (it closes 10 days after the due date, and nothing is accepted in finals week)."
-      beginning: "Submitted 2 to 5 days late, and the 10% per day late penalty applies."
-      progressing: "Submitted within 1 day after the due date, and the 10% late penalty for that day applies."
-      proficient: "Submitted on or before the due date and time, with no late penalty."
+      preemerging: "Not submitted before it closes, 10 days after the due date."
+      beginning: "Submitted two or more days late, before it closes. The 10% per day late penalty also applies."
+      progressing: "Submitted up to one day late. The 10% late penalty also applies."
+      proficient: "Submitted on or before the due date and time."
     - weight: 6
       description: "Submission logistics"
       preemerging: "The grader cannot find or open your submission, or it is not the file type asked for (a single Canvas submission with your survey answers, syllabus answers, and headshot, plus the Syllabus Quiz taken in Canvas)."

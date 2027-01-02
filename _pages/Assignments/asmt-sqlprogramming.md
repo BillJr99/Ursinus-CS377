@@ -49,10 +49,10 @@ info:
       proficient: "Verification: all of these are in place, correct, and working as the instructions describe: a query that prints the DEPENDENTCOVERAGE rows and the printed rows match the dependents."
     - weight: 5
       description: "Submitted on time"
-      preemerging: "Submitted 6 to 10 days late, so the 10% per day late penalty applies and the deliverable is about to close (it closes 10 days after the due date, and nothing is accepted in finals week)."
-      beginning: "Submitted 2 to 5 days late, and the 10% per day late penalty applies."
-      progressing: "Submitted within 1 day after the due date, and the 10% late penalty for that day applies."
-      proficient: "Submitted on or before the due date and time, with no late penalty."
+      preemerging: "Not submitted before it closes, 10 days after the due date."
+      beginning: "Submitted two or more days late, before it closes. The 10% per day late penalty also applies."
+      progressing: "Submitted up to one day late. The 10% late penalty also applies."
+      proficient: "Submitted on or before the due date and time."
     - weight: 3
       description: "Submission logistics"
       preemerging: "The grader cannot find or open your submission, or it is not the file type asked for (one ZIP file exported from the project, submitted in Canvas)."
