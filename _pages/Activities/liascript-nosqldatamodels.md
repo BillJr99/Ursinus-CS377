@@ -138,8 +138,6 @@ session.execute("INSERT INTO mykeyspace.mytable (id, name) VALUES (uuid(), 'John
 
 Image: Scifipete, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Oracle_Table_in_a_Tablespace.jpg).
 
-**Text version:** the rows are stored by column, so a query reads only the columns it names.
-
 **Discuss:** What does this model remind you of, that you have seen before?
 
 **Discuss:** What types of applications are best suited to this model?

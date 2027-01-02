@@ -635,7 +635,7 @@ Welcome to CS377: Database Design!  In this course, we will explore models for s
 
 ## Ways to Learn and to Show What You Know
 
-Every topic comes in more than one form: a short [activity page](/Activities/SQL) that points to the in-class deck, a weekly [lab](Labs/DatabaseDesign), and an [assignment](Assignments/SQL) that asks you to use the idea on real data. The textbook, [Database Design](https://opentextbc.ca/dbdesign01/open/download?type=pdf), is free online, and the [final project](Projects/Final) lets you choose a dataset and a question. For help, there is [office hours](https://cal.com/billmongan/10min).
+Every topic comes in more than one form: a short [activity page](Activities/SQL) that points to the in-class deck, a weekly [lab](Labs/DatabaseDesign), and an [assignment](Assignments/SQL) that asks you to use the idea on real data. The textbook, [Database Design](https://opentextbc.ca/dbdesign01/open/download?type=pdf), is free online, and the [final project](Projects/Final) lets you choose a dataset and a question. For help, there is [office hours](https://cal.com/billmongan/10min).
 
 ### What is a Database?
 A database is an organized collection of data, typically stored and accessed electronically. It consists of structured data, such as tables, records, and fields, which can be manipulated and queried using a database management system (DBMS). Databases provide a structured and efficient way to store, retrieve, update, and analyze data.
