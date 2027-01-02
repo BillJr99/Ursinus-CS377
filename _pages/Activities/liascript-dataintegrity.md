@@ -142,7 +142,7 @@ print(df.isnull().sum())
 
 **Do:** Run this on a small CSV file of your own, with at least one blank cell, and find the blank in the output.
 
-A full worked pass over a small sensor CSV -- the profile, the cleaning decisions, and a pydantic validation -- is in [Profiling a Dataset, Worked in Python](https://www.billmongan.com/Ursinus-CS377/Tutorials/Profiling).
+A full worked pass over a small sensor CSV (profile, cleaning decisions and pydantic validation) is in [Profiling a Dataset, Worked in Python](https://www.billmongan.com/Ursinus-CS377/Tutorials/Profiling).
 
 <details><summary>Speaker notes</summary>
 

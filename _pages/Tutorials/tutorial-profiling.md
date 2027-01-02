@@ -54,7 +54,7 @@ print(df.isnull().sum())
 print("duplicate rows:", int(df.duplicated().sum()))
 ```
 
-The output is the whole story:
+The script prints the following. An older pandas shows `object` where this one shows `str`:
 
 ```text
 raw shape: (7, 5)
@@ -204,7 +204,7 @@ validating the cleansed data (4 rows)
   rows that fail validation: 0
 ```
 
-Zero failures. That is the proof that the cleaning worked, and it is the answer to the activity's question about what to do with a column that shows many missing values: profile it, decide a rule, apply it, and then validate that the rule now holds for every row.
+Zero failures. Every remaining row meets the rules you wrote. This is also the answer to the activity's question about what to do with a column that shows many missing values: profile it, decide a rule, apply it, and then validate that the rule now holds for every row.
 
 ---
 
@@ -216,6 +216,6 @@ Add rows to `readings.csv` and predict the output before you run:
 2. Add a row with `sensor_id` left blank. Does the profile catch it? Does the validator?
 3. Add a second row for `S3` with a valid temperature. How does the humidity median change?
 4. Change the out-of-range temperature to `-45.0`. Does the range check catch it, and does the profile's `min` change?
-5. Replace the humidity fill with the mean instead of the median. Which is more robust to the `120.0` row, and why?
+5. Replace the humidity fill with the mean instead of the median. How far apart are the two results here? Describe a humidity column where they would be far apart, and say which one you would use.
 
 The script is short enough to extend: write the cleansed data to `readings_cleansed.csv` and hash both files with `hashlib`, or add a `recorded_at` validator that parses the timestamp and rejects a date outside the week.
