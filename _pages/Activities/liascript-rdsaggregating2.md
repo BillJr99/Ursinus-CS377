@@ -141,7 +141,7 @@ ORDER BY NumStudents DESC;
 ```
 [Visualize this example](https://billjr99.github.io/Ursinus-CS377/viz/#cs377-activity-rdsaggregating2-2)
 
-<iframe
+<iframe title="SQL Aggregation Example"
   height="600px"
   width="100%"
   src="https://www.billmongan.com/Ursinus-CS377/assets/code-viewer.html?zip=https%3A%2F%2Fraw.githubusercontent.com%2FBillJr99%2FUrsinus-CS377%2Fgh-pages%2Ffiles%2Freplit%2FSql-AggregationExample.zip&title=SQL%20Aggregation%20Example"
@@ -202,7 +202,7 @@ INSERT INTO ENROLLMENTS(StudentID, CourseID) VALUES (
 ```
 [Visualize this example](https://billjr99.github.io/Ursinus-CS377/viz/#cs377-activity-rdsaggregating2-3)
 
-<iframe
+<iframe title="SQL Aggregation Subquery Example"
   height="600px"
   width="100%"
   src="https://www.billmongan.com/Ursinus-CS377/assets/code-viewer.html?zip=https%3A%2F%2Fraw.githubusercontent.com%2FBillJr99%2FUrsinus-CS377%2Fgh-pages%2Ffiles%2Freplit%2FSql-AggregationSubqueryExample.zip&title=SQL%20Aggregation%20Subquery%20Example"

@@ -32,7 +32,7 @@ These two programs implement the same database, one for SQLite and one for MySQL
 - [The SQLite version](https://gist.github.com/BillJr99/53c92b77f465ba1f7259beeec31f50cb)
 - [The MySQL version](https://gist.github.com/BillJr99/138231874d9d1c00bab4d20d1ff4267e)
 
-<iframe height="600px" width="100%" src="https://www.billmongan.com/Ursinus-CS377/assets/code-viewer.html?zip=https%3A%2F%2Fraw.githubusercontent.com%2FBillJr99%2FUrsinus-CS377%2Fgh-pages%2Ffiles%2Freplit%2FSqliteRecursiveExample.zip&title=SQLite%20Recursive%20Example" scrolling="yes" frameborder="no" allowfullscreen="true" sandbox="allow-scripts allow-same-origin"></iframe>
+<iframe title="SQLite Recursive Example" height="600px" width="100%" src="https://www.billmongan.com/Ursinus-CS377/assets/code-viewer.html?zip=https%3A%2F%2Fraw.githubusercontent.com%2FBillJr99%2FUrsinus-CS377%2Fgh-pages%2Ffiles%2Freplit%2FSqliteRecursiveExample.zip&title=SQLite%20Recursive%20Example" scrolling="yes" frameborder="no" allowfullscreen="true" sandbox="allow-scripts allow-same-origin"></iframe>
 
 **Do:** Sketch the database schema implemented with the two programs (they are the same!).
 
@@ -342,7 +342,7 @@ Walk the script top to bottom: tables, triggers, then the transactions. Pause af
 
 ## Recursive Queries
 
-<iframe height="600px" width="100%" src="https://www.billmongan.com/Ursinus-CS377/assets/code-viewer.html?zip=https%3A%2F%2Fraw.githubusercontent.com%2FBillJr99%2FUrsinus-CS377%2Fgh-pages%2Ffiles%2Freplit%2FSqliteRecursiveExample.zip&title=SQLite%20Recursive%20Example" scrolling="yes" frameborder="no" allowfullscreen="true" sandbox="allow-scripts allow-same-origin"></iframe>
+<iframe title="SQLite Recursive Example" height="600px" width="100%" src="https://www.billmongan.com/Ursinus-CS377/assets/code-viewer.html?zip=https%3A%2F%2Fraw.githubusercontent.com%2FBillJr99%2FUrsinus-CS377%2Fgh-pages%2Ffiles%2Freplit%2FSqliteRecursiveExample.zip&title=SQLite%20Recursive%20Example" scrolling="yes" frameborder="no" allowfullscreen="true" sandbox="allow-scripts allow-same-origin"></iframe>
 
 **Do:** Describe the recursive SQL query that prints a family tree in the SQL example above.
 

@@ -325,7 +325,7 @@ If a team's prediction is wrong, have them trace which entry of `data` moved and
 
 The dense 3×3 matrix stores 9 numbers; CSR stores 7 + 7 + 4 = 18, so for this small, mostly-full matrix CSR is *bigger*.
 
-<iframe height="600px" width="100%" src="https://www.billmongan.com/Ursinus-CS377/assets/code-viewer.html?zip=https%3A%2F%2Fraw.githubusercontent.com%2FBillJr99%2FUrsinus-CS377%2Fgh-pages%2Ffiles%2Freplit%2FCompressedSparseRowGraphDFSExamplePython.zip&title=Compressed%20Sparse%20Row%20Graph%20DFS%20Example" scrolling="yes" frameborder="no" allowfullscreen="true" sandbox="allow-scripts allow-same-origin"></iframe>
+<iframe title="Compressed Sparse Row Graph DFS Example" height="600px" width="100%" src="https://www.billmongan.com/Ursinus-CS377/assets/code-viewer.html?zip=https%3A%2F%2Fraw.githubusercontent.com%2FBillJr99%2FUrsinus-CS377%2Fgh-pages%2Ffiles%2Freplit%2FCompressedSparseRowGraphDFSExamplePython.zip&title=Compressed%20Sparse%20Row%20Graph%20DFS%20Example" scrolling="yes" frameborder="no" allowfullscreen="true" sandbox="allow-scripts allow-same-origin"></iframe>
 
 **Discuss:** For what kinds of data does CSR win, and by how much would it win for a 1,000,000 × 1,000,000 matrix with 10 nonzeros per row?
 
