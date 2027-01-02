@@ -30,7 +30,7 @@ This is the first full day, so go slowly and let teams get comfortable working t
 
 <a title="Gringer, Public domain, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:CousinTree_kinship.svg"><img width="512" alt="CousinTree kinship" src="https://commons.wikimedia.org/w/index.php?title=Special:Redirect/file/CousinTree_kinship.svg"></a>
 
-<iframe title="Embedded content: en.wikipedia.org GEDCOM" src="https://en.wikipedia.org/wiki/GEDCOM#Example" width="100%"></iframe>
+<iframe title="GEDCOM article on Wikipedia" src="https://en.wikipedia.org/wiki/GEDCOM#Example" width="100%"></iframe>
 
 The GEDCOM file format defines ancestral history. Open the [example on Wikipedia](https://en.wikipedia.org/wiki/GEDCOM#Example) if it does not display above.
 
@@ -52,7 +52,7 @@ Let teams guess before you open the specification. The table version is the firs
 
 ## JSON
 
-<iframe title="Embedded content: api.weatherusa.net forecast" src="https://api.weatherusa.net/v1/forecast?q=40.1915,-75.4559&daily=0&units=e&maxtime=7d" width="100%"></iframe>
+<iframe title="Weather forecast for Collegeville, Pennsylvania" src="https://api.weatherusa.net/v1/forecast?q=40.1915,-75.4559&daily=0&units=e&maxtime=7d" width="100%"></iframe>
 
 This JSON result was returned from a web request to [https://api.weatherusa.net/v1/forecast?q=40.1915,-75.4559&daily=0&units=e&maxtime=7d](https://api.weatherusa.net/v1/forecast?q=40.1915,-75.4559&daily=0&units=e&maxtime=7d), which obtains the 7-day forecast at Ursinus College given the College's latitude and longitude GPS coordinates. Use a [JSON Pretty Printer](https://jsonformatter.org/json-pretty-print) to better format the JSON for reading.
 
