@@ -87,7 +87,7 @@ Complete Exercises 2, 4 and 5 in Chapter 8 of the Database Design textbook. For 
 
 1. Read the whole exercise and underline every thing the domain keeps track of. These are your entities.
 2. List the relationships between the entities, and decide for each one whether it is one-to-one, one-to-many or many-to-many.
-3. Draw the diagram, with the primary key of each entity and the cardinality of each relationship, as the exercise asks.
+3. Draw the diagram, with the primary key of each entity and the cardinality of each relationship, as the exercise asks. The [Entity-Relational Model activity](/Activities/ERModel) works through kernel, weak and characteristic entities with diagrams you can copy as a pattern.
 4. Label your answer with its exercise number.
 
 ## What to Turn In

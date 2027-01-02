@@ -52,6 +52,8 @@ r.delete('myKey')
 
 Image: Clescop, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:KeyValue.PNG).
 
+**Text version:** every entry is one pair; the key names the value, and asking for the key returns the value.
+
 **Discuss:** How does this model relate to a normalized relational database?
 
 **Discuss:** How is this model similar to a document model? How is it different?
@@ -97,6 +99,8 @@ for doc in docs:
 
 Image: JuliaL0313, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Database-document.png).
 
+**Text version:** each document carries its own fields, so two documents in the same collection do not have to match.
+
 **Discuss:** What does this model remind you of, that you have seen before?
 
 **Discuss:** What types of applications are best suited to this model?
@@ -133,6 +137,8 @@ session.execute("INSERT INTO mykeyspace.mytable (id, name) VALUES (uuid(), 'John
 ![Columnar model](https://commons.wikimedia.org/w/index.php?title=Special:Redirect/file/Oracle_Table_in_a_Tablespace.jpg)
 
 Image: Scifipete, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Oracle_Table_in_a_Tablespace.jpg).
+
+**Text version:** the rows are stored by column, so a query reads only the columns it names.
 
 **Discuss:** What does this model remind you of, that you have seen before?
 
@@ -179,6 +185,8 @@ Image: Ahzf (transferred by Obersachse), CC0, via [Wikimedia Commons](https://co
 ![RDF graph](https://commons.wikimedia.org/w/index.php?title=Special:Redirect/file/Rdf-graph3.png)
 
 Image: [Rdf-graph3.png](https://commons.wikimedia.org/wiki/File:Rdf-graph3.png#/media/File:Rdf-graph3.png), public domain, via Wikimedia Commons ([link](https://commons.wikimedia.org/w/index.php?curid=17096)).
+
+**Text version:** nodes are the entities, edges are the relationships between them, and properties sit on both.
 
 **Discuss:** What types of applications are best suited to this model?
 
