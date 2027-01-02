@@ -65,7 +65,7 @@ Do the formula last. Teams who have the domain question straight find the notati
 
 ## Talking to a Database from Python
 
-To work with a relational database from Python, we use a library for the engine. All three below follow the same pattern:
+To work with a relational database from Python, we use a library for the engine. All three engines below follow the same four-step pattern:
 
 1. Connect to the database.
 2. Make a cursor, and execute a SQL query on it.

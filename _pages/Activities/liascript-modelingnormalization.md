@@ -65,7 +65,7 @@ There are three common forms: first, second and third normal form (1NF, 2NF and 
 
 <img src="https://raw.githubusercontent.com/BillJr99/Ursinus-CS377/gh-pages/images/unnormalized.png" alt="Unnormalized data schema from https://en.wikipedia.org/wiki/Database_normalization under a Creative Commons Attribution-ShareAlike License">
 
-There are many normal forms, and you have been following **unnormalized form** already because you incorporate a primary key in your tables! We will explore first, second, and third normal forms.
+There are many normal forms, and a table with a primary key and one value per cell already meets **first normal form**; today we name the further steps, second and third normal form.
 
 <details><summary>Speaker notes</summary>
 
