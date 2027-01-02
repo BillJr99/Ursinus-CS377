@@ -116,7 +116,7 @@ objectives:
 - objective: "To implement front-end interfaces to explore backend databases"
 
 goals:
-- goal: "To harnass the informative potential of data through organization and scale"
+- goal: "To harness the informative potential of data through organization and scale"
 
 grade_breakdown:
 - category: "Programming Assignments"
