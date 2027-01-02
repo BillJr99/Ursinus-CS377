@@ -237,7 +237,7 @@ schedule:
         rubricpath: "_pages/Labs/lab-fileio.md"
       - dtitle: "Programming Assignment: Vector Databases First Draft Due"
         dlink: "Assignments/VectorDB"
-        points: 9
+        points: 21
         rubricpath: "_pages/Assignments/asmt-vectordb.md"
         rubricsection: first_draft
     readings:
@@ -401,7 +401,7 @@ schedule:
         rubricpath: "_pages/Labs/lab-dbdesign.md"
       - dtitle: "Programming Assignment: Database Programming First Draft Due"
         dlink: "Assignments/DatabaseProgramming"
-        points: 9
+        points: 21
         rubricpath: "_pages/Assignments/asmt-dbprogramming.md"
         rubricsection: first_draft
     readings:
@@ -497,7 +497,7 @@ schedule:
         submission_types: "written"
       - dtitle: "Project: Final Project First Draft Due"
         dlink: "Projects/Final"
-        points: 9
+        points: 21
         rubricpath: "_pages/Projects/proj-final.md"
         rubricsection: first_draft
   - week: "11"
