@@ -139,6 +139,8 @@ The [Baseball Archive](https://sabr.org/lahman-database/) database is maintained
 
 ![Lahman Baseball Database Schema](../images/asmt-joinprogramming/lahmansbaseballdb.sqlite.png)
 
+The diagram shows the tables these questions use: `people` holds player identities, `teams` holds season totals, `appearances`, `salaries` and `allstarfull` hang per-year records off a player, and `collegeplaying` connects players to `schools`.
+
 Answer these questions. You may write the queries for any year if you want to explore.
 
 1. How many wins did the Philadelphia Phillies have in 2019? Use the `teams` table.
